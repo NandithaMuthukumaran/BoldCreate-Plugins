@@ -1,0 +1,28 @@
+{
+  "name": "bolddocserver-support",
+  "displayName": "Bold Document Server Support",
+  "version": "0.1.0",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support (support.bolddocserver.com).",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://developer.bolddesk.com/mcp-server/",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "keywords": [
+    "bolddocserver-support",
+    "bolddesk",
+    "help desk",
+    "support",
+    "tickets",
+    "knowledge base",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg",
+  "mcpServers": {
+    "bolddocserver-support": {
+      "type": "http",
+      "url": "https://support.bolddocserver.com/mcp"
+    }
+  }
+}

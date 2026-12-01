@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boldagent-support": {
+      "type": "http",
+      "url": "https://support.boldagent.ai/mcp"
+    }
+  }
+}

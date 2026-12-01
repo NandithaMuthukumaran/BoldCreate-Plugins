@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "syncfusion-community-license": {
+      "type": "http",
+      "url": "https://communitylicense.syncfusion.com/mcp"
+    }
+  }
+}
