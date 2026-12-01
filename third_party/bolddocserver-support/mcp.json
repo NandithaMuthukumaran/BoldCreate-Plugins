@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bolddocserver-support": {
+      "type": "http",
+      "url": "https://support.bolddocserver.com/mcp"
+    }
+  }
+}

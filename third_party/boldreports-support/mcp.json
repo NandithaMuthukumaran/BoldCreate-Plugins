@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boldreports-support": {
+      "type": "http",
+      "url": "https://support.boldreports.com/mcp"
+    }
+  }
+}

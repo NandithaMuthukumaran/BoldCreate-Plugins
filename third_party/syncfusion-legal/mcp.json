@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "syncfusion-legal": {
+      "type": "http",
+      "url": "https://syncfusionlegal.bolddesk.com/mcp"
+    }
+  }
+}
