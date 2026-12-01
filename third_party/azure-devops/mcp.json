@@ -2,7 +2,10 @@
   "mcpServers": {
     "azure-devops": {
       "type": "http",
-      "url": "https://mcp.dev.azure.com/"
+      "url": "https://mcp.dev.azure.com/",
+      "auth": {
+        "CLIENT_ID": "${CLIENT_ID}"
+      }
     }
   }
 }

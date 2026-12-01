@@ -27,7 +27,14 @@
     "wave": "B"
   },
   "supportedByGateway": true,
-  "variables": {},
+  "variables": {
+    "CLIENT_ID": {
+      "title": "Client ID",
+      "description": "The Application (client) ID of the Microsoft Entra app registration that your team creates for this plugin. It is not a secret. See the Setup section of the plugin README.",
+      "required": true,
+      "secret": false
+    }
+  },
   "components": {
     "mcp": [
       {
@@ -37,6 +44,9 @@
         "auth": {
           "type": "oauth",
           "alternatives": [],
+          "oauthClient": {
+            "clientId": "${CLIENT_ID}"
+          },
           "scopes": [
             "https://mcp.dev.azure.com/.default"
           ]
@@ -51,6 +61,6 @@
   },
   "endpointCheck": {
     "lastLiveCheck": "2026-11-27",
-    "source": "official docs and live check (mcp.dev.azure.com): an unauthenticated initialize returned HTTP 401 with a resource_metadata link; the protected-resource metadata names Microsoft Entra ID as the only authorization server and lists the scope https://mcp.dev.azure.com/.default. No client was registered. The URL alone (no client ID) was reported to list tools in Visual Studio Code after a Microsoft login."
+    "source": "official docs and live check (mcp.dev.azure.com): an unauthenticated initialize returned HTTP 401 with a resource_metadata link; the protected-resource metadata names Microsoft Entra ID as the only authorization server and lists the scope https://mcp.dev.azure.com/.default. No client was registered."
   }
 }
