@@ -64,7 +64,7 @@ for (const { name, dir: base } of plugins) {
   } else if (manifest.license !== "MIT") fail(`${base}: license must be MIT, or "SEE LICENSE IN LICENSE" for Syncfusion-owned plugins`);
   if (!manifest.logo) fail(`${base}: logo must be set, e.g. "assets/logo.svg"`);
   else if (isLogoUrl(manifest.logo)) {
-    if (!/^https:\/\/[^\s/]+\/\S+\.(svg|png|ico)$/.test(manifest.logo)) fail(`${base}: logo URL must be https and end in .svg, .png or .ico`);
+    if (!/^https:\/\/[^\s/]+\/[^\s?#]+\.(svg|png|ico)(\?\S*)?$/.test(manifest.logo)) fail(`${base}: logo URL must be https and end in .svg, .png or .ico`);
   } else if (!/^assets\/[^/]+\.(svg|png)$/.test(manifest.logo)) fail(`${base}: logo must be an .svg or .png under assets/, or an https URL`);
   else if (!existsSync(join(root, base, manifest.logo))) fail(`${base}/${manifest.logo} does not exist`);
 
