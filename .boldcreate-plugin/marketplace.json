@@ -256,7 +256,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support (support.bolddocserver.com).",
       "source": "third_party/bolddocserver-support",
-      "logo": "third_party/bolddocserver-support/assets/logo.png",
+      "logo": "https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Ffavicon_79454d8b.ico?generation=1794467605714406&alt=media",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -328,7 +328,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Sales CRM Support (support.boldsalescrm.com).",
       "source": "third_party/boldsalescrm-support",
-      "logo": "third_party/boldsalescrm-support/assets/logo.png",
+      "logo": "https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Fboldsales_logo_924d2f47.svg?generation=1752032968082311&alt=media",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -497,7 +497,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support (support.devtutorials.ai).",
       "source": "third_party/devtutorials-support",
-      "logo": "third_party/devtutorials-support/assets/logo.png",
+      "logo": "https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Fapp-icon_701395da.svg?generation=1792564947292442&alt=media",
       "category": "customer-support",
       "components": [
         "mcp"
