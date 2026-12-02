@@ -9,488 +9,488 @@
   "plugins": [
     {
       "name": "amplitude",
-      "description": "Use Amplitude like an expert - instrument analytics, discover product opportunities, analyze charts, create dashboards, manage experiments, and understand users and accounts.",
-      "source": "third_party/amplitude"
+      "source": "third_party/amplitude",
+      "description": "Use Amplitude like an expert - instrument analytics, discover product opportunities, analyze charts, create dashboards, manage experiments, and understand users and accounts."
     },
     {
       "name": "android-management",
-      "description": "Manage enterprise Android devices, policies, and apps with the Android Management API.",
-      "source": "third_party/android-management"
+      "source": "third_party/android-management",
+      "description": "Manage enterprise Android devices, policies, and apps with the Android Management API."
     },
     {
       "name": "atlassian",
-      "description": "Search and update Jira issues and Confluence pages.",
-      "source": "third_party/atlassian"
+      "source": "third_party/atlassian",
+      "description": "Search and update Jira issues and Confluence pages."
     },
     {
       "name": "aws-knowledge",
-      "description": "Search AWS documentation, API references, and regional availability.",
-      "source": "third_party/aws-knowledge"
+      "source": "third_party/aws-knowledge",
+      "description": "Search AWS documentation, API references, and regional availability."
     },
     {
       "name": "boldagent-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support (support.boldagent.ai).",
-      "source": "third_party/boldagent-support"
+      "source": "plugins/boldagent-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support."
     },
     {
       "name": "boldbi-community-license",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Community License (communitylicense.boldbi.com).",
-      "source": "third_party/boldbi-community-license"
+      "source": "plugins/boldbi-community-license",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Community License."
     },
     {
       "name": "boldbi-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support (support.boldbi.com).",
-      "source": "third_party/boldbi-support"
+      "source": "plugins/boldbi-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support."
     },
     {
       "name": "boldcreate-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support (support.boldcreate.ai).",
-      "source": "third_party/boldcreate-support"
+      "source": "plugins/boldcreate-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support."
     },
     {
       "name": "bolddesk-startup",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup (startup.bolddesk.com).",
-      "source": "third_party/bolddesk-startup"
+      "source": "plugins/bolddesk-startup",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup."
     },
     {
       "name": "bolddesk-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support (support.bolddesk.com).",
-      "source": "third_party/bolddesk-support"
+      "source": "plugins/bolddesk-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support."
     },
     {
       "name": "bolddocserver-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support (support.bolddocserver.com).",
-      "source": "third_party/bolddocserver-support"
+      "source": "plugins/bolddocserver-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support."
     },
     {
       "name": "boldreports-community-license",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License (communitylicense.boldreports.com).",
-      "source": "third_party/boldreports-community-license"
+      "source": "plugins/boldreports-community-license",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License."
     },
     {
       "name": "boldreports-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Support (support.boldreports.com).",
-      "source": "third_party/boldreports-support"
+      "source": "plugins/boldreports-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Support."
     },
     {
       "name": "boldsalescrm-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Sales CRM Support (support.boldsalescrm.com).",
-      "source": "third_party/boldsalescrm-support"
+      "source": "plugins/boldsalescrm-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Sales CRM Support."
     },
     {
       "name": "boldsign-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support (support.boldsign.com).",
-      "source": "third_party/boldsign-support"
+      "source": "plugins/boldsign-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support."
     },
     {
       "name": "clickhouse",
-      "description": "Connect AI assistants to ClickHouse Cloud: list databases and tables, inspect schemas, and run scoped, read-only SELECT queries.",
-      "source": "third_party/clickhouse"
+      "source": "third_party/clickhouse",
+      "description": "Connect AI assistants to ClickHouse Cloud: list databases and tables, inspect schemas, and run scoped, read-only SELECT queries."
     },
     {
       "name": "close",
-      "description": "Connect agents to Close CRM to research leads, review pipeline and activity, prepare follow-ups, and create or update CRM records.",
-      "source": "third_party/close"
+      "source": "third_party/close",
+      "description": "Connect agents to Close CRM to research leads, review pipeline and activity, prepare follow-ups, and create or update CRM records."
     },
     {
       "name": "context7",
-      "description": "Pull up-to-date, version-specific library docs and code examples into the prompt.",
-      "source": "third_party/context7"
+      "source": "third_party/context7",
+      "description": "Pull up-to-date, version-specific library docs and code examples into the prompt."
     },
     {
       "name": "deepwiki",
-      "description": "Ask questions about any public GitHub repository and read its generated wiki.",
-      "source": "third_party/deepwiki"
+      "source": "third_party/deepwiki",
+      "description": "Ask questions about any public GitHub repository and read its generated wiki."
     },
     {
       "name": "devtutorials-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support (support.devtutorials.ai).",
-      "source": "third_party/devtutorials-support"
+      "source": "plugins/devtutorials-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support."
     },
     {
       "name": "exa",
-      "description": "Connect AI agents to Exa for web search, content fetching, and multi-step research.",
-      "source": "third_party/exa"
+      "source": "third_party/exa",
+      "description": "Connect AI agents to Exa for web search, content fetching, and multi-step research."
     },
     {
       "name": "figma",
-      "description": "Turn Figma frames into code and read design tokens, components, and variables.",
-      "source": "third_party/figma"
+      "source": "third_party/figma",
+      "description": "Turn Figma frames into code and read design tokens, components, and variables."
     },
     {
       "name": "firecrawl",
-      "description": "Search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor.",
-      "source": "third_party/firecrawl"
+      "source": "third_party/firecrawl",
+      "description": "Search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor."
     },
     {
       "name": "freshbooks",
-      "description": "Check profit, cash, invoices, clients, and more in your FreshBooks account.",
-      "source": "third_party/freshbooks"
+      "source": "third_party/freshbooks",
+      "description": "Check profit, cash, invoices, clients, and more in your FreshBooks account."
     },
     {
       "name": "gitea",
-      "description": "Work with Gitea repositories, issues, pull requests, and releases through your own gitea-mcp server.",
-      "source": "third_party/gitea"
+      "source": "third_party/gitea",
+      "description": "Work with Gitea repositories, issues, pull requests, and releases through your own gitea-mcp server."
     },
     {
       "name": "github",
-      "description": "Manage repos, issues, pull requests, and Actions.",
-      "source": "third_party/github"
+      "source": "third_party/github",
+      "description": "Manage repos, issues, pull requests, and Actions."
     },
     {
       "name": "gitlab",
-      "description": "Work with GitLab projects, issues, merge requests, pipelines, and code search.",
-      "source": "third_party/gitlab"
+      "source": "third_party/gitlab",
+      "description": "Work with GitLab projects, issues, merge requests, pipelines, and code search."
     },
     {
       "name": "gmail",
-      "description": "Search, read, and draft Gmail messages and threads.",
-      "source": "third_party/gmail"
+      "source": "third_party/gmail",
+      "description": "Search, read, and draft Gmail messages and threads."
     },
     {
       "name": "google-calendar",
-      "description": "List calendars, read events, and check free/busy time.",
-      "source": "third_party/google-calendar"
+      "source": "third_party/google-calendar",
+      "description": "List calendars, read events, and check free/busy time."
     },
     {
       "name": "google-chat",
-      "description": "Read Google Chat spaces and messages, and post messages.",
-      "source": "third_party/google-chat"
+      "source": "third_party/google-chat",
+      "description": "Read Google Chat spaces and messages, and post messages."
     },
     {
       "name": "google-cloud-agent-platform",
-      "description": "Generate content, run predictions, and manage models, endpoints, tuning, and evaluation on Vertex AI.",
-      "source": "third_party/google-cloud-agent-platform"
+      "source": "third_party/google-cloud-agent-platform",
+      "description": "Generate content, run predictions, and manage models, endpoints, tuning, and evaluation on Vertex AI."
     },
     {
       "name": "google-cloud-bigquery",
-      "description": "Explore datasets and tables and run SQL queries.",
-      "source": "third_party/google-cloud-bigquery"
+      "source": "third_party/google-cloud-bigquery",
+      "description": "Explore datasets and tables and run SQL queries."
     },
     {
       "name": "google-cloud-cli",
-      "description": "Run gcloud commands through Google's hosted Cloud CLI server.",
-      "source": "third_party/google-cloud-cli"
+      "source": "third_party/google-cloud-cli",
+      "description": "Run gcloud commands through Google's hosted Cloud CLI server."
     },
     {
       "name": "google-cloud-firestore",
-      "description": "Read and write Firestore documents and collections.",
-      "source": "third_party/google-cloud-firestore"
+      "source": "third_party/google-cloud-firestore",
+      "description": "Read and write Firestore documents and collections."
     },
     {
       "name": "google-cloud-iam",
-      "description": "Review IAM roles, policies, and service accounts.",
-      "source": "third_party/google-cloud-iam"
+      "source": "third_party/google-cloud-iam",
+      "description": "Review IAM roles, policies, and service accounts."
     },
     {
       "name": "google-cloud-resource-manager",
-      "description": "Browse Google Cloud organizations, folders, and projects.",
-      "source": "third_party/google-cloud-resource-manager"
+      "source": "third_party/google-cloud-resource-manager",
+      "description": "Browse Google Cloud organizations, folders, and projects."
     },
     {
       "name": "google-cloud-run",
-      "description": "Deploy and manage Cloud Run services and jobs.",
-      "source": "third_party/google-cloud-run"
+      "source": "third_party/google-cloud-run",
+      "description": "Deploy and manage Cloud Run services and jobs."
     },
     {
       "name": "google-cloud-sql",
-      "description": "Manage Cloud SQL for MySQL, PostgreSQL, and SQL Server instances and run queries.",
-      "source": "third_party/google-cloud-sql"
+      "source": "third_party/google-cloud-sql",
+      "description": "Manage Cloud SQL for MySQL, PostgreSQL, and SQL Server instances and run queries."
     },
     {
       "name": "google-cloud-storage",
-      "description": "List, read, and manage Cloud Storage buckets and objects.",
-      "source": "third_party/google-cloud-storage"
+      "source": "third_party/google-cloud-storage",
+      "description": "List, read, and manage Cloud Storage buckets and objects."
     },
     {
       "name": "google-compute-engine",
-      "description": "Manage Compute Engine VMs, disks, and networks.",
-      "source": "third_party/google-compute-engine"
+      "source": "third_party/google-compute-engine",
+      "description": "Manage Compute Engine VMs, disks, and networks."
     },
     {
       "name": "google-contacts",
-      "description": "Look up contacts and people in your Google Workspace directory.",
-      "source": "third_party/google-contacts"
+      "source": "third_party/google-contacts",
+      "description": "Look up contacts and people in your Google Workspace directory."
     },
     {
       "name": "google-design",
-      "description": "Get Google design guidance and assets, such as Material Design, while you build UI.",
-      "source": "third_party/google-design"
+      "source": "third_party/google-design",
+      "description": "Get Google design guidance and assets, such as Material Design, while you build UI."
     },
     {
       "name": "google-developer-knowledge",
-      "description": "Search official Google developer documentation for Android, Firebase, Google Cloud, and Maps.",
-      "source": "third_party/google-developer-knowledge"
+      "source": "third_party/google-developer-knowledge",
+      "description": "Search official Google developer documentation for Android, Firebase, Google Cloud, and Maps."
     },
     {
       "name": "google-docs",
-      "description": "Read, create, and edit Google Docs.",
-      "source": "third_party/google-docs"
+      "source": "third_party/google-docs",
+      "description": "Read, create, and edit Google Docs."
     },
     {
       "name": "google-drive",
-      "description": "Search, read, and create files in Google Drive.",
-      "source": "third_party/google-drive"
+      "source": "third_party/google-drive",
+      "description": "Search, read, and create files in Google Drive."
     },
     {
       "name": "google-gemini-cloud-assist",
-      "description": "Ask Gemini Cloud Assist to design, troubleshoot, and optimize Google Cloud resources.",
-      "source": "third_party/google-gemini-cloud-assist"
+      "source": "third_party/google-gemini-cloud-assist",
+      "description": "Ask Gemini Cloud Assist to design, troubleshoot, and optimize Google Cloud resources."
     },
     {
       "name": "google-kubernetes-engine",
-      "description": "Inspect and manage GKE clusters and workloads.",
-      "source": "third_party/google-kubernetes-engine"
+      "source": "third_party/google-kubernetes-engine",
+      "description": "Inspect and manage GKE clusters and workloads."
     },
     {
       "name": "google-maps-code-assist",
-      "description": "Get up-to-date Google Maps Platform docs and code samples while you write Maps code.",
-      "source": "third_party/google-maps-code-assist"
+      "source": "third_party/google-maps-code-assist",
+      "description": "Get up-to-date Google Maps Platform docs and code samples while you write Maps code."
     },
     {
       "name": "google-maps-grounding-lite",
-      "description": "Ground agents in Google Maps data: places, routes, and weather.",
-      "source": "third_party/google-maps-grounding-lite"
+      "source": "third_party/google-maps-grounding-lite",
+      "description": "Ground agents in Google Maps data: places, routes, and weather."
     },
     {
       "name": "google-sheets",
-      "description": "Read, create, and update Google Sheets spreadsheets.",
-      "source": "third_party/google-sheets"
+      "source": "third_party/google-sheets",
+      "description": "Read, create, and update Google Sheets spreadsheets."
     },
     {
       "name": "google-slides",
-      "description": "Read, create, and edit Google Slides presentations.",
-      "source": "third_party/google-slides"
+      "source": "third_party/google-slides",
+      "description": "Read, create, and edit Google Slides presentations."
     },
     {
       "name": "google-stitch",
-      "description": "Generate UI designs and front-end code with Google Stitch.",
-      "source": "third_party/google-stitch"
+      "source": "third_party/google-stitch",
+      "description": "Generate UI designs and front-end code with Google Stitch."
     },
     {
       "name": "google-workspace-search",
-      "description": "Search across Gmail, Drive, Calendar, and other Google Workspace content in one place.",
-      "source": "third_party/google-workspace-search"
+      "source": "third_party/google-workspace-search",
+      "description": "Search across Gmail, Drive, Calendar, and other Google Workspace content in one place."
     },
     {
       "name": "huggingface",
-      "description": "Connect your AI assistant to the Hugging Face Hub: search and explore models, datasets, Spaces, and papers.",
-      "source": "third_party/huggingface"
+      "source": "third_party/huggingface",
+      "description": "Connect your AI assistant to the Hugging Face Hub: search and explore models, datasets, Spaces, and papers."
     },
     {
       "name": "incident-investigator",
-      "description": "Give an on-call engineer an evidence-based first read of an alert: impact, timeline, ranked causes with the evidence for each, and what to check next.",
-      "source": "plugins/incident-investigator"
+      "source": "plugins/incident-investigator",
+      "description": "Give an on-call engineer an evidence-based first read of an alert: impact, timeline, ranked causes with the evidence for each, and what to check next."
     },
     {
       "name": "linear",
-      "description": "Find, create, and update Linear issues, projects, and cycles.",
-      "source": "third_party/linear"
+      "source": "third_party/linear",
+      "description": "Find, create, and update Linear issues, projects, and cycles."
     },
     {
       "name": "mdn",
-      "description": "Access MDN's search, documentation, and browser compatibility data (experimental MCP server).",
-      "source": "third_party/mdn"
+      "source": "third_party/mdn",
+      "description": "Access MDN's search, documentation, and browser compatibility data (experimental MCP server)."
     },
     {
       "name": "microsoft-learn",
-      "description": "Search official Microsoft docs and code samples for .NET, Azure, MAUI, and more.",
-      "source": "third_party/microsoft-learn"
+      "source": "third_party/microsoft-learn",
+      "description": "Search official Microsoft docs and code samples for .NET, Azure, MAUI, and more."
     },
     {
       "name": "mixpanel",
-      "description": "Query events, funnels, flows, and retention in Mixpanel, and manage dashboards, cohorts, experiments, and feature flags.",
-      "source": "third_party/mixpanel"
+      "source": "third_party/mixpanel",
+      "description": "Query events, funnels, flows, and retention in Mixpanel, and manage dashboards, cohorts, experiments, and feature flags."
     },
     {
       "name": "neon",
-      "description": "Manage Neon serverless Postgres projects, branches, queries, and migrations.",
-      "source": "third_party/neon"
+      "source": "third_party/neon",
+      "description": "Manage Neon serverless Postgres projects, branches, queries, and migrations."
     },
     {
       "name": "notion",
-      "description": "Search, read, and update Notion pages and databases.",
-      "source": "third_party/notion"
+      "source": "third_party/notion",
+      "description": "Search, read, and update Notion pages and databases."
     },
     {
       "name": "onesignal",
-      "description": "Give AI agents direct access to OneSignal's customer engagement platform: explore users, segments, messages, templates and analytics, and manage messaging across push, email, SMS and in-app.",
-      "source": "third_party/onesignal"
+      "source": "third_party/onesignal",
+      "description": "Give AI agents direct access to OneSignal's customer engagement platform: explore users, segments, messages, templates and analytics, and manage messaging across push, email, SMS and in-app."
     },
     {
       "name": "posthog",
-      "description": "Work with PostHog from chat: query product analytics and run SQL, manage feature flags and experiments, triage error tracking issues, and review session replays, surveys, and dashboards.",
-      "source": "third_party/posthog"
+      "source": "third_party/posthog",
+      "description": "Work with PostHog from chat: query product analytics and run SQL, manage feature flags and experiments, triage error tracking issues, and review session replays, surveys, and dashboards."
     },
     {
       "name": "pr-fixer",
-      "description": "Fix an existing pull request: answer clear review comments, repair failing CI and resolve simple merge conflicts, and ask when intent is unclear. Never merges.",
-      "source": "plugins/pr-fixer"
+      "source": "plugins/pr-fixer",
+      "description": "Fix an existing pull request: answer clear review comments, repair failing CI and resolve simple merge conflicts, and ask when intent is unclear. Never merges."
     },
     {
       "name": "roboflow",
-      "description": "Roboflow computer vision skills and MCP tools for datasets, annotation, training, workflows, inference, and deployment.",
-      "source": "third_party/roboflow"
+      "source": "third_party/roboflow",
+      "description": "Roboflow computer vision skills and MCP tools for datasets, annotation, training, workflows, inference, and deployment."
     },
     {
       "name": "sdlc-toolkit",
-      "description": "Skills, reviewer agents and rules that take any project from idea to release: specs, test-first builds, two-axis code review and pull requests.",
-      "source": "sdlc-toolkit"
+      "source": "sdlc-toolkit",
+      "description": "Skills, reviewer agents and rules that take any project from idea to release: specs, test-first builds, two-axis code review and pull requests."
     },
     {
       "name": "sentry",
-      "description": "Investigate Sentry errors, stack traces, and issues for a project.",
-      "source": "third_party/sentry"
+      "source": "third_party/sentry",
+      "description": "Investigate Sentry errors, stack traces, and issues for a project."
     },
     {
       "name": "stripe",
-      "description": "Work with Stripe customers, payments, subscriptions, and search Stripe docs.",
-      "source": "third_party/stripe"
+      "source": "third_party/stripe",
+      "description": "Work with Stripe customers, payments, subscriptions, and search Stripe docs."
     },
     {
       "name": "supabase",
-      "description": "Connect AI assistants to your Supabase project to manage tables, fetch config, and query data.",
-      "source": "third_party/supabase"
+      "source": "third_party/supabase",
+      "description": "Connect AI assistants to your Supabase project to manage tables, fetch config, and query data."
     },
     {
       "name": "syncfusion-angular",
-      "description": "Skills for building Angular apps with Syncfusion Angular UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/angular"
+      "source": "syncfusion/component-skills/angular",
+      "description": "Skills for building Angular apps with Syncfusion Angular UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-aspnet-core",
-      "description": "Skills for building ASP.NET Core apps with Syncfusion ASP.NET Core UI controls and Tag Helpers: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/aspnet-core"
+      "source": "syncfusion/component-skills/aspnet-core",
+      "description": "Skills for building ASP.NET Core apps with Syncfusion ASP.NET Core UI controls and Tag Helpers: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-aspnet-mvc",
-      "description": "Skills for building ASP.NET MVC apps with Syncfusion ASP.NET MVC UI controls: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/aspnet-mvc"
+      "source": "syncfusion/component-skills/aspnet-mvc",
+      "description": "Skills for building ASP.NET MVC apps with Syncfusion ASP.NET MVC UI controls: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-blazor",
-      "description": "Skills for building Blazor apps with Syncfusion Blazor components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/blazor"
+      "source": "syncfusion/component-skills/blazor",
+      "description": "Skills for building Blazor apps with Syncfusion Blazor components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-blazor-toolkit-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Blazor Toolkit Support (blazortoolkit.syncfusion.com).",
-      "source": "third_party/syncfusion-blazor-toolkit-support"
+      "source": "plugins/syncfusion-blazor-toolkit-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Blazor Toolkit Support."
     },
     {
       "name": "syncfusion-community-license",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Community License (communitylicense.syncfusion.com).",
-      "source": "third_party/syncfusion-community-license"
+      "source": "plugins/syncfusion-community-license",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Community License."
     },
     {
       "name": "syncfusion-document-sdk",
-      "description": "Skills for creating, editing and converting PDF, Word, Excel and PowerPoint files with the Syncfusion Document SDK in .NET, JavaScript, Flutter and Java.",
-      "source": "syncfusion/sdk-skills/document-sdk"
+      "source": "syncfusion/sdk-skills/document-sdk",
+      "description": "Skills for creating, editing and converting PDF, Word, Excel and PowerPoint files with the Syncfusion Document SDK in .NET, JavaScript, Flutter and Java."
     },
     {
       "name": "syncfusion-docx-editor-sdk",
-      "description": "Skills for adding the Syncfusion DOCX Editor (Word processor) to web and desktop apps: opening, editing, formatting and saving Word documents on each supported platform.",
-      "source": "syncfusion/sdk-skills/docx-editor-sdk"
+      "source": "syncfusion/sdk-skills/docx-editor-sdk",
+      "description": "Skills for adding the Syncfusion DOCX Editor (Word processor) to web and desktop apps: opening, editing, formatting and saving Word documents on each supported platform."
     },
     {
       "name": "syncfusion-flutter",
-      "description": "Skills for building Flutter apps with Syncfusion Flutter widgets: charts, data grid, calendar, gauges, maps and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/flutter"
+      "source": "syncfusion/component-skills/flutter",
+      "description": "Skills for building Flutter apps with Syncfusion Flutter widgets: charts, data grid, calendar, gauges, maps and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-javascript",
-      "description": "Skills for building JavaScript and TypeScript apps with Syncfusion Essential JS 2 controls: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/javascript"
+      "source": "syncfusion/component-skills/javascript",
+      "description": "Skills for building JavaScript and TypeScript apps with Syncfusion Essential JS 2 controls: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-legal",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal (syncfusionlegal.bolddesk.com).",
-      "source": "third_party/syncfusion-legal"
+      "source": "plugins/syncfusion-legal",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal."
     },
     {
       "name": "syncfusion-legal-forms",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal Forms (legalforms.syncfusion.com).",
-      "source": "third_party/syncfusion-legal-forms"
+      "source": "plugins/syncfusion-legal-forms",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal Forms."
     },
     {
       "name": "syncfusion-maui",
-      "description": "Skills for building .NET MAUI apps with Syncfusion .NET MAUI controls: data grid, charts, scheduler, inputs, navigation and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/maui"
+      "source": "syncfusion/component-skills/maui",
+      "description": "Skills for building .NET MAUI apps with Syncfusion .NET MAUI controls: data grid, charts, scheduler, inputs, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-maui-toolkit",
-      "description": "Skills for building .NET MAUI apps with the free, open-source Syncfusion Toolkit for .NET MAUI: charts, buttons, cards, calendar, navigation and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/maui-toolkit"
+      "source": "syncfusion/component-skills/maui-toolkit",
+      "description": "Skills for building .NET MAUI apps with the free, open-source Syncfusion Toolkit for .NET MAUI: charts, buttons, cards, calendar, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-maui-toolkit-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion MAUI Toolkit Support (mauitoolkit.syncfusion.com).",
-      "source": "third_party/syncfusion-maui-toolkit-support"
+      "source": "plugins/syncfusion-maui-toolkit-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion MAUI Toolkit Support."
     },
     {
       "name": "syncfusion-onboarding",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Onboarding (onboarding.syncfusion.com).",
-      "source": "third_party/syncfusion-onboarding"
+      "source": "plugins/syncfusion-onboarding",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Onboarding."
     },
     {
       "name": "syncfusion-pdf-viewer-sdk",
-      "description": "Skills for adding the Syncfusion PDF Viewer to web, mobile and desktop apps: viewing, annotating, searching, form filling and more, on each supported platform.",
-      "source": "syncfusion/sdk-skills/pdf-viewer-sdk"
+      "source": "syncfusion/sdk-skills/pdf-viewer-sdk",
+      "description": "Skills for adding the Syncfusion PDF Viewer to web, mobile and desktop apps: viewing, annotating, searching, form filling and more, on each supported platform."
     },
     {
       "name": "syncfusion-react",
-      "description": "Skills for building React apps with Syncfusion React UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/react"
+      "source": "syncfusion/component-skills/react",
+      "description": "Skills for building React apps with Syncfusion React UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-spreadsheet-editor-sdk",
-      "description": "Skills for adding the Syncfusion Spreadsheet Editor to web and desktop apps: opening, editing, formulas, formatting and saving Excel files on each supported platform.",
-      "source": "syncfusion/sdk-skills/spreadsheet-editor-sdk"
+      "source": "syncfusion/sdk-skills/spreadsheet-editor-sdk",
+      "description": "Skills for adding the Syncfusion Spreadsheet Editor to web and desktop apps: opening, editing, formulas, formatting and saving Excel files on each supported platform."
     },
     {
       "name": "syncfusion-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Support (support.syncfusion.com).",
-      "source": "third_party/syncfusion-support"
+      "source": "plugins/syncfusion-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Support."
     },
     {
       "name": "syncfusion-vue",
-      "description": "Skills for building Vue apps with Syncfusion Vue UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/vue"
+      "source": "syncfusion/component-skills/vue",
+      "description": "Skills for building Vue apps with Syncfusion Vue UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-winforms",
-      "description": "Skills for building Windows Forms desktop apps with Syncfusion WinForms controls: data grid, charts, ribbon, docking, editors and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/winforms"
+      "source": "syncfusion/component-skills/winforms",
+      "description": "Skills for building Windows Forms desktop apps with Syncfusion WinForms controls: data grid, charts, ribbon, docking, editors and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-winui",
-      "description": "Skills for building WinUI 3 desktop apps with Syncfusion WinUI controls: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/winui"
+      "source": "syncfusion/component-skills/winui",
+      "description": "Skills for building WinUI 3 desktop apps with Syncfusion WinUI controls: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-wpf",
-      "description": "Skills for building WPF desktop apps with Syncfusion WPF controls: data grid, charts, scheduler, docking, ribbon and more, with setup, APIs, theming and examples.",
-      "source": "syncfusion/component-skills/wpf"
+      "source": "syncfusion/component-skills/wpf",
+      "description": "Skills for building WPF desktop apps with Syncfusion WPF controls: data grid, charts, scheduler, docking, ribbon and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-xamarin-to-maui",
-      "description": "Skills for moving Xamarin.Forms apps to .NET MAUI: project and framework changes, platform-specific code, renderers to handlers, and Syncfusion Xamarin controls to their .NET MAUI equivalents.",
-      "source": "syncfusion/migration-skills/xamarin-to-maui"
+      "source": "syncfusion/migration-skills/xamarin-to-maui",
+      "description": "Skills for moving Xamarin.Forms apps to .NET MAUI: project and framework changes, platform-specific code, renderers to handlers, and Syncfusion Xamarin controls to their .NET MAUI equivalents."
     },
     {
       "name": "ticket-assistant",
-      "description": "Check whether a Jira or Linear ticket is ready to build, list the exact questions if not, and write a short implementation brief. Changes the tracker only after you confirm.",
-      "source": "plugins/ticket-assistant"
+      "source": "plugins/ticket-assistant",
+      "description": "Check whether a Jira or Linear ticket is ready to build, list the exact questions if not, and write a short implementation brief. Changes the tracker only after you confirm."
     },
     {
       "name": "todoist",
-      "description": "Connect agents to Todoist to read, add and change tasks, and to reorganize projects.",
-      "source": "third_party/todoist"
+      "source": "third_party/todoist",
+      "description": "Connect agents to Todoist to read, add and change tasks, and to reorganize projects."
     },
     {
       "name": "vercel",
-      "description": "Inspect Vercel projects, deployments, and build logs, and search Vercel docs.",
-      "source": "third_party/vercel"
+      "source": "third_party/vercel",
+      "description": "Inspect Vercel projects, deployments, and build logs, and search Vercel docs."
     }
   ]
 }
