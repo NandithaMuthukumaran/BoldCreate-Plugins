@@ -30,57 +30,57 @@
     {
       "name": "boldagent-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support (support.boldagent.ai).",
-      "source": "third_party/boldagent-support"
+      "source": "plugins/boldagent-support"
     },
     {
       "name": "boldbi-community-license",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Community License (communitylicense.boldbi.com).",
-      "source": "third_party/boldbi-community-license"
+      "source": "plugins/boldbi-community-license"
     },
     {
       "name": "boldbi-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support (support.boldbi.com).",
-      "source": "third_party/boldbi-support"
+      "source": "plugins/boldbi-support"
     },
     {
       "name": "boldcreate-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support (support.boldcreate.ai).",
-      "source": "third_party/boldcreate-support"
+      "source": "plugins/boldcreate-support"
     },
     {
       "name": "bolddesk-startup",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup (startup.bolddesk.com).",
-      "source": "third_party/bolddesk-startup"
+      "source": "plugins/bolddesk-startup"
     },
     {
       "name": "bolddesk-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support (support.bolddesk.com).",
-      "source": "third_party/bolddesk-support"
+      "source": "plugins/bolddesk-support"
     },
     {
       "name": "bolddocserver-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support (support.bolddocserver.com).",
-      "source": "third_party/bolddocserver-support"
+      "source": "plugins/bolddocserver-support"
     },
     {
       "name": "boldreports-community-license",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License (communitylicense.boldreports.com).",
-      "source": "third_party/boldreports-community-license"
+      "source": "plugins/boldreports-community-license"
     },
     {
       "name": "boldreports-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Support (support.boldreports.com).",
-      "source": "third_party/boldreports-support"
+      "source": "plugins/boldreports-support"
     },
     {
       "name": "boldsalescrm-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Sales CRM Support (support.boldsalescrm.com).",
-      "source": "third_party/boldsalescrm-support"
+      "source": "plugins/boldsalescrm-support"
     },
     {
       "name": "boldsign-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support (support.boldsign.com).",
-      "source": "third_party/boldsign-support"
+      "source": "plugins/boldsign-support"
     },
     {
       "name": "clickhouse",
@@ -110,7 +110,7 @@
     {
       "name": "devtutorials-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support (support.devtutorials.ai).",
-      "source": "third_party/devtutorials-support"
+      "source": "plugins/devtutorials-support"
     },
     {
       "name": "exa",
@@ -430,12 +430,12 @@
     {
       "name": "syncfusion-blazor-toolkit-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Blazor Toolkit Support (blazortoolkit.syncfusion.com).",
-      "source": "third_party/syncfusion-blazor-toolkit-support"
+      "source": "plugins/syncfusion-blazor-toolkit-support"
     },
     {
       "name": "syncfusion-community-license",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Community License (communitylicense.syncfusion.com).",
-      "source": "third_party/syncfusion-community-license"
+      "source": "plugins/syncfusion-community-license"
     },
     {
       "name": "syncfusion-document-sdk",
@@ -460,12 +460,12 @@
     {
       "name": "syncfusion-legal",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal (syncfusionlegal.bolddesk.com).",
-      "source": "third_party/syncfusion-legal"
+      "source": "plugins/syncfusion-legal"
     },
     {
       "name": "syncfusion-legal-forms",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal Forms (legalforms.syncfusion.com).",
-      "source": "third_party/syncfusion-legal-forms"
+      "source": "plugins/syncfusion-legal-forms"
     },
     {
       "name": "syncfusion-maui",
@@ -480,12 +480,12 @@
     {
       "name": "syncfusion-maui-toolkit-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion MAUI Toolkit Support (mauitoolkit.syncfusion.com).",
-      "source": "third_party/syncfusion-maui-toolkit-support"
+      "source": "plugins/syncfusion-maui-toolkit-support"
     },
     {
       "name": "syncfusion-onboarding",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Onboarding (onboarding.syncfusion.com).",
-      "source": "third_party/syncfusion-onboarding"
+      "source": "plugins/syncfusion-onboarding"
     },
     {
       "name": "syncfusion-pdf-viewer-sdk",
@@ -505,7 +505,7 @@
     {
       "name": "syncfusion-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Support (support.syncfusion.com).",
-      "source": "third_party/syncfusion-support"
+      "source": "plugins/syncfusion-support"
     },
     {
       "name": "syncfusion-vue",

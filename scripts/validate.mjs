@@ -76,7 +76,8 @@ for (const { name, dir: base } of plugins) {
     fail(`${base}/CHANGELOG.md has no entry for version ${manifest.version}`);
   }
 
-  const isVendor = isCommunityPlugin(base) || isSkillPack(base);
+  // MCP plugins are connectors and are checked like third-party plugins, wherever they live.
+  const isVendor = isCommunityPlugin(base) || isSkillPack(base) || isMcpPlugin(manifest);
   if (!isMcpPlugin(manifest)) {
     if (existsSync(join(root, base, "mcp.json"))) fail(`${base}/mcp.json exists but the manifest declares no mcpServers`);
     for (const key of ["transport", "auth", "alternativeAuth", "oauthScopes", "wave", "hostedBy"]) {
