@@ -78,7 +78,7 @@ Auth is OAuth 2.0 (automatic registration). The first time the agent calls a too
 
 ## Logo
 
-The Syncfusion logo, the same file the Syncfusion skill packs in this repository use. It is a trademark of Syncfusion. This plugin uses it because the website has no stable favicon URL to load.
+The logo is loaded from https://support.bolddesk.com/images/bold-desk-favicon_v2.ico, so it follows the icon on support.bolddesk.com and needs no update here. The logo is a trademark of its owner.
 
 ## License
 

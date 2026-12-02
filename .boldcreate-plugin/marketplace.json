@@ -208,7 +208,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup (startup.bolddesk.com).",
       "source": "third_party/bolddesk-startup",
-      "logo": "third_party/bolddesk-startup/assets/logo.png",
+      "logo": "https://startup.bolddesk.com/images/bold-desk-favicon_v2.ico",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -232,7 +232,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support (support.bolddesk.com).",
       "source": "third_party/bolddesk-support",
-      "logo": "third_party/bolddesk-support/assets/logo.png",
+      "logo": "https://support.bolddesk.com/images/bold-desk-favicon_v2.ico",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -2137,7 +2137,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal (syncfusionlegal.bolddesk.com).",
       "source": "third_party/syncfusion-legal",
-      "logo": "third_party/syncfusion-legal/assets/logo.png",
+      "logo": "https://syncfusionlegal.bolddesk.com/images/bold-desk-favicon_v2.ico",
       "category": "customer-support",
       "components": [
         "mcp"
