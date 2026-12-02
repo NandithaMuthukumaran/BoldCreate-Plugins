@@ -78,7 +78,7 @@ Auth is OAuth 2.0 (automatic registration). The first time the agent calls a too
 
 ## Logo
 
-A generic support icon made for this repository. It is not a trademark logo.
+The logo is loaded from https://www.boldagent.ai/favicon.svg, so it follows the icon on boldagent.ai and needs no update here. The logo is a trademark of its owner.
 
 ## License
 

@@ -18,7 +18,6 @@
     "knowledge base",
     "mcp"
   ],
-  "icon": "./assets/logo.svg",
   "mcpServers": {
     "boldcreate-support": {
       "type": "http",
