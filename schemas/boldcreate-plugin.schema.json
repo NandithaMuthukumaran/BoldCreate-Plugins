@@ -20,7 +20,7 @@
     "homepage": { "type": "string", "format": "uri" },
     "repository": { "type": "string", "format": "uri" },
     "license": { "type": "string" },
-    "logo": { "type": "string", "pattern": "^assets/[^/]+\\.(svg|png)$", "description": "Logo path relative to the plugin folder." },
+    "logo": { "type": "string", "pattern": "^(assets/[^/]+\\.(svg|png)|https://[^\\s]+)$", "description": "Logo path relative to the plugin folder, or an https URL that the host loads from the vendor's website." },
     "category": { "type": "string" },
     "keywords": { "type": "array", "items": { "type": "string" } },
     "hostedBy": { "enum": ["vendor", "customer", "boldcreate", "local"] },

@@ -112,7 +112,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support (support.boldagent.ai).",
       "source": "third_party/boldagent-support",
-      "logo": "third_party/boldagent-support/assets/logo.svg",
+      "logo": "https://www.boldagent.ai/favicon.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -136,7 +136,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Community License (communitylicense.boldbi.com).",
       "source": "third_party/boldbi-community-license",
-      "logo": "third_party/boldbi-community-license/assets/logo.svg",
+      "logo": "https://www.boldbi.com/favicon.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -160,7 +160,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support (support.boldbi.com).",
       "source": "third_party/boldbi-support",
-      "logo": "third_party/boldbi-support/assets/logo.svg",
+      "logo": "https://www.boldbi.com/favicon.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -184,7 +184,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support (support.boldcreate.ai).",
       "source": "third_party/boldcreate-support",
-      "logo": "third_party/boldcreate-support/assets/logo.svg",
+      "logo": "https://boldcreate.ai/favicon.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -280,7 +280,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License (communitylicense.boldreports.com).",
       "source": "third_party/boldreports-community-license",
-      "logo": "third_party/boldreports-community-license/assets/logo.svg",
+      "logo": "https://www.boldreports.com/favicon.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -304,7 +304,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Support (support.boldreports.com).",
       "source": "third_party/boldreports-support",
-      "logo": "third_party/boldreports-support/assets/logo.svg",
+      "logo": "https://www.boldreports.com/favicon.svg",
       "category": "customer-support",
       "components": [
         "mcp"
