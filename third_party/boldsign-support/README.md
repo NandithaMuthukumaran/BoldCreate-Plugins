@@ -78,11 +78,7 @@ Auth is OAuth 2.0 (automatic registration). The first time the agent calls a too
 
 ## Logo
 
-The logo is loaded from the icon that support.boldsign.com declares:
-
-https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Ffaviconce0531f7e045b6d7e7_8b85f3f8.png?generation=1619622523526851&alt=media
-
-The logo is a trademark of its owner.
+A copy of the icon at https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Ffaviconce0531f7e045b6d7e7_8b85f3f8.png?generation=1619622523526851&alt=media, saved as `assets/logo.png`. The marketplace loads logos from this repository, not from a website, so replace the file if the site changes its icon. The logo is a trademark of its owner.
 
 ## License
 

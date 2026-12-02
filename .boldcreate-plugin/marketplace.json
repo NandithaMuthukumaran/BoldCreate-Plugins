@@ -113,7 +113,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support (support.boldagent.ai).",
       "source": "third_party/boldagent-support",
-      "logo": "https://www.boldagent.ai/favicon.svg",
+      "logo": "third_party/boldagent-support/assets/logo.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -137,7 +137,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Community License (communitylicense.boldbi.com).",
       "source": "third_party/boldbi-community-license",
-      "logo": "https://www.boldbi.com/favicon.svg",
+      "logo": "third_party/boldbi-community-license/assets/logo.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -161,7 +161,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support (support.boldbi.com).",
       "source": "third_party/boldbi-support",
-      "logo": "https://www.boldbi.com/favicon.svg",
+      "logo": "third_party/boldbi-support/assets/logo.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -185,7 +185,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support (support.boldcreate.ai).",
       "source": "third_party/boldcreate-support",
-      "logo": "https://boldcreate.ai/favicon.svg",
+      "logo": "third_party/boldcreate-support/assets/logo.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -209,7 +209,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup (startup.bolddesk.com).",
       "source": "third_party/bolddesk-startup",
-      "logo": "https://startup.bolddesk.com/images/bold-desk-favicon_v2.ico",
+      "logo": "third_party/bolddesk-startup/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -233,7 +233,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support (support.bolddesk.com).",
       "source": "third_party/bolddesk-support",
-      "logo": "https://support.bolddesk.com/images/bold-desk-favicon_v2.ico",
+      "logo": "third_party/bolddesk-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -257,7 +257,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support (support.bolddocserver.com).",
       "source": "third_party/bolddocserver-support",
-      "logo": "https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Ffavicon_79454d8b.ico?generation=1794467605714406&alt=media",
+      "logo": "third_party/bolddocserver-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -281,7 +281,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License (communitylicense.boldreports.com).",
       "source": "third_party/boldreports-community-license",
-      "logo": "https://www.boldreports.com/favicon.svg",
+      "logo": "third_party/boldreports-community-license/assets/logo.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -305,7 +305,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Support (support.boldreports.com).",
       "source": "third_party/boldreports-support",
-      "logo": "https://www.boldreports.com/favicon.svg",
+      "logo": "third_party/boldreports-support/assets/logo.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -329,7 +329,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Sales CRM Support (support.boldsalescrm.com).",
       "source": "third_party/boldsalescrm-support",
-      "logo": "https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Fboldsales_logo_924d2f47.svg?generation=1752032968082311&alt=media",
+      "logo": "third_party/boldsalescrm-support/assets/logo.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -353,7 +353,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support (support.boldsign.com).",
       "source": "third_party/boldsign-support",
-      "logo": "https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Ffaviconce0531f7e045b6d7e7_8b85f3f8.png?generation=1619622523526851&alt=media",
+      "logo": "third_party/boldsign-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -474,7 +474,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support (support.devtutorials.ai).",
       "source": "third_party/devtutorials-support",
-      "logo": "https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Fapp-icon_701395da.svg?generation=1792564947292442&alt=media",
+      "logo": "third_party/devtutorials-support/assets/logo.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -1868,7 +1868,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal (syncfusionlegal.bolddesk.com).",
       "source": "third_party/syncfusion-legal",
-      "logo": "https://syncfusionlegal.bolddesk.com/images/bold-desk-favicon_v2.ico",
+      "logo": "third_party/syncfusion-legal/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"

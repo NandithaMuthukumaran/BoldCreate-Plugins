@@ -10,7 +10,7 @@
   "homepage": "https://developer.bolddesk.com/mcp-server/",
   "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
   "license": "MIT",
-  "logo": "https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Fboldsales_logo_924d2f47.svg?generation=1752032968082311&alt=media",
+  "logo": "assets/logo.svg",
   "category": "customer-support",
   "keywords": [
     "boldsalescrm-support",

@@ -10,7 +10,7 @@
   "homepage": "https://developer.bolddesk.com/mcp-server/",
   "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
   "license": "MIT",
-  "logo": "https://support.bolddesk.com/images/bold-desk-favicon_v2.ico",
+  "logo": "assets/logo.png",
   "category": "customer-support",
   "keywords": [
     "bolddesk-support",

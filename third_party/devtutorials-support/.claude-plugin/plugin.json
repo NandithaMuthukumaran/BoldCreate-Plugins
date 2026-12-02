@@ -18,6 +18,7 @@
     "knowledge base",
     "mcp"
   ],
+  "icon": "./assets/logo.svg",
   "mcpServers": {
     "devtutorials-support": {
       "type": "http",
