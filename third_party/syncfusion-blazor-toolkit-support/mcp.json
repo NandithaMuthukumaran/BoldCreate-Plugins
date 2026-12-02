@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "syncfusion-blazor-toolkit-support": {
+      "type": "http",
+      "url": "https://blazortoolkit.syncfusion.com/mcp"
+    }
+  }
+}

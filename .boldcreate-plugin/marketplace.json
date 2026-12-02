@@ -108,12 +108,252 @@
       "supportedByGateway": true
     },
     {
-      "name": "bolddesk",
-      "displayName": "BoldDesk",
-      "version": "0.7.2",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base in BoldDesk.",
-      "source": "third_party/bolddesk",
-      "logo": "third_party/bolddesk/assets/logo.svg",
+      "name": "boldagent-support",
+      "displayName": "Bold Agent Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support (support.boldagent.ai).",
+      "source": "third_party/boldagent-support",
+      "logo": "third_party/boldagent-support/assets/logo.svg",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "boldbi-community-license",
+      "displayName": "Bold BI Community License",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Community License (communitylicense.boldbi.com).",
+      "source": "third_party/boldbi-community-license",
+      "logo": "third_party/boldbi-community-license/assets/logo.svg",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "boldbi-support",
+      "displayName": "Bold BI Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support (support.boldbi.com).",
+      "source": "third_party/boldbi-support",
+      "logo": "third_party/boldbi-support/assets/logo.svg",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "boldcreate-support",
+      "displayName": "BoldCreate Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support (support.boldcreate.ai).",
+      "source": "third_party/boldcreate-support",
+      "logo": "third_party/boldcreate-support/assets/logo.svg",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "bolddesk-startup",
+      "displayName": "BoldDesk Startup",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup (startup.bolddesk.com).",
+      "source": "third_party/bolddesk-startup",
+      "logo": "third_party/bolddesk-startup/assets/logo.png",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "bolddesk-support",
+      "displayName": "BoldDesk Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support (support.bolddesk.com).",
+      "source": "third_party/bolddesk-support",
+      "logo": "third_party/bolddesk-support/assets/logo.png",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "bolddocserver-support",
+      "displayName": "Bold Document Server Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support (support.bolddocserver.com).",
+      "source": "third_party/bolddocserver-support",
+      "logo": "third_party/bolddocserver-support/assets/logo.png",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "boldreports-community-license",
+      "displayName": "Bold Reports Community License",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License (communitylicense.boldreports.com).",
+      "source": "third_party/boldreports-community-license",
+      "logo": "third_party/boldreports-community-license/assets/logo.svg",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "boldreports-support",
+      "displayName": "Bold Reports Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Support (support.boldreports.com).",
+      "source": "third_party/boldreports-support",
+      "logo": "third_party/boldreports-support/assets/logo.svg",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "boldsalescrm-support",
+      "displayName": "Bold Sales CRM Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Sales CRM Support (support.boldsalescrm.com).",
+      "source": "third_party/boldsalescrm-support",
+      "logo": "third_party/boldsalescrm-support/assets/logo.svg",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "boldsign-support",
+      "displayName": "BoldSign Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support (support.boldsign.com).",
+      "source": "third_party/boldsign-support",
+      "logo": "third_party/boldsign-support/assets/logo.svg",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -225,6 +465,30 @@
       "rollout": {
         "phase": 1,
         "wave": "A"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "devtutorials-support",
+      "displayName": "Dev Tutorials Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support (support.devtutorials.ai).",
+      "source": "third_party/devtutorials-support",
+      "logo": "third_party/devtutorials-support/assets/logo.svg",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
       },
       "supportedByGateway": true
     },
@@ -1475,6 +1739,54 @@
       "supportedByGateway": false
     },
     {
+      "name": "syncfusion-blazor-toolkit-support",
+      "displayName": "Syncfusion Blazor Toolkit Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Blazor Toolkit Support (blazortoolkit.syncfusion.com).",
+      "source": "third_party/syncfusion-blazor-toolkit-support",
+      "logo": "third_party/syncfusion-blazor-toolkit-support/assets/logo.png",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "syncfusion-community-license",
+      "displayName": "Syncfusion Community License",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Community License (communitylicense.syncfusion.com).",
+      "source": "third_party/syncfusion-community-license",
+      "logo": "third_party/syncfusion-community-license/assets/logo.png",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
       "name": "syncfusion-document-sdk",
       "displayName": "Syncfusion Document SDK",
       "version": "1.0.1",
@@ -1551,6 +1863,54 @@
       "supportedByGateway": false
     },
     {
+      "name": "syncfusion-legal",
+      "displayName": "Syncfusion Legal",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal (syncfusionlegal.bolddesk.com).",
+      "source": "third_party/syncfusion-legal",
+      "logo": "third_party/syncfusion-legal/assets/logo.png",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "syncfusion-legal-forms",
+      "displayName": "Syncfusion Legal Forms",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal Forms (legalforms.syncfusion.com).",
+      "source": "third_party/syncfusion-legal-forms",
+      "logo": "third_party/syncfusion-legal-forms/assets/logo.png",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
       "name": "syncfusion-maui",
       "displayName": "Syncfusion .NET MAUI Controls",
       "version": "1.0.2",
@@ -1587,6 +1947,54 @@
         "phase": 1
       },
       "supportedByGateway": false
+    },
+    {
+      "name": "syncfusion-maui-toolkit-support",
+      "displayName": "Syncfusion MAUI Toolkit Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion MAUI Toolkit Support (mauitoolkit.syncfusion.com).",
+      "source": "third_party/syncfusion-maui-toolkit-support",
+      "logo": "third_party/syncfusion-maui-toolkit-support/assets/logo.png",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
+    },
+    {
+      "name": "syncfusion-onboarding",
+      "displayName": "Syncfusion Onboarding",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Onboarding (onboarding.syncfusion.com).",
+      "source": "third_party/syncfusion-onboarding",
+      "logo": "third_party/syncfusion-onboarding/assets/logo.png",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
     },
     {
       "name": "syncfusion-pdf-viewer-sdk",
@@ -1644,6 +2052,30 @@
         "phase": 1
       },
       "supportedByGateway": false
+    },
+    {
+      "name": "syncfusion-support",
+      "displayName": "Syncfusion Support",
+      "version": "0.1.0",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Support (support.syncfusion.com).",
+      "source": "third_party/syncfusion-support",
+      "logo": "third_party/syncfusion-support/assets/logo.png",
+      "category": "customer-support",
+      "components": [
+        "mcp"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "auth": [
+        "oauth"
+      ],
+      "requiresSecrets": false,
+      "rollout": {
+        "phase": 2,
+        "wave": "B"
+      },
+      "supportedByGateway": true
     },
     {
       "name": "syncfusion-vue",

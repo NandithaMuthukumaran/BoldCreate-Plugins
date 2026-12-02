@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "syncfusion-onboarding": {
+      "type": "http",
+      "url": "https://onboarding.syncfusion.com/mcp"
+    }
+  }
+}

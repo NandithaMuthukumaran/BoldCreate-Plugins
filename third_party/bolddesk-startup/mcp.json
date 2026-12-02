@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bolddesk-startup": {
+      "type": "http",
+      "url": "https://startup.bolddesk.com/mcp"
+    }
+  }
+}
