@@ -78,7 +78,7 @@ Auth is OAuth 2.0 (automatic registration). The first time the agent calls a too
 
 ## Logo
 
-A generic support icon made for this repository. It is not a trademark logo.
+The Syncfusion logo, the same file the Syncfusion skill packs in this repository use. It is a trademark of Syncfusion. This plugin uses it because the website has no stable favicon URL to load.
 
 ## License
 

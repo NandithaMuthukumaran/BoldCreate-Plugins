@@ -209,7 +209,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup (startup.bolddesk.com).",
       "source": "third_party/bolddesk-startup",
-      "logo": "third_party/bolddesk-startup/assets/logo.svg",
+      "logo": "third_party/bolddesk-startup/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -233,7 +233,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support (support.bolddesk.com).",
       "source": "third_party/bolddesk-support",
-      "logo": "third_party/bolddesk-support/assets/logo.svg",
+      "logo": "third_party/bolddesk-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -257,7 +257,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support (support.bolddocserver.com).",
       "source": "third_party/bolddocserver-support",
-      "logo": "third_party/bolddocserver-support/assets/logo.svg",
+      "logo": "third_party/bolddocserver-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -329,7 +329,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Sales CRM Support (support.boldsalescrm.com).",
       "source": "third_party/boldsalescrm-support",
-      "logo": "third_party/boldsalescrm-support/assets/logo.svg",
+      "logo": "third_party/boldsalescrm-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -353,7 +353,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support (support.boldsign.com).",
       "source": "third_party/boldsign-support",
-      "logo": "third_party/boldsign-support/assets/logo.svg",
+      "logo": "third_party/boldsign-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -474,7 +474,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support (support.devtutorials.ai).",
       "source": "third_party/devtutorials-support",
-      "logo": "third_party/devtutorials-support/assets/logo.svg",
+      "logo": "third_party/devtutorials-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -1744,7 +1744,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Blazor Toolkit Support (blazortoolkit.syncfusion.com).",
       "source": "third_party/syncfusion-blazor-toolkit-support",
-      "logo": "third_party/syncfusion-blazor-toolkit-support/assets/logo.svg",
+      "logo": "third_party/syncfusion-blazor-toolkit-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -1768,7 +1768,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Community License (communitylicense.syncfusion.com).",
       "source": "third_party/syncfusion-community-license",
-      "logo": "third_party/syncfusion-community-license/assets/logo.svg",
+      "logo": "third_party/syncfusion-community-license/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -1868,7 +1868,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal (syncfusionlegal.bolddesk.com).",
       "source": "third_party/syncfusion-legal",
-      "logo": "third_party/syncfusion-legal/assets/logo.svg",
+      "logo": "third_party/syncfusion-legal/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -1892,7 +1892,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal Forms (legalforms.syncfusion.com).",
       "source": "third_party/syncfusion-legal-forms",
-      "logo": "third_party/syncfusion-legal-forms/assets/logo.svg",
+      "logo": "third_party/syncfusion-legal-forms/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -1954,7 +1954,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion MAUI Toolkit Support (mauitoolkit.syncfusion.com).",
       "source": "third_party/syncfusion-maui-toolkit-support",
-      "logo": "third_party/syncfusion-maui-toolkit-support/assets/logo.svg",
+      "logo": "third_party/syncfusion-maui-toolkit-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -1978,7 +1978,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Onboarding (onboarding.syncfusion.com).",
       "source": "third_party/syncfusion-onboarding",
-      "logo": "third_party/syncfusion-onboarding/assets/logo.svg",
+      "logo": "third_party/syncfusion-onboarding/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
@@ -2059,7 +2059,7 @@
       "version": "0.1.0",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Support (support.syncfusion.com).",
       "source": "third_party/syncfusion-support",
-      "logo": "third_party/syncfusion-support/assets/logo.svg",
+      "logo": "third_party/syncfusion-support/assets/logo.png",
       "category": "customer-support",
       "components": [
         "mcp"
