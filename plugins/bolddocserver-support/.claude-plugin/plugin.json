@@ -2,7 +2,7 @@
   "name": "bolddocserver-support",
   "displayName": "Bold Document Server Support",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support (support.bolddocserver.com).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support.",
   "author": {
     "name": "Syncfusion"
   },

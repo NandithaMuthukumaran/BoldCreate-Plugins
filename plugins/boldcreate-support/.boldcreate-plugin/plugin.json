@@ -3,7 +3,7 @@
   "name": "boldcreate-support",
   "displayName": "BoldCreate Support",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support (support.boldcreate.ai).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support.",
   "author": {
     "name": "Syncfusion"
   },

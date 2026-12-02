@@ -2,7 +2,7 @@
   "name": "syncfusion-legal-forms",
   "displayName": "Syncfusion Legal Forms",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal Forms (legalforms.syncfusion.com).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal Forms.",
   "author": {
     "name": "Syncfusion"
   },

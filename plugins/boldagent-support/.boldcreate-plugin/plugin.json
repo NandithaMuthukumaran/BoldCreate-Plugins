@@ -3,7 +3,7 @@
   "name": "boldagent-support",
   "displayName": "Bold Agent Support",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support (support.boldagent.ai).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support.",
   "author": {
     "name": "Syncfusion"
   },

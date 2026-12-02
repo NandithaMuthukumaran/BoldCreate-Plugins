@@ -3,7 +3,7 @@
   "name": "boldreports-community-license",
   "displayName": "Bold Reports Community License",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License (communitylicense.boldreports.com).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License.",
   "author": {
     "name": "Syncfusion"
   },

@@ -3,7 +3,7 @@
   "name": "boldsign-support",
   "displayName": "BoldSign Support",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support (support.boldsign.com).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support.",
   "author": {
     "name": "Syncfusion"
   },

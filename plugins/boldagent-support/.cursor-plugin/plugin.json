@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support (support.boldagent.ai).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support.",
   "author": {
     "name": "Syncfusion"
   },

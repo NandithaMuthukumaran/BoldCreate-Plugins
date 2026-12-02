@@ -2,7 +2,7 @@
   "name": "bolddesk-support",
   "displayName": "BoldDesk Support",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support (support.bolddesk.com).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support.",
   "author": {
     "name": "Syncfusion"
   },

@@ -3,7 +3,7 @@
   "name": "boldbi-support",
   "displayName": "Bold BI Support",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support (support.boldbi.com).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support.",
   "author": {
     "name": "Syncfusion"
   },

@@ -2,7 +2,7 @@
   "name": "bolddesk-startup",
   "displayName": "BoldDesk Startup",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup (startup.bolddesk.com).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup.",
   "author": {
     "name": "Syncfusion"
   },

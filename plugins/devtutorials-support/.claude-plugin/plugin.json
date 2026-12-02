@@ -2,7 +2,7 @@
   "name": "devtutorials-support",
   "displayName": "Dev Tutorials Support",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support (support.devtutorials.ai).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support.",
   "author": {
     "name": "Syncfusion"
   },
