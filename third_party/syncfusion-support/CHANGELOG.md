@@ -6,7 +6,7 @@ All notable changes to this plugin will be documented here.
 
 - Renamed from `bolddesk` (BoldDesk) to `syncfusion-support`. The plugin now connects to Syncfusion Support at support.syncfusion.com.
 - Removed the `BOLDDESK_HOST` setting. The endpoint is fixed at `https://support.syncfusion.com/mcp`.
-- Uses a generic support icon instead of the BoldDesk logo.
+- Uses the Syncfusion logo instead of the BoldDesk logo.
 - The endpoint is fixed at `https://support.syncfusion.com/mcp`, so there is no host setting to enter.
 - The auth mode is OAuth 2.0 (dynamic client registration). An API key in the `x-api-key` header is also supported by BoldDesk.
 
