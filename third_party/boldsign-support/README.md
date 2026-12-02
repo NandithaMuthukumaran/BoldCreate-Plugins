@@ -82,4 +82,6 @@ A generic support icon made for this repository. It is not a trademark logo.
 
 ## License
 
-MIT
+The files in this plugin folder are MIT licensed, copyright Syncfusion, Inc.
+
+The MIT licence covers this plugin only. It does not cover the BoldSign Support service at support.boldsign.com, its content, or the Syncfusion and Bold product names and marks. Your use of the service follows the terms of that site.
