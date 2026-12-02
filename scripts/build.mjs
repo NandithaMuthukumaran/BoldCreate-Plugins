@@ -233,48 +233,31 @@ export function boldcreateManifest({ dir }) {
   };
 }
 
+// The only fields a marketplace entry may carry. Claude Code, Cursor and BoldCreate Connect read
+// name, source and description there; everything else lives in the plugin's own manifest.
+export const MARKETPLACE_ENTRY_FIELDS = ["name", "source", "description"];
+
+// Keeps only the allowed fields, in a fixed order, so anything extra is dropped automatically.
+const toEntry = (entry) => Object.fromEntries(MARKETPLACE_ENTRY_FIELDS.map((k) => [k, entry[k]]));
+
 export function marketplaces(plugins) {
   const entries = plugins.map((p) => {
     const m = readJSON(join(root, p.dir, ".cursor-plugin/plugin.json"));
-    return { name: m.name, description: m.description, dir: p.dir };
+    return { name: m.name, description: m.description, source: p.dir };
   });
-  const cursor = {
+  const index = (source) => ({
     name: MARKETPLACE.name,
     owner: MARKETPLACE.owner,
     metadata: { description: MARKETPLACE.description },
-    plugins: entries.map((e) => ({ name: e.name, description: e.description, source: e.dir })),
-  };
-  const claude = {
-    name: MARKETPLACE.name,
-    owner: MARKETPLACE.owner,
-    metadata: { description: MARKETPLACE.description },
-    plugins: entries.map((e) => ({ name: e.name, source: `./${e.dir}`, description: e.description })),
-  };
+    plugins: entries.map((e) => toEntry(source(e))),
+  });
+  const cursor = index((e) => e);
+  const claude = index((e) => ({ ...e, source: `./${e.source}` }));
   const boldcreate = {
     $schema: "../schemas/boldcreate-marketplace.schema.json",
-    name: MARKETPLACE.name,
-    owner: MARKETPLACE.owner,
-    metadata: { description: MARKETPLACE.description, formatVersion: 1 },
-    plugins: plugins.map((p) => {
-      const m = boldcreateManifest(p);
-      const mcp = m.components.mcp;
-      return {
-        name: m.name,
-        displayName: m.displayName,
-        version: m.version,
-        description: m.description,
-        source: p.dir,
-        logo: `${p.dir}/${m.logo}`,
-        category: m.category,
-        components: Object.entries(m.components).filter(([, v]) => v.length).map(([k]) => k),
-        transports: [...new Set(mcp.map((c) => c.transport))],
-        auth: [...new Set(mcp.map((c) => c.auth.type))],
-        requiresSecrets: Object.values(m.variables).some((v) => v.secret),
-        rollout: m.rollout,
-        supportedByGateway: m.supportedByGateway,
-      };
-    }),
+    ...index((e) => e),
   };
+  boldcreate.metadata = { ...boldcreate.metadata, formatVersion: 1 };
   return { cursor, claude, boldcreate };
 }
 
