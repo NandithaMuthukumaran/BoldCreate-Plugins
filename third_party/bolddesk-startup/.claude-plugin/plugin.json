@@ -18,7 +18,6 @@
     "knowledge base",
     "mcp"
   ],
-  "icon": "./assets/logo.png",
   "mcpServers": {
     "bolddesk-startup": {
       "type": "http",
