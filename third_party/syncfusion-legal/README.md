@@ -78,7 +78,7 @@ Auth is OAuth 2.0 (automatic registration). The first time the agent calls a too
 
 ## Logo
 
-The logo is loaded from https://syncfusionlegal.bolddesk.com/images/bold-desk-favicon_v2.ico, so it follows the icon on syncfusionlegal.bolddesk.com and needs no update here. The logo is a trademark of its owner.
+A copy of the icon at https://syncfusionlegal.bolddesk.com/images/bold-desk-favicon_v2.ico, saved as `assets/logo.png`. The marketplace loads logos from this repository, not from a website, so replace the file if the site changes its icon. The logo is a trademark of its owner.
 
 ## License
 

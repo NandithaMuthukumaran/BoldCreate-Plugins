@@ -18,6 +18,7 @@
     "knowledge base",
     "mcp"
   ],
+  "icon": "./assets/logo.svg",
   "mcpServers": {
     "boldbi-support": {
       "type": "http",

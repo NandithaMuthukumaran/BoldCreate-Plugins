@@ -12,7 +12,7 @@
   "homepage": "https://developer.bolddesk.com/mcp-server/",
   "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
   "license": "MIT",
-  "logo": "https://www.boldbi.com/favicon.svg",
+  "logo": "assets/logo.svg",
   "keywords": [
     "boldbi-community-license",
     "bolddesk",

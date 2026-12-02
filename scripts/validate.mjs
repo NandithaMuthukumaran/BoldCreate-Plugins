@@ -6,7 +6,7 @@ import { resolve, dirname, join } from "path";
 import { fileURLToPath } from "url";
 import Ajv from "ajv";
 import addFormats from "ajv-formats";
-import { listPlugins, expectedFiles, isMcpPlugin, isLogoUrl, isCommunityPlugin, isSkillPack, CURSOR_HOOKS } from "./build.mjs";
+import { listPlugins, expectedFiles, isMcpPlugin, isCommunityPlugin, isSkillPack, CURSOR_HOOKS } from "./build.mjs";
 import { checkKit, checkCommunity } from "./check-kit.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -63,9 +63,7 @@ for (const { name, dir: base } of plugins) {
     if (!/^Copyright \(c\) 2001-\d{4} Syncfusion Inc\.\s*$/.test(licenseFile)) fail(`${base}: "SEE LICENSE IN LICENSE" needs a LICENSE file that holds only the line "Copyright (c) 2001-<year> Syncfusion Inc."`);
   } else if (manifest.license !== "MIT") fail(`${base}: license must be MIT, or "SEE LICENSE IN LICENSE" for Syncfusion-owned plugins`);
   if (!manifest.logo) fail(`${base}: logo must be set, e.g. "assets/logo.svg"`);
-  else if (isLogoUrl(manifest.logo)) {
-    if (!/^https:\/\/[^\s/]+\/[^\s?#]+\.(svg|png|ico)(\?\S*)?$/.test(manifest.logo)) fail(`${base}: logo URL must be https and end in .svg, .png or .ico`);
-  } else if (!/^assets\/[^/]+\.(svg|png)$/.test(manifest.logo)) fail(`${base}: logo must be an .svg or .png under assets/, or an https URL`);
+  else if (!/^assets\/[^/]+\.(svg|png)$/.test(manifest.logo)) fail(`${base}: logo must be an .svg or .png under assets/`);
   else if (!existsSync(join(root, base, manifest.logo))) fail(`${base}/${manifest.logo} does not exist`);
 
   for (const f of ["README.md", "CHANGELOG.md", "LICENSE"]) {

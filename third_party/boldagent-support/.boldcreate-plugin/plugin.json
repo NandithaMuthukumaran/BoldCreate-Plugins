@@ -10,7 +10,7 @@
   "homepage": "https://developer.bolddesk.com/mcp-server/",
   "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
   "license": "MIT",
-  "logo": "https://www.boldagent.ai/favicon.svg",
+  "logo": "assets/logo.svg",
   "category": "customer-support",
   "keywords": [
     "boldagent-support",

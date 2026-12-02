@@ -71,7 +71,6 @@ export const CLAUDE_HOOKS = "hooks/claude-hooks.json";
 export const CURSOR_HOOKS = "hooks/hooks.json";
 
 export const isMcpPlugin = (cursor) => cursor.mcpServers !== undefined;
-export const isLogoUrl = (logo) => /^https:\/\//.test(logo);
 
 // A community plugin is a non-MCP plugin under third_party/, copied from another marketplace.
 export const isCommunityPlugin = (dir) => dir.startsWith(`${PLUGINS_DIR}/`);
@@ -122,8 +121,7 @@ export function claudeManifest({ dir }) {
     license: cursor.license,
     keywords: cursor.keywords,
   };
-  // A logo URL has no file to point at, so only a local logo becomes the Claude Code icon.
-  if (cursor.logo && !isLogoUrl(cursor.logo)) manifest.icon = `./${cursor.logo}`;
+  if (cursor.logo) manifest.icon = `./${cursor.logo}`;
 
   // Claude Code scans skills/ by default. Agents are listed one by one so that
   // only top-level agent files load. Claude Code has no rule component; the
@@ -266,7 +264,7 @@ export function marketplaces(plugins) {
         version: m.version,
         description: m.description,
         source: p.dir,
-        logo: isLogoUrl(m.logo) ? m.logo : `${p.dir}/${m.logo}`,
+        logo: `${p.dir}/${m.logo}`,
         category: m.category,
         components: Object.entries(m.components).filter(([, v]) => v.length).map(([k]) => k),
         transports: [...new Set(mcp.map((c) => c.transport))],
