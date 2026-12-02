@@ -75,7 +75,3 @@ Auth is OAuth 2.0 (automatic registration). The first time the agent calls a too
 ## Docs
 
 - BoldDesk MCP Server: https://developer.bolddesk.com/mcp-server/
-
-## Logo
-
-A copy of the icon at https://cdn.bolddesk.com/org%2Fc999e160-c285-4d6c-bb55-8469d8857c68%2Fimages%2Fapp-icon_701395da.svg?generation=1792564947292442&alt=media, saved as `assets/logo.svg`. The marketplace loads logos from this repository, not from a website, so replace the file if the site changes its icon. The logo is a trademark of its owner.

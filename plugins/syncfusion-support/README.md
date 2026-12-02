@@ -75,7 +75,3 @@ Auth is OAuth 2.0 (automatic registration). The first time the agent calls a too
 ## Docs
 
 - BoldDesk MCP Server: https://developer.bolddesk.com/mcp-server/
-
-## Logo
-
-The Syncfusion logo, the same file the Syncfusion skill packs in this repository use. It is a trademark of Syncfusion.
