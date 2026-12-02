@@ -79,9 +79,3 @@ Auth is OAuth 2.0 (automatic registration). The first time the agent calls a too
 ## Logo
 
 A copy of the icon at https://www.bolddesk.com/wp-content/uploads/2026/03/cropped-BoldDesk-1-192x192.png, saved as `assets/logo.png`. The marketplace loads logos from this repository, not from a website, so replace the file if the site changes its icon. The logo is a trademark of its owner.
-
-## License
-
-The files in this plugin folder are MIT licensed, copyright Syncfusion, Inc.
-
-The MIT licence covers this plugin only. It does not cover the BoldDesk Startup service at startup.bolddesk.com, its content, or the Syncfusion and Bold product names and marks. Your use of the service follows the terms of that site.

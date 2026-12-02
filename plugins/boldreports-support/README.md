@@ -79,9 +79,3 @@ Auth is OAuth 2.0 (automatic registration). The first time the agent calls a too
 ## Logo
 
 A copy of the icon at https://www.boldreports.com/favicon.svg, saved as `assets/logo.svg`. The marketplace loads logos from this repository, not from a website, so replace the file if the site changes its icon. The logo is a trademark of its owner.
-
-## License
-
-The files in this plugin folder are MIT licensed, copyright Syncfusion, Inc.
-
-The MIT licence covers this plugin only. It does not cover the Bold Reports Support service at support.boldreports.com, its content, or the Syncfusion and Bold product names and marks. Your use of the service follows the terms of that site.
