@@ -79,7 +79,3 @@ Auth is OAuth 2.0 (automatic registration). The first time the agent calls a too
 ## Logo
 
 The Syncfusion logo, the same file the Syncfusion skill packs in this repository use. It is a trademark of Syncfusion.
-
-## License
-
-Copyright (c) 2001-2026 Syncfusion Inc.
