@@ -1,0 +1,85 @@
+# Syncfusion Onboarding
+
+BoldCreate plugin that connects agents to Syncfusion Onboarding at onboarding.syncfusion.com through its hosted [Model Context Protocol](https://modelcontextprotocol.io/) server over streamable HTTP.
+
+Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Onboarding.
+
+## Install
+
+- **BoldCreate Connect:** open **Marketplace**, find **Syncfusion Onboarding**, and click **Install**.
+- **Cursor:** add this repository as a team marketplace, then install **Syncfusion Onboarding**.
+- **Claude Code:** `/plugin marketplace add syncfusion/BoldCreate-Plugins`, then `/plugin install syncfusion-onboarding@boldcreate-plugins`.
+
+## MCP
+
+```json
+{
+  "mcpServers": {
+    "syncfusion-onboarding": {
+      "type": "http",
+      "url": "https://onboarding.syncfusion.com/mcp"
+    }
+  }
+}
+```
+
+This plugin has one MCP server for one site. The URL is fixed, so there is nothing to configure when you install it.
+
+## Example prompts
+
+Start with the read-only prompts. Use the others once you trust the results.
+
+Read only:
+
+- `Show my open tickets on Syncfusion Onboarding.`
+- `Find tickets about "login error" and summarize the common cause.`
+- `Search the Syncfusion Onboarding Knowledge Base for "reset password".`
+- `What is the status and last reply on ticket 1234?`
+
+Changes data (the agent should ask you to confirm first):
+
+- `Reply to ticket 1234 saying we are looking into it.`
+- `Add an internal note to ticket 1234: waiting on the customer's logs.`
+- `Log 30 minutes of work on ticket 1234.`
+- `Create a ticket titled "Cannot sign in" with high priority.`
+
+## What it can do
+
+| Area | What the agent can do |
+| --- | --- |
+| Tickets | Create, update, list and read tickets, change status, read response and resolution insights, and read ticket forms, fields and valid statuses. |
+| Conversations | Post public replies, public notes and internal notes, and read message and change history. |
+| Ticket links | Create and list related, parent and child links, and external web links. |
+| Activities | Create, update, list and comment on tasks, calls and meetings. |
+| Approvals | Create approval requests, list and read them, and submit responses. |
+| Worklogs | Add and list billable and non-billable time entries. |
+| Directory | Search contacts, contact groups, agents and assignment groups. |
+| Identity and reference | Read the current user, organization and brand access, and field options such as categories, types, sources and time zones. |
+| Knowledge Base | Browse category and section trees, search and list articles, read article details, and create articles. |
+
+Everything is limited to what the signed-in user can see and do on onboarding.syncfusion.com, including their brand access.
+
+## Setup
+
+There are no settings to enter.
+
+Auth is OAuth 2.0 (automatic registration). The first time the agent calls a tool, each member signs in to onboarding.syncfusion.com in the browser. Tool calls run with that member's permissions.
+
+## Before you connect
+
+- BoldDesk registers clients dynamically, so there is no client ID or secret to enter here.
+- 13 of BoldDesk's tools create or change data: tickets, ticket links, messages, activities, approvals, worklogs and Knowledge Base articles. Try read-only requests first.
+- To use an API key instead of OAuth, open the server in BoldCreate Connect, set **Authentication** to **API key**, use the header name `x-api-key`, and enter your API key from onboarding.syncfusion.com. The key acts with the permissions of its user. Keep it secret and rotate it regularly.
+- Each Bold or Syncfusion help desk has its own plugin and its own sign-in. Install the plugin for the site you need.
+
+## Docs
+
+- BoldDesk MCP Server: https://developer.bolddesk.com/mcp-server/
+
+## Logo
+
+The Syncfusion logo, the same file the Syncfusion skill packs in this repository use. It is a trademark of Syncfusion.
+
+## License
+
+Copyright (c) 2001-2026 Syncfusion Inc.

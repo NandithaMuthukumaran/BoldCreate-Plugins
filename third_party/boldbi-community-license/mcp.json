@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boldbi-community-license": {
+      "type": "http",
+      "url": "https://communitylicense.boldbi.com/mcp"
+    }
+  }
+}

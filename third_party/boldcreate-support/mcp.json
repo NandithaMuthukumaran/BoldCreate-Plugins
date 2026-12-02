@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boldcreate-support": {
+      "type": "http",
+      "url": "https://support.boldcreate.ai/mcp"
+    }
+  }
+}

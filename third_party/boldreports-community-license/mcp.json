@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boldreports-community-license": {
+      "type": "http",
+      "url": "https://communitylicense.boldreports.com/mcp"
+    }
+  }
+}

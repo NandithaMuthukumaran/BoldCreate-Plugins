@@ -58,7 +58,10 @@ for (const { name, dir: base } of plugins) {
   if (manifest.name !== name) fail(`${base}: manifest name "${manifest.name}" must be "${name}"`);
   if (!SEMVER.test(manifest.version ?? "")) fail(`${base}: version "${manifest.version}" is not semver`);
 
-  if (manifest.license !== "MIT") fail(`${base}: license must be set (MIT, like cursor/plugins)`);
+  if (manifest.license === "SEE LICENSE IN LICENSE") {
+    const licenseFile = existsSync(join(root, base, "LICENSE")) ? readFileSync(join(root, base, "LICENSE"), "utf-8") : "";
+    if (!/^Copyright \(c\) 2001-\d{4} Syncfusion Inc\.\s*$/.test(licenseFile)) fail(`${base}: "SEE LICENSE IN LICENSE" needs a LICENSE file that holds only the line "Copyright (c) 2001-<year> Syncfusion Inc."`);
+  } else if (manifest.license !== "MIT") fail(`${base}: license must be MIT, or "SEE LICENSE IN LICENSE" for Syncfusion-owned plugins`);
   if (!manifest.logo) fail(`${base}: logo must be set, e.g. "assets/logo.svg"`);
   else if (!/^assets\/[^/]+\.(svg|png)$/.test(manifest.logo)) fail(`${base}: logo must be an .svg or .png under assets/`);
   else if (!existsSync(join(root, base, manifest.logo))) fail(`${base}/${manifest.logo} does not exist`);

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "syncfusion-maui-toolkit-support": {
+      "type": "http",
+      "url": "https://mauitoolkit.syncfusion.com/mcp"
+    }
+  }
+}
