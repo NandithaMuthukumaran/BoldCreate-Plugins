@@ -11,2605 +11,563 @@
   "plugins": [
     {
       "name": "amplitude",
-      "displayName": "Amplitude",
-      "version": "0.1.0",
-      "description": "Query Amplitude product analytics, charts, and experiments.",
       "source": "third_party/amplitude",
-      "logo": "third_party/amplitude/assets/logo.png",
-      "category": "analytics",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Query Amplitude product analytics, charts, and experiments."
     },
     {
       "name": "android-management",
-      "displayName": "Android Management",
-      "version": "0.7.0",
-      "description": "Manage enterprise Android devices, policies, and apps with the Android Management API.",
       "source": "third_party/android-management",
-      "logo": "third_party/android-management/assets/logo.svg",
-      "category": "devices",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Manage enterprise Android devices, policies, and apps with the Android Management API."
     },
     {
       "name": "atlassian",
-      "displayName": "Atlassian (Jira + Confluence)",
-      "version": "0.7.1",
-      "description": "Search and update Jira issues and Confluence pages.",
       "source": "third_party/atlassian",
-      "logo": "third_party/atlassian/assets/logo.svg",
-      "category": "project-management",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Search and update Jira issues and Confluence pages."
     },
     {
       "name": "aws-knowledge",
-      "displayName": "AWS Knowledge",
-      "version": "0.7.0",
-      "description": "Search AWS documentation, API references, and regional availability.",
       "source": "third_party/aws-knowledge",
-      "logo": "third_party/aws-knowledge/assets/logo.svg",
-      "category": "documentation",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "none"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Search AWS documentation, API references, and regional availability."
     },
     {
       "name": "boldagent-support",
-      "displayName": "Bold Agent Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support (support.boldagent.ai).",
-      "source": "third_party/boldagent-support",
-      "logo": "third_party/boldagent-support/assets/logo.svg",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/boldagent-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support (support.boldagent.ai)."
     },
     {
       "name": "boldbi-community-license",
-      "displayName": "Bold BI Community License",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Community License (communitylicense.boldbi.com).",
-      "source": "third_party/boldbi-community-license",
-      "logo": "third_party/boldbi-community-license/assets/logo.svg",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/boldbi-community-license",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Community License (communitylicense.boldbi.com)."
     },
     {
       "name": "boldbi-support",
-      "displayName": "Bold BI Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support (support.boldbi.com).",
-      "source": "third_party/boldbi-support",
-      "logo": "third_party/boldbi-support/assets/logo.svg",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/boldbi-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support (support.boldbi.com)."
     },
     {
       "name": "boldcreate-support",
-      "displayName": "BoldCreate Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support (support.boldcreate.ai).",
-      "source": "third_party/boldcreate-support",
-      "logo": "third_party/boldcreate-support/assets/logo.svg",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/boldcreate-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support (support.boldcreate.ai)."
     },
     {
       "name": "bolddesk-startup",
-      "displayName": "BoldDesk Startup",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup (startup.bolddesk.com).",
-      "source": "third_party/bolddesk-startup",
-      "logo": "third_party/bolddesk-startup/assets/logo.png",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/bolddesk-startup",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup (startup.bolddesk.com)."
     },
     {
       "name": "bolddesk-support",
-      "displayName": "BoldDesk Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support (support.bolddesk.com).",
-      "source": "third_party/bolddesk-support",
-      "logo": "third_party/bolddesk-support/assets/logo.png",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/bolddesk-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support (support.bolddesk.com)."
     },
     {
       "name": "bolddocserver-support",
-      "displayName": "Bold Document Server Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support (support.bolddocserver.com).",
-      "source": "third_party/bolddocserver-support",
-      "logo": "third_party/bolddocserver-support/assets/logo.png",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/bolddocserver-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support (support.bolddocserver.com)."
     },
     {
       "name": "boldreports-community-license",
-      "displayName": "Bold Reports Community License",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License (communitylicense.boldreports.com).",
-      "source": "third_party/boldreports-community-license",
-      "logo": "third_party/boldreports-community-license/assets/logo.svg",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/boldreports-community-license",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License (communitylicense.boldreports.com)."
     },
     {
       "name": "boldreports-support",
-      "displayName": "Bold Reports Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Support (support.boldreports.com).",
-      "source": "third_party/boldreports-support",
-      "logo": "third_party/boldreports-support/assets/logo.svg",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/boldreports-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Support (support.boldreports.com)."
     },
     {
       "name": "boldsalescrm-support",
-      "displayName": "Bold Sales CRM Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Sales CRM Support (support.boldsalescrm.com).",
-      "source": "third_party/boldsalescrm-support",
-      "logo": "third_party/boldsalescrm-support/assets/logo.svg",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/boldsalescrm-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Sales CRM Support (support.boldsalescrm.com)."
     },
     {
       "name": "boldsign-support",
-      "displayName": "BoldSign Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support (support.boldsign.com).",
-      "source": "third_party/boldsign-support",
-      "logo": "third_party/boldsign-support/assets/logo.svg",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/boldsign-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support (support.boldsign.com)."
     },
     {
       "name": "clickhouse",
-      "displayName": "ClickHouse",
-      "version": "0.1.0",
-      "description": "Query and explore your ClickHouse Cloud data.",
       "source": "third_party/clickhouse",
-      "logo": "third_party/clickhouse/assets/logo.png",
-      "category": "analytics",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Query and explore your ClickHouse Cloud data."
     },
     {
       "name": "close",
-      "displayName": "Close",
-      "version": "0.1.0",
-      "description": "Connect agents to Close CRM to research leads, review pipeline and activity, prepare follow-ups, and create or update CRM records.",
       "source": "third_party/close",
-      "logo": "third_party/close/assets/logo.svg",
-      "category": "crm",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Connect agents to Close CRM to research leads, review pipeline and activity, prepare follow-ups, and create or update CRM records."
     },
     {
       "name": "context7",
-      "displayName": "Context7",
-      "version": "0.7.1",
-      "description": "Pull up-to-date, version-specific library docs and code examples into the prompt.",
       "source": "third_party/context7",
-      "logo": "third_party/context7/assets/logo.svg",
-      "category": "documentation",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Pull up-to-date, version-specific library docs and code examples into the prompt."
     },
     {
       "name": "datadog",
-      "displayName": "Datadog",
-      "version": "0.1.0",
-      "description": "Query Datadog logs, metrics, traces, incidents, and monitors.",
       "source": "third_party/datadog",
-      "logo": "third_party/datadog/assets/logo.svg",
-      "category": "observability",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "header"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Query Datadog logs, metrics, traces, incidents, and monitors."
     },
     {
       "name": "deepwiki",
-      "displayName": "DeepWiki",
-      "version": "0.7.0",
-      "description": "Ask questions about any public GitHub repository and read its generated wiki.",
       "source": "third_party/deepwiki",
-      "logo": "third_party/deepwiki/assets/logo.svg",
-      "category": "documentation",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "none"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Ask questions about any public GitHub repository and read its generated wiki."
     },
     {
       "name": "devtutorials-support",
-      "displayName": "Dev Tutorials Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support (support.devtutorials.ai).",
-      "source": "third_party/devtutorials-support",
-      "logo": "third_party/devtutorials-support/assets/logo.svg",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/devtutorials-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support (support.devtutorials.ai)."
     },
     {
       "name": "exa",
-      "displayName": "Exa",
-      "version": "0.1.0",
-      "description": "Connect AI agents to Exa for web search, content fetching, and multi-step research.",
       "source": "third_party/exa",
-      "logo": "third_party/exa/assets/logo.svg",
-      "category": "ai",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Connect AI agents to Exa for web search, content fetching, and multi-step research."
     },
     {
       "name": "figma",
-      "displayName": "Figma",
-      "version": "0.7.0",
-      "description": "Give AI agents the design context to generate code from your Figma files, and write native Figma content back to the canvas.",
       "source": "third_party/figma",
-      "logo": "third_party/figma/assets/logo.svg",
-      "category": "design",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Give AI agents the design context to generate code from your Figma files, and write native Figma content back to the canvas."
     },
     {
       "name": "firecrawl",
-      "displayName": "Firecrawl",
-      "version": "0.1.0",
-      "description": "Search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor.",
       "source": "third_party/firecrawl",
-      "logo": "third_party/firecrawl/assets/logo.svg",
-      "category": "ai",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor."
     },
     {
       "name": "freshbooks",
-      "displayName": "FreshBooks",
-      "version": "0.1.0",
-      "description": "Check profit, cash, invoices, clients, and more in your FreshBooks account.",
       "source": "third_party/freshbooks",
-      "logo": "third_party/freshbooks/assets/logo.svg",
-      "category": "finance",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Check profit, cash, invoices, clients, and more in your FreshBooks account."
     },
     {
       "name": "gitea",
-      "displayName": "Gitea",
-      "version": "0.7.0",
-      "description": "Work with Gitea repositories, issues, pull requests, and releases through your own gitea-mcp server.",
       "source": "third_party/gitea",
-      "logo": "third_party/gitea/assets/logo.svg",
-      "category": "source-control",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "bearer"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Work with Gitea repositories, issues, pull requests, and releases through your own gitea-mcp server."
     },
     {
       "name": "github",
-      "displayName": "GitHub",
-      "version": "0.7.1",
-      "description": "Manage repos, issues, pull requests, and Actions.",
       "source": "third_party/github",
-      "logo": "third_party/github/assets/logo.svg",
-      "category": "source-control",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Manage repos, issues, pull requests, and Actions."
     },
     {
       "name": "gitlab",
-      "displayName": "GitLab",
-      "version": "0.7.1",
-      "description": "Access GitLab project information, retrieve issue and merge request data, and interact with GitLab APIs.",
       "source": "third_party/gitlab",
-      "logo": "third_party/gitlab/assets/logo.svg",
-      "category": "source-control",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Access GitLab project information, retrieve issue and merge request data, and interact with GitLab APIs."
     },
     {
       "name": "gmail",
-      "displayName": "Gmail",
-      "version": "0.7.1",
-      "description": "Search, read, and draft Gmail messages and threads, and manage labels, Trash and Spam.",
       "source": "third_party/gmail",
-      "logo": "third_party/gmail/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Search, read, and draft Gmail messages and threads, and manage labels, Trash and Spam."
     },
     {
       "name": "google-calendar",
-      "displayName": "Google Calendar",
-      "version": "0.7.1",
-      "description": "List calendars, search and read events, suggest meeting times, and create, update, delete or respond to events.",
       "source": "third_party/google-calendar",
-      "logo": "third_party/google-calendar/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "List calendars, search and read events, suggest meeting times, and create, update, delete or respond to events."
     },
     {
       "name": "google-chat",
-      "displayName": "Google Chat",
-      "version": "0.7.0",
-      "description": "Read Google Chat spaces and messages, and post messages.",
       "source": "third_party/google-chat",
-      "logo": "third_party/google-chat/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Read Google Chat spaces and messages, and post messages."
     },
     {
       "name": "google-cloud-agent-platform",
-      "displayName": "Gemini Enterprise Agent Platform (Vertex AI)",
-      "version": "0.7.0",
-      "description": "Generate content, run predictions, and manage models, endpoints, tuning, and evaluation on Vertex AI.",
       "source": "third_party/google-cloud-agent-platform",
-      "logo": "third_party/google-cloud-agent-platform/assets/logo.svg",
-      "category": "ai",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Generate content, run predictions, and manage models, endpoints, tuning, and evaluation on Vertex AI."
     },
     {
       "name": "google-cloud-bigquery",
-      "displayName": "Google Cloud BigQuery",
-      "version": "0.7.0",
-      "description": "Explore datasets and tables and run SQL queries.",
       "source": "third_party/google-cloud-bigquery",
-      "logo": "third_party/google-cloud-bigquery/assets/logo.png",
-      "category": "database",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Explore datasets and tables and run SQL queries."
     },
     {
       "name": "google-cloud-cli",
-      "displayName": "Google Cloud CLI",
-      "version": "0.7.0",
-      "description": "Run gcloud commands through Google's hosted Cloud CLI server.",
       "source": "third_party/google-cloud-cli",
-      "logo": "third_party/google-cloud-cli/assets/logo.svg",
-      "category": "cloud",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Run gcloud commands through Google's hosted Cloud CLI server."
     },
     {
       "name": "google-cloud-firestore",
-      "displayName": "Google Cloud Firestore",
-      "version": "0.7.0",
-      "description": "Read and write Firestore documents and collections.",
       "source": "third_party/google-cloud-firestore",
-      "logo": "third_party/google-cloud-firestore/assets/logo.svg",
-      "category": "database",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Read and write Firestore documents and collections."
     },
     {
       "name": "google-cloud-iam",
-      "displayName": "Google Cloud IAM",
-      "version": "0.7.0",
-      "description": "Review IAM roles, policies, and service accounts.",
       "source": "third_party/google-cloud-iam",
-      "logo": "third_party/google-cloud-iam/assets/logo.svg",
-      "category": "security",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Review IAM roles, policies, and service accounts."
     },
     {
       "name": "google-cloud-resource-manager",
-      "displayName": "Google Cloud Resource Manager",
-      "version": "0.7.0",
-      "description": "Browse Google Cloud organizations, folders, and projects.",
       "source": "third_party/google-cloud-resource-manager",
-      "logo": "third_party/google-cloud-resource-manager/assets/logo.svg",
-      "category": "cloud",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Browse Google Cloud organizations, folders, and projects."
     },
     {
       "name": "google-cloud-run",
-      "displayName": "Google Cloud Run",
-      "version": "0.7.0",
-      "description": "Deploy and manage Cloud Run services and jobs.",
       "source": "third_party/google-cloud-run",
-      "logo": "third_party/google-cloud-run/assets/logo.svg",
-      "category": "hosting",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Deploy and manage Cloud Run services and jobs."
     },
     {
       "name": "google-cloud-sql",
-      "displayName": "Google Cloud SQL",
-      "version": "0.7.0",
-      "description": "Manage Cloud SQL for MySQL, PostgreSQL, and SQL Server instances and run queries.",
       "source": "third_party/google-cloud-sql",
-      "logo": "third_party/google-cloud-sql/assets/logo.svg",
-      "category": "database",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Manage Cloud SQL for MySQL, PostgreSQL, and SQL Server instances and run queries."
     },
     {
       "name": "google-cloud-storage",
-      "displayName": "Google Cloud Storage",
-      "version": "0.7.0",
-      "description": "List, read, and manage Cloud Storage buckets and objects.",
       "source": "third_party/google-cloud-storage",
-      "logo": "third_party/google-cloud-storage/assets/logo.svg",
-      "category": "storage",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "List, read, and manage Cloud Storage buckets and objects."
     },
     {
       "name": "google-compute-engine",
-      "displayName": "Google Compute Engine",
-      "version": "0.7.0",
-      "description": "Manage Compute Engine VMs, disks, and networks.",
       "source": "third_party/google-compute-engine",
-      "logo": "third_party/google-compute-engine/assets/logo.svg",
-      "category": "hosting",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Manage Compute Engine VMs, disks, and networks."
     },
     {
       "name": "google-contacts",
-      "displayName": "Google Contacts",
-      "version": "0.7.0",
-      "description": "Look up contacts and people in your Google Workspace directory.",
       "source": "third_party/google-contacts",
-      "logo": "third_party/google-contacts/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Look up contacts and people in your Google Workspace directory."
     },
     {
       "name": "google-design",
-      "displayName": "Google Design",
-      "version": "0.7.0",
-      "description": "Get Google design guidance and assets, such as Material Design, while you build UI.",
       "source": "third_party/google-design",
-      "logo": "third_party/google-design/assets/logo.svg",
-      "category": "design",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "none"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Get Google design guidance and assets, such as Material Design, while you build UI."
     },
     {
       "name": "google-developer-knowledge",
-      "displayName": "Google Developer Knowledge",
-      "version": "0.7.0",
-      "description": "Search official Google developer documentation for Android, Firebase, Google Cloud, and Maps.",
       "source": "third_party/google-developer-knowledge",
-      "logo": "third_party/google-developer-knowledge/assets/logo.svg",
-      "category": "documentation",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "header"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Search official Google developer documentation for Android, Firebase, Google Cloud, and Maps."
     },
     {
       "name": "google-docs",
-      "displayName": "Google Docs",
-      "version": "0.7.0",
-      "description": "Read and update Google Docs.",
       "source": "third_party/google-docs",
-      "logo": "third_party/google-docs/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Read and update Google Docs."
     },
     {
       "name": "google-drive",
-      "displayName": "Google Drive",
-      "version": "0.7.0",
-      "description": "Search, read, create, download and copy files in Google Drive, and view file metadata and permissions.",
       "source": "third_party/google-drive",
-      "logo": "third_party/google-drive/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Search, read, create, download and copy files in Google Drive, and view file metadata and permissions."
     },
     {
       "name": "google-gemini-cloud-assist",
-      "displayName": "Gemini Cloud Assist",
-      "version": "0.7.0",
-      "description": "Ask Gemini Cloud Assist to design, troubleshoot, and optimize Google Cloud resources.",
       "source": "third_party/google-gemini-cloud-assist",
-      "logo": "third_party/google-gemini-cloud-assist/assets/logo.svg",
-      "category": "ai",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Ask Gemini Cloud Assist to design, troubleshoot, and optimize Google Cloud resources."
     },
     {
       "name": "google-kubernetes-engine",
-      "displayName": "Google Kubernetes Engine",
-      "version": "0.7.0",
-      "description": "Inspect and manage GKE clusters and workloads.",
       "source": "third_party/google-kubernetes-engine",
-      "logo": "third_party/google-kubernetes-engine/assets/logo.svg",
-      "category": "hosting",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Inspect and manage GKE clusters and workloads."
     },
     {
       "name": "google-maps-code-assist",
-      "displayName": "Google Maps Code Assist",
-      "version": "0.7.0",
-      "description": "Get up-to-date Google Maps Platform docs and code samples while you write Maps code.",
       "source": "third_party/google-maps-code-assist",
-      "logo": "third_party/google-maps-code-assist/assets/logo.svg",
-      "category": "documentation",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "none"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Get up-to-date Google Maps Platform docs and code samples while you write Maps code."
     },
     {
       "name": "google-maps-grounding-lite",
-      "displayName": "Google Maps Grounding Lite",
-      "version": "0.7.0",
-      "description": "Ground agents in Google Maps data: places, routes, and weather.",
       "source": "third_party/google-maps-grounding-lite",
-      "logo": "third_party/google-maps-grounding-lite/assets/logo.svg",
-      "category": "data",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "header"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Ground agents in Google Maps data: places, routes, and weather."
     },
     {
       "name": "google-sheets",
-      "displayName": "Google Sheets",
-      "version": "0.7.0",
-      "description": "Read and update Google Sheets spreadsheets, including values, formulas, and rows and columns.",
       "source": "third_party/google-sheets",
-      "logo": "third_party/google-sheets/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Read and update Google Sheets spreadsheets, including values, formulas, and rows and columns."
     },
     {
       "name": "google-slides",
-      "displayName": "Google Slides",
-      "version": "0.7.0",
-      "description": "Read, create, and edit Google Slides presentations.",
       "source": "third_party/google-slides",
-      "logo": "third_party/google-slides/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Read, create, and edit Google Slides presentations."
     },
     {
       "name": "google-stitch",
-      "displayName": "Stitch",
-      "version": "0.7.0",
-      "description": "Generate UI designs and front-end code with Google Stitch.",
       "source": "third_party/google-stitch",
-      "logo": "third_party/google-stitch/assets/logo.svg",
-      "category": "design",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "header"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Generate UI designs and front-end code with Google Stitch."
     },
     {
       "name": "google-workspace-search",
-      "displayName": "Google Workspace Search",
-      "version": "0.7.0",
-      "description": "Search across Gmail, Drive, Calendar, and other Google Workspace content in one place.",
       "source": "third_party/google-workspace-search",
-      "logo": "third_party/google-workspace-search/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Search across Gmail, Drive, Calendar, and other Google Workspace content in one place."
     },
     {
       "name": "hubspot",
-      "displayName": "HubSpot",
-      "version": "0.1.0",
-      "description": "Secure read and write access to your HubSpot CRM data — contacts, deals, engagements, and more.",
       "source": "third_party/hubspot",
-      "logo": "third_party/hubspot/assets/logo.svg",
-      "category": "crm",
-      "components": [
-        "mcp",
-        "skills",
-        "agents"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Secure read and write access to your HubSpot CRM data — contacts, deals, engagements, and more."
     },
     {
       "name": "huggingface",
-      "displayName": "Hugging Face",
-      "version": "0.1.0",
-      "description": "Search Hugging Face for models, datasets, and spaces.",
       "source": "third_party/huggingface",
-      "logo": "third_party/huggingface/assets/logo.png",
-      "category": "ai",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "none"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Search Hugging Face for models, datasets, and spaces."
     },
     {
       "name": "incident-investigator",
-      "displayName": "Incident Investigator",
-      "version": "0.1.0",
-      "description": "Give an on-call engineer an evidence-based first read of an alert: impact, timeline, ranked causes with the evidence for each, and what to check next.",
       "source": "plugins/incident-investigator",
-      "logo": "plugins/incident-investigator/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2
-      },
-      "supportedByGateway": false
+      "description": "Give an on-call engineer an evidence-based first read of an alert: impact, timeline, ranked causes with the evidence for each, and what to check next."
     },
     {
       "name": "linear",
-      "displayName": "Linear",
-      "version": "0.7.1",
-      "description": "Find, create, and update Linear objects such as issues, projects, and comments.",
       "source": "third_party/linear",
-      "logo": "third_party/linear/assets/logo.svg",
-      "category": "project-management",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Find, create, and update Linear objects such as issues, projects, and comments."
     },
     {
       "name": "mdn",
-      "displayName": "MDN",
-      "version": "0.1.0",
-      "description": "Search & retrieval of MDN docs & browser compat data.",
       "source": "third_party/mdn",
-      "logo": "third_party/mdn/assets/logo.svg",
-      "category": "developer-tools",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "none"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Search & retrieval of MDN docs & browser compat data."
     },
     {
       "name": "microsoft-learn",
-      "displayName": "Microsoft Learn",
-      "version": "0.7.0",
-      "description": "Search official Microsoft docs and code samples for .NET, Azure, MAUI, and more.",
       "source": "third_party/microsoft-learn",
-      "logo": "third_party/microsoft-learn/assets/logo.svg",
-      "category": "documentation",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "none"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Search official Microsoft docs and code samples for .NET, Azure, MAUI, and more."
     },
     {
       "name": "mixpanel",
-      "displayName": "Mixpanel",
-      "version": "0.1.0",
-      "description": "Analyze, query, and manage your Mixpanel data.",
       "source": "third_party/mixpanel",
-      "logo": "third_party/mixpanel/assets/logo.svg",
-      "category": "analytics",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Analyze, query, and manage your Mixpanel data."
     },
     {
       "name": "neon",
-      "displayName": "Neon",
-      "version": "0.7.1",
-      "description": "Manage Neon serverless Postgres projects, branches, queries, and migrations.",
       "source": "third_party/neon",
-      "logo": "third_party/neon/assets/logo.svg",
-      "category": "database",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Manage Neon serverless Postgres projects, branches, queries, and migrations."
     },
     {
       "name": "netlify",
-      "displayName": "Netlify",
-      "version": "0.1.0",
-      "description": "Create, deploy, manage, and secure websites on Netlify.",
       "source": "third_party/netlify",
-      "logo": "third_party/netlify/assets/logo.svg",
-      "category": "hosting",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Create, deploy, manage, and secure websites on Netlify."
     },
     {
       "name": "notion",
-      "displayName": "Notion",
-      "version": "0.7.0",
-      "description": "Search your Notion workspace, create and edit pages, and manage databases.",
       "source": "third_party/notion",
-      "logo": "third_party/notion/assets/logo.svg",
-      "category": "documentation",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Search your Notion workspace, create and edit pages, and manage databases."
     },
     {
       "name": "onesignal",
-      "displayName": "OneSignal",
-      "version": "0.1.0",
-      "description": "Give AI agents direct access to OneSignal's customer engagement platform: explore users, segments, messages, templates and analytics, and manage messaging across push, email, SMS and in-app.",
       "source": "third_party/onesignal",
-      "logo": "third_party/onesignal/assets/logo.png",
-      "category": "communication",
-      "components": [
-        "mcp",
-        "skills",
-        "rules"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Give AI agents direct access to OneSignal's customer engagement platform: explore users, segments, messages, templates and analytics, and manage messaging across push, email, SMS and in-app."
     },
     {
       "name": "pagerduty",
-      "displayName": "PagerDuty",
-      "version": "0.1.0",
-      "description": "Browse PagerDuty services, incidents, and change events.",
       "source": "third_party/pagerduty",
-      "logo": "third_party/pagerduty/assets/logo.svg",
-      "category": "incident-management",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "header"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Browse PagerDuty services, incidents, and change events."
     },
     {
       "name": "pipedrive",
-      "displayName": "Pipedrive",
-      "version": "0.1.0",
-      "description": "Find deals, update records, manage activities and work with your live CRM data using natural language.",
       "source": "third_party/pipedrive",
-      "logo": "third_party/pipedrive/assets/logo.png",
-      "category": "crm",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Find deals, update records, manage activities and work with your live CRM data using natural language."
     },
     {
       "name": "posthog",
-      "displayName": "PostHog",
-      "version": "0.7.1",
-      "description": "Query product analytics, manage feature flags, and investigate errors in PostHog.",
       "source": "third_party/posthog",
-      "logo": "third_party/posthog/assets/logo.png",
-      "category": "analytics",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Query product analytics, manage feature flags, and investigate errors in PostHog."
     },
     {
       "name": "pr-fixer",
-      "displayName": "PR Fixer",
-      "version": "0.1.0",
-      "description": "Fix an existing pull request: answer clear review comments, repair failing CI and resolve simple merge conflicts, and ask when intent is unclear. Never merges.",
       "source": "plugins/pr-fixer",
-      "logo": "plugins/pr-fixer/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2
-      },
-      "supportedByGateway": false
+      "description": "Fix an existing pull request: answer clear review comments, repair failing CI and resolve simple merge conflicts, and ask when intent is unclear. Never merges."
     },
     {
       "name": "railway",
-      "displayName": "Railway",
-      "version": "0.1.0",
-      "description": "Deploy, manage, and debug your apps and infrastructure on Railway.",
       "source": "third_party/railway",
-      "logo": "third_party/railway/assets/logo.svg",
-      "category": "developer-tools",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Deploy, manage, and debug your apps and infrastructure on Railway."
     },
     {
       "name": "render",
-      "displayName": "Render",
-      "version": "0.1.0",
-      "description": "Inspect Render services, deploys, and logs.",
       "source": "third_party/render",
-      "logo": "third_party/render/assets/logo.svg",
-      "category": "hosting",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Inspect Render services, deploys, and logs."
     },
     {
       "name": "replit",
-      "displayName": "Replit",
-      "version": "0.1.0",
-      "description": "Turn ideas into apps and websites instantly.",
       "source": "third_party/replit",
-      "logo": "third_party/replit/assets/logo.svg",
-      "category": "developer-tools",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Turn ideas into apps and websites instantly."
     },
     {
       "name": "roboflow",
-      "displayName": "Roboflow",
-      "version": "0.1.0",
-      "description": "Roboflow computer vision skills and MCP tools for datasets, annotation, training, workflows, inference, and deployment.",
       "source": "third_party/roboflow",
-      "logo": "third_party/roboflow/assets/logo.svg",
-      "category": "ai",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Roboflow computer vision skills and MCP tools for datasets, annotation, training, workflows, inference, and deployment."
     },
     {
       "name": "sdlc-toolkit",
-      "displayName": "SDLC Toolkit",
-      "version": "0.7.2",
-      "description": "Skills, reviewer agents and rules that take any project from idea to release: specs, test-first builds, two-axis code review and pull requests.",
       "source": "sdlc-toolkit",
-      "logo": "sdlc-toolkit/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills",
-        "rules",
-        "hooks",
-        "agents"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills, reviewer agents and rules that take any project from idea to release: specs, test-first builds, two-axis code review and pull requests."
     },
     {
       "name": "sentry",
-      "displayName": "Sentry",
-      "version": "0.7.0",
-      "description": "Search errors, analyze performance, triage issues, read documentation, and manage projects in Sentry.",
       "source": "third_party/sentry",
-      "logo": "third_party/sentry/assets/logo.svg",
-      "category": "observability",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Search errors, analyze performance, triage issues, read documentation, and manage projects in Sentry."
     },
     {
       "name": "shopify",
-      "displayName": "Shopify",
-      "version": "0.1.0",
-      "description": "Create and manage your store with Shopify.",
       "source": "third_party/shopify",
-      "logo": "third_party/shopify/assets/logo.svg",
-      "category": "business-operations",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Create and manage your store with Shopify."
     },
     {
       "name": "slack",
-      "displayName": "Slack",
-      "version": "0.1.0",
-      "description": "Slack AI tools for users and developers: interact with your workspace via the Slack MCP server and use skills to develop Slack apps.",
       "source": "third_party/slack",
-      "logo": "third_party/slack/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Slack AI tools for users and developers: interact with your workspace via the Slack MCP server and use skills to develop Slack apps."
     },
     {
       "name": "stripe",
-      "displayName": "Stripe",
-      "version": "0.7.2",
-      "description": "Interact with the Stripe API and search the Stripe knowledge base, including documentation and support articles.",
       "source": "third_party/stripe",
-      "logo": "third_party/stripe/assets/logo.svg",
-      "category": "payments",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Interact with the Stripe API and search the Stripe knowledge base, including documentation and support articles."
     },
     {
       "name": "supabase",
-      "displayName": "Supabase",
-      "version": "0.7.1",
-      "description": "Connect AI assistants to your Supabase project to manage tables, fetch config, and query data.",
       "source": "third_party/supabase",
-      "logo": "third_party/supabase/assets/logo.svg",
-      "category": "database",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Connect AI assistants to your Supabase project to manage tables, fetch config, and query data."
     },
     {
       "name": "swagger",
-      "displayName": "Swagger",
-      "version": "0.1.0",
-      "description": "Design, govern and document APIs with Swagger: search and edit API definitions in the Swagger registry, scan them against governance rules, and manage API portals.",
       "source": "third_party/swagger",
-      "logo": "third_party/swagger/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "mcp",
-        "rules"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Design, govern and document APIs with Swagger: search and edit API definitions in the Swagger registry, scan them against governance rules, and manage API portals."
     },
     {
       "name": "syncfusion-angular",
-      "displayName": "Syncfusion Angular UI Components",
-      "version": "1.0.1",
-      "description": "Skills for building Angular apps with Syncfusion Angular UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/angular",
-      "logo": "syncfusion/component-skills/angular/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building Angular apps with Syncfusion Angular UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-aspnet-core",
-      "displayName": "Syncfusion ASP.NET Core UI Controls",
-      "version": "1.0.2",
-      "description": "Skills for building ASP.NET Core apps with Syncfusion ASP.NET Core UI controls and Tag Helpers: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/aspnet-core",
-      "logo": "syncfusion/component-skills/aspnet-core/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building ASP.NET Core apps with Syncfusion ASP.NET Core UI controls and Tag Helpers: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-aspnet-mvc",
-      "displayName": "Syncfusion ASP.NET MVC UI Controls",
-      "version": "1.0.2",
-      "description": "Skills for building ASP.NET MVC apps with Syncfusion ASP.NET MVC UI controls: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/aspnet-mvc",
-      "logo": "syncfusion/component-skills/aspnet-mvc/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building ASP.NET MVC apps with Syncfusion ASP.NET MVC UI controls: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-blazor",
-      "displayName": "Syncfusion Blazor Components",
-      "version": "1.0.2",
-      "description": "Skills for building Blazor apps with Syncfusion Blazor components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/blazor",
-      "logo": "syncfusion/component-skills/blazor/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building Blazor apps with Syncfusion Blazor components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-blazor-toolkit-support",
-      "displayName": "Syncfusion Blazor Toolkit Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Blazor Toolkit Support (blazortoolkit.syncfusion.com).",
-      "source": "third_party/syncfusion-blazor-toolkit-support",
-      "logo": "third_party/syncfusion-blazor-toolkit-support/assets/logo.png",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/syncfusion-blazor-toolkit-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Blazor Toolkit Support (blazortoolkit.syncfusion.com)."
     },
     {
       "name": "syncfusion-community-license",
-      "displayName": "Syncfusion Community License",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Community License (communitylicense.syncfusion.com).",
-      "source": "third_party/syncfusion-community-license",
-      "logo": "third_party/syncfusion-community-license/assets/logo.png",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/syncfusion-community-license",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Community License (communitylicense.syncfusion.com)."
     },
     {
       "name": "syncfusion-document-sdk",
-      "displayName": "Syncfusion Document SDK",
-      "version": "1.0.1",
-      "description": "Skills for creating, editing and converting PDF, Word, Excel and PowerPoint files with the Syncfusion Document SDK in .NET, JavaScript, Flutter and Java.",
       "source": "syncfusion/sdk-skills/document-sdk",
-      "logo": "syncfusion/sdk-skills/document-sdk/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for creating, editing and converting PDF, Word, Excel and PowerPoint files with the Syncfusion Document SDK in .NET, JavaScript, Flutter and Java."
     },
     {
       "name": "syncfusion-docx-editor-sdk",
-      "displayName": "Syncfusion DOCX Editor SDK",
-      "version": "1.0.1",
-      "description": "Skills for adding the Syncfusion DOCX Editor (Word processor) to web and desktop apps: opening, editing, formatting and saving Word documents on each supported platform.",
       "source": "syncfusion/sdk-skills/docx-editor-sdk",
-      "logo": "syncfusion/sdk-skills/docx-editor-sdk/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for adding the Syncfusion DOCX Editor (Word processor) to web and desktop apps: opening, editing, formatting and saving Word documents on each supported platform."
     },
     {
       "name": "syncfusion-flutter",
-      "displayName": "Syncfusion Flutter Widgets",
-      "version": "1.0.1",
-      "description": "Skills for building Flutter apps with Syncfusion Flutter widgets: charts, data grid, calendar, gauges, maps and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/flutter",
-      "logo": "syncfusion/component-skills/flutter/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building Flutter apps with Syncfusion Flutter widgets: charts, data grid, calendar, gauges, maps and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-javascript",
-      "displayName": "Syncfusion JavaScript UI Controls",
-      "version": "1.0.2",
-      "description": "Skills for building JavaScript and TypeScript apps with Syncfusion Essential JS 2 controls: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/javascript",
-      "logo": "syncfusion/component-skills/javascript/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building JavaScript and TypeScript apps with Syncfusion Essential JS 2 controls: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-legal",
-      "displayName": "Syncfusion Legal",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal (syncfusionlegal.bolddesk.com).",
-      "source": "third_party/syncfusion-legal",
-      "logo": "third_party/syncfusion-legal/assets/logo.png",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/syncfusion-legal",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal (syncfusionlegal.bolddesk.com)."
     },
     {
       "name": "syncfusion-legal-forms",
-      "displayName": "Syncfusion Legal Forms",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal Forms (legalforms.syncfusion.com).",
-      "source": "third_party/syncfusion-legal-forms",
-      "logo": "third_party/syncfusion-legal-forms/assets/logo.png",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/syncfusion-legal-forms",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal Forms (legalforms.syncfusion.com)."
     },
     {
       "name": "syncfusion-maui",
-      "displayName": "Syncfusion .NET MAUI Controls",
-      "version": "1.0.2",
-      "description": "Skills for building .NET MAUI apps with Syncfusion .NET MAUI controls: data grid, charts, scheduler, inputs, navigation and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/maui",
-      "logo": "syncfusion/component-skills/maui/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building .NET MAUI apps with Syncfusion .NET MAUI controls: data grid, charts, scheduler, inputs, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-maui-toolkit",
-      "displayName": "Syncfusion Toolkit for .NET MAUI",
-      "version": "1.0.1",
-      "description": "Skills for building .NET MAUI apps with the free, open-source Syncfusion Toolkit for .NET MAUI: charts, buttons, cards, calendar, navigation and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/maui-toolkit",
-      "logo": "syncfusion/component-skills/maui-toolkit/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building .NET MAUI apps with the free, open-source Syncfusion Toolkit for .NET MAUI: charts, buttons, cards, calendar, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-maui-toolkit-support",
-      "displayName": "Syncfusion MAUI Toolkit Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion MAUI Toolkit Support (mauitoolkit.syncfusion.com).",
-      "source": "third_party/syncfusion-maui-toolkit-support",
-      "logo": "third_party/syncfusion-maui-toolkit-support/assets/logo.png",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/syncfusion-maui-toolkit-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion MAUI Toolkit Support (mauitoolkit.syncfusion.com)."
     },
     {
       "name": "syncfusion-onboarding",
-      "displayName": "Syncfusion Onboarding",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Onboarding (onboarding.syncfusion.com).",
-      "source": "third_party/syncfusion-onboarding",
-      "logo": "third_party/syncfusion-onboarding/assets/logo.png",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/syncfusion-onboarding",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Onboarding (onboarding.syncfusion.com)."
     },
     {
       "name": "syncfusion-pdf-viewer-sdk",
-      "displayName": "Syncfusion PDF Viewer SDK",
-      "version": "1.0.1",
-      "description": "Skills for adding the Syncfusion PDF Viewer to web, mobile and desktop apps: viewing, annotating, searching, form filling and more, on each supported platform.",
       "source": "syncfusion/sdk-skills/pdf-viewer-sdk",
-      "logo": "syncfusion/sdk-skills/pdf-viewer-sdk/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for adding the Syncfusion PDF Viewer to web, mobile and desktop apps: viewing, annotating, searching, form filling and more, on each supported platform."
     },
     {
       "name": "syncfusion-react",
-      "displayName": "Syncfusion React UI Components",
-      "version": "1.0.1",
-      "description": "Skills for building React apps with Syncfusion React UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/react",
-      "logo": "syncfusion/component-skills/react/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building React apps with Syncfusion React UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-spreadsheet-editor-sdk",
-      "displayName": "Syncfusion Spreadsheet Editor SDK",
-      "version": "1.0.1",
-      "description": "Skills for adding the Syncfusion Spreadsheet Editor to web and desktop apps: opening, editing, formulas, formatting and saving Excel files on each supported platform.",
       "source": "syncfusion/sdk-skills/spreadsheet-editor-sdk",
-      "logo": "syncfusion/sdk-skills/spreadsheet-editor-sdk/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for adding the Syncfusion Spreadsheet Editor to web and desktop apps: opening, editing, formulas, formatting and saving Excel files on each supported platform."
     },
     {
       "name": "syncfusion-support",
-      "displayName": "Syncfusion Support",
-      "version": "0.1.0",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Support (support.syncfusion.com).",
-      "source": "third_party/syncfusion-support",
-      "logo": "third_party/syncfusion-support/assets/logo.png",
-      "category": "customer-support",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "source": "plugins/syncfusion-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Support (support.syncfusion.com)."
     },
     {
       "name": "syncfusion-vue",
-      "displayName": "Syncfusion Vue UI Components",
-      "version": "1.0.1",
-      "description": "Skills for building Vue apps with Syncfusion Vue UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/vue",
-      "logo": "syncfusion/component-skills/vue/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building Vue apps with Syncfusion Vue UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-winforms",
-      "displayName": "Syncfusion WinForms Controls",
-      "version": "1.0.1",
-      "description": "Skills for building Windows Forms desktop apps with Syncfusion WinForms controls: data grid, charts, ribbon, docking, editors and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/winforms",
-      "logo": "syncfusion/component-skills/winforms/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building Windows Forms desktop apps with Syncfusion WinForms controls: data grid, charts, ribbon, docking, editors and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-winui",
-      "displayName": "Syncfusion WinUI Controls",
-      "version": "1.0.1",
-      "description": "Skills for building WinUI 3 desktop apps with Syncfusion WinUI controls: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/winui",
-      "logo": "syncfusion/component-skills/winui/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building WinUI 3 desktop apps with Syncfusion WinUI controls: data grid, charts, scheduler, editors and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-wpf",
-      "displayName": "Syncfusion WPF Controls",
-      "version": "1.0.3",
-      "description": "Skills for building WPF desktop apps with Syncfusion WPF controls: data grid, charts, scheduler, docking, ribbon and more, with setup, APIs, theming and examples.",
       "source": "syncfusion/component-skills/wpf",
-      "logo": "syncfusion/component-skills/wpf/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for building WPF desktop apps with Syncfusion WPF controls: data grid, charts, scheduler, docking, ribbon and more, with setup, APIs, theming and examples."
     },
     {
       "name": "syncfusion-xamarin-to-maui",
-      "displayName": "Syncfusion Xamarin to .NET MAUI Migration",
-      "version": "1.0.1",
-      "description": "Skills for moving Xamarin.Forms apps to .NET MAUI: project and framework changes, platform-specific code, renderers to handlers, and Syncfusion Xamarin controls to their .NET MAUI equivalents.",
       "source": "syncfusion/migration-skills/xamarin-to-maui",
-      "logo": "syncfusion/migration-skills/xamarin-to-maui/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1
-      },
-      "supportedByGateway": false
+      "description": "Skills for moving Xamarin.Forms apps to .NET MAUI: project and framework changes, platform-specific code, renderers to handlers, and Syncfusion Xamarin controls to their .NET MAUI equivalents."
     },
     {
       "name": "ticket-assistant",
-      "displayName": "Ticket Assistant",
-      "version": "0.1.0",
-      "description": "Check whether a Jira or Linear ticket is ready to build, list the exact questions if not, and write a short implementation brief. Changes the tracker only after you confirm.",
       "source": "plugins/ticket-assistant",
-      "logo": "plugins/ticket-assistant/assets/logo.png",
-      "category": "developer-tools",
-      "components": [
-        "skills"
-      ],
-      "transports": [],
-      "auth": [],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 2
-      },
-      "supportedByGateway": false
+      "description": "Check whether a Jira or Linear ticket is ready to build, list the exact questions if not, and write a short implementation brief. Changes the tracker only after you confirm."
     },
     {
       "name": "todoist",
-      "displayName": "Todoist",
-      "version": "0.1.0",
-      "description": "Connect agents to Todoist to read, add and change tasks, and to reorganize projects.",
       "source": "third_party/todoist",
-      "logo": "third_party/todoist/assets/logo.png",
-      "category": "productivity",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Connect agents to Todoist to read, add and change tasks, and to reorganize projects."
     },
     {
       "name": "twilio",
-      "displayName": "Twilio",
-      "version": "0.1.0",
-      "description": "Build powerful communications and customer engagement.",
       "source": "third_party/twilio",
-      "logo": "third_party/twilio/assets/logo.png",
-      "category": "communication",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "none"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "A"
-      },
-      "supportedByGateway": true
+      "description": "Build powerful communications and customer engagement."
     },
     {
       "name": "vercel",
-      "displayName": "Vercel",
-      "version": "0.7.0",
-      "description": "Search Vercel documentation, manage projects, inspect deployments, and query Web Analytics.",
       "source": "third_party/vercel",
-      "logo": "third_party/vercel/assets/logo.svg",
-      "category": "hosting",
-      "components": [
-        "mcp",
-        "skills",
-        "agents"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Search Vercel documentation, manage projects, inspect deployments, and query Web Analytics."
     },
     {
       "name": "xero",
-      "displayName": "Xero",
-      "version": "0.1.0",
-      "description": "Access your Xero financials from any conversation.",
       "source": "third_party/xero",
-      "logo": "third_party/xero/assets/logo.svg",
-      "category": "finance",
-      "components": [
-        "mcp"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Access your Xero financials from any conversation."
     },
     {
       "name": "zapier",
-      "displayName": "Zapier",
-      "version": "0.1.0",
-      "description": "Connect 9,000+ apps to your AI workflow. Discover, enable, and execute Zapier actions directly from your client.",
       "source": "third_party/zapier",
-      "logo": "third_party/zapier/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp",
-        "skills",
-        "rules",
-        "agents"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": false,
-      "rollout": {
-        "phase": 1,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Connect 9,000+ apps to your AI workflow. Discover, enable, and execute Zapier actions directly from your client."
     },
     {
       "name": "zoom",
-      "displayName": "Zoom",
-      "version": "0.1.0",
-      "description": "Search, ask and act on your Zoom meetings, recordings, notes and docs",
       "source": "third_party/zoom",
-      "logo": "third_party/zoom/assets/logo.svg",
-      "category": "productivity",
-      "components": [
-        "mcp",
-        "skills"
-      ],
-      "transports": [
-        "streamable-http"
-      ],
-      "auth": [
-        "oauth"
-      ],
-      "requiresSecrets": true,
-      "rollout": {
-        "phase": 2,
-        "wave": "B"
-      },
-      "supportedByGateway": true
+      "description": "Search, ask and act on your Zoom meetings, recordings, notes and docs"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "name": "syncfusion-onboarding",
+  "displayName": "Syncfusion Onboarding",
+  "version": "0.1.0",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Onboarding (onboarding.syncfusion.com).",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://developer.bolddesk.com/mcp-server/",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "keywords": [
+    "syncfusion-onboarding",
+    "bolddesk",
+    "help desk",
+    "support",
+    "tickets",
+    "knowledge base",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "mcpServers": {
+    "syncfusion-onboarding": {
+      "type": "http",
+      "url": "https://onboarding.syncfusion.com/mcp"
+    }
+  }
+}
