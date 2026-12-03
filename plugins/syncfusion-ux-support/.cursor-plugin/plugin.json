@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion User Experience Support (syncfusion-ux.bolddesk.com).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion User Experience Support.",
   "author": {
     "name": "Syncfusion"
   },

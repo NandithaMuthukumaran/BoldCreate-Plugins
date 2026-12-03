@@ -95,7 +95,7 @@
     {
       "name": "contentscheduler-support",
       "source": "plugins/contentscheduler-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Content Scheduler Support (contentscheduler.bolddesk.com)."
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Content Scheduler Support."
     },
     {
       "name": "context7",
@@ -290,7 +290,7 @@
     {
       "name": "internalsupport",
       "source": "plugins/internalsupport",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Internal Support (internalsupport.bolddesk.com)."
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Internal Support."
     },
     {
       "name": "linear",
@@ -340,7 +340,7 @@
     {
       "name": "rdusupport",
       "source": "plugins/rdusupport",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion RDU Support (rdusupport.bolddesk.com)."
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion RDU Support."
     },
     {
       "name": "roboflow",
@@ -470,7 +470,7 @@
     {
       "name": "syncfusion-ux-support",
       "source": "plugins/syncfusion-ux-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion User Experience Support (syncfusion-ux.bolddesk.com)."
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion User Experience Support."
     },
     {
       "name": "syncfusion-vue",

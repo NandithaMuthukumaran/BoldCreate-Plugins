@@ -3,7 +3,7 @@
   "name": "contentscheduler-support",
   "displayName": "Syncfusion Content Scheduler Support",
   "version": "0.1.0",
-  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Content Scheduler Support (contentscheduler.bolddesk.com).",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Content Scheduler Support.",
   "author": {
     "name": "Syncfusion"
   },
