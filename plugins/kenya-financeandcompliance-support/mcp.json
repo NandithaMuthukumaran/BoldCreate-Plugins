@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kenya-financeandcompliance-support": {
+      "type": "http",
+      "url": "https://kenya-financeandcompliance.bolddesk.com/mcp"
+    }
+  }
+}

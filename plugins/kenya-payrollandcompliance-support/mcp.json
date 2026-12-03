@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kenya-payrollandcompliance-support": {
+      "type": "http",
+      "url": "https://kenya-payrollandcompliance.bolddesk.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chennai-payrollandcompliance-support": {
+      "type": "http",
+      "url": "https://chennai-payrollandcompliance.bolddesk.com/mcp"
+    }
+  }
+}

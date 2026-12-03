@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chennai-financeandcompliance-support": {
+      "type": "http",
+      "url": "https://chennai-financeandcompliance.bolddesk.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "recruitment-chennai-support",
+  "displayName": "Syncfusion Recruitment Chennai Support",
+  "version": "0.1.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Recruitment Chennai Support (recruitment.syncfusion.com).",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://developer.bolddesk.com/mcp-server/",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "recruitment-chennai-support",
+    "bolddesk",
+    "help desk",
+    "support",
+    "tickets",
+    "knowledge base",
+    "mcp"
+  ],
+  "category": "customer-support",
+  "tags": [
+    "customer-support",
+    "mcp",
+    "http"
+  ],
+  "mcpServers": "./mcp.json"
+}

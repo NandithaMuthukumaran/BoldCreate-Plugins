@@ -1,0 +1,27 @@
+{
+  "name": "chennai-hr-support",
+  "displayName": "Syncfusion Chennai HR Support",
+  "version": "0.1.0",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Chennai HR Support (chennai-hr.bolddesk.com).",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://developer.bolddesk.com/mcp-server/",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "keywords": [
+    "chennai-hr-support",
+    "bolddesk",
+    "help desk",
+    "support",
+    "tickets",
+    "knowledge base",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "mcpServers": {
+    "chennai-hr-support": {
+      "type": "http",
+      "url": "https://chennai-hr.bolddesk.com/mcp"
+    }
+  }
+}

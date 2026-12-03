@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "recruitment-chennai-support": {
+      "type": "http",
+      "url": "https://recruitment.syncfusion.com/mcp"
+    }
+  }
+}

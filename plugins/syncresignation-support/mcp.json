@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "syncresignation-support": {
+      "type": "http",
+      "url": "https://syncresignation.bolddesk.com/mcp"
+    }
+  }
+}

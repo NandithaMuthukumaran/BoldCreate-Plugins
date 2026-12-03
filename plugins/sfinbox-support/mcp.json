@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sfinbox-support": {
+      "type": "http",
+      "url": "https://sfinbox.syncfusion.com/mcp"
+    }
+  }
+}

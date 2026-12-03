@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "inventoryandlicense-support": {
+      "type": "http",
+      "url": "https://inventoryandlicense.bolddesk.com/mcp"
+    }
+  }
+}

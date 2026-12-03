@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "recruitment-kisumu-support": {
+      "type": "http",
+      "url": "https://recruitment-kisumu.syncfusion.com/mcp"
+    }
+  }
+}
