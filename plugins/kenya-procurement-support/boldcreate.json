@@ -11,6 +11,6 @@
   "docs": "https://developer.bolddesk.com/mcp-server/",
   "endpointCheck": {
     "lastLiveCheck": "2026-12-03",
-    "source": "Live probe of kenya-procurement.bolddesk.com/mcp: an unauthenticated initialize returned HTTP 401 with a BoldDesk MCP resource_metadata link. No client was registered. Tools are those of the BoldDesk MCP Server (developer.bolddesk.com/mcp-server)."
+    "source": "Live probe of kenya-procurement.bolddesk.com/mcp: an unauthenticated initialize returned HTTP 401 with a BoldDesk MCP resource_metadata link. No client was registered. Tools are those of the BoldDesk MCP Server (developer.bolddesk.com/mcp-server). The OAuth protected-resource metadata request returned HTTP 400 (\"OAuth authentication is not enabled for MCP\"), so no OAuth sign-in or dynamic client registration is offered; an API key in the x-api-key header is the available sign-in."
   }
 }

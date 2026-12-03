@@ -50,6 +50,6 @@
   },
   "endpointCheck": {
     "lastLiveCheck": "2026-12-03",
-    "source": "Live probe of internalsupport.bolddesk.com/mcp: an unauthenticated initialize returned HTTP 401 with a BoldDesk MCP resource_metadata link. No client was registered. Tools are those of the BoldDesk MCP Server (developer.bolddesk.com/mcp-server)."
+    "source": "Live probe of internalsupport.bolddesk.com/mcp: an unauthenticated initialize returned HTTP 401 with a BoldDesk MCP resource_metadata link. No client was registered. Tools are those of the BoldDesk MCP Server (developer.bolddesk.com/mcp-server). The OAuth discovery documents are published and advertise dynamic client registration."
   }
 }
