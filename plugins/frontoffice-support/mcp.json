@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "frontoffice-support": {
+      "type": "http",
+      "url": "https://frontoffice.bolddesk.com/mcp"
+    }
+  }
+}

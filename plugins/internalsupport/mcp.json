@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "internalsupport": {
+      "type": "http",
+      "url": "https://internalsupport.bolddesk.com/mcp"
+    }
+  }
+}

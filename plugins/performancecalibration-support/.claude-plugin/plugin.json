@@ -1,0 +1,27 @@
+{
+  "name": "performancecalibration-support",
+  "displayName": "Syncfusion Performance Calibration Support",
+  "version": "0.1.0",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Performance Calibration Support (performancecalibration.bolddesk.com).",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://developer.bolddesk.com/mcp-server/",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "keywords": [
+    "performancecalibration-support",
+    "bolddesk",
+    "help desk",
+    "support",
+    "tickets",
+    "knowledge base",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "mcpServers": {
+    "performancecalibration-support": {
+      "type": "http",
+      "url": "https://performancecalibration.bolddesk.com/mcp"
+    }
+  }
+}
