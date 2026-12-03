@@ -1,0 +1,27 @@
+{
+  "name": "internalsupport",
+  "displayName": "Syncfusion Internal Support",
+  "version": "0.1.0",
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Internal Support.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://developer.bolddesk.com/mcp-server/",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "keywords": [
+    "internalsupport",
+    "bolddesk",
+    "help desk",
+    "support",
+    "tickets",
+    "knowledge base",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "mcpServers": {
+    "internalsupport": {
+      "type": "http",
+      "url": "https://internalsupport.bolddesk.com/mcp"
+    }
+  }
+}

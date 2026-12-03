@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "contentscheduler-support": {
+      "type": "http",
+      "url": "https://contentscheduler.bolddesk.com/mcp"
+    }
+  }
+}
