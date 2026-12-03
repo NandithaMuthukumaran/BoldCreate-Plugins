@@ -1,0 +1,31 @@
+{
+  "name": "syncfusion-ux-support",
+  "displayName": "Syncfusion User Experience Support",
+  "version": "0.1.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion User Experience Support (syncfusion-ux.bolddesk.com).",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://developer.bolddesk.com/mcp-server/",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "syncfusion-ux-support",
+    "bolddesk",
+    "help desk",
+    "support",
+    "tickets",
+    "knowledge base",
+    "mcp"
+  ],
+  "category": "customer-support",
+  "tags": [
+    "customer-support",
+    "mcp",
+    "http"
+  ],
+  "mcpServers": "./mcp.json"
+}

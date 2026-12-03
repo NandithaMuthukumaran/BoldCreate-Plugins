@@ -93,6 +93,11 @@
       "description": "Connect agents to Close CRM to research leads, review pipeline and activity, prepare follow-ups, and create or update CRM records."
     },
     {
+      "name": "contentscheduler-support",
+      "source": "plugins/contentscheduler-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Content Scheduler Support (contentscheduler.bolddesk.com)."
+    },
+    {
       "name": "context7",
       "source": "third_party/context7",
       "description": "Pull up-to-date, version-specific library docs and code examples into the prompt."
@@ -293,6 +298,11 @@
       "description": "Give an on-call engineer an evidence-based first read of an alert: impact, timeline, ranked causes with the evidence for each, and what to check next."
     },
     {
+      "name": "internalsupport",
+      "source": "plugins/internalsupport",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Internal Support (internalsupport.bolddesk.com)."
+    },
+    {
       "name": "linear",
       "source": "third_party/linear",
       "description": "Find, create, and update Linear objects such as issues, projects, and comments."
@@ -356,6 +366,11 @@
       "name": "railway",
       "source": "third_party/railway",
       "description": "Deploy, manage, and debug your apps and infrastructure on Railway."
+    },
+    {
+      "name": "rdusupport",
+      "source": "plugins/rdusupport",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion RDU Support (rdusupport.bolddesk.com)."
     },
     {
       "name": "render",
@@ -506,6 +521,11 @@
       "name": "syncfusion-support",
       "source": "plugins/syncfusion-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Support (support.syncfusion.com)."
+    },
+    {
+      "name": "syncfusion-ux-support",
+      "source": "plugins/syncfusion-ux-support",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion User Experience Support (syncfusion-ux.bolddesk.com)."
     },
     {
       "name": "syncfusion-vue",
