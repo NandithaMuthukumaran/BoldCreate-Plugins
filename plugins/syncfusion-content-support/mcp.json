@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "syncfusion-content-support": {
-      "type": "http",
-      "url": "https://syncfusion-content.bolddesk.com/mcp"
-    }
-  }
-}

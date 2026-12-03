@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "performancecalibration-support": {
-      "type": "http",
-      "url": "https://performancecalibration.bolddesk.com/mcp"
-    }
-  }
-}

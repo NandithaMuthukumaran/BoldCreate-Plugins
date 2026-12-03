@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "managementdiscussions-support": {
-      "type": "http",
-      "url": "https://managementdiscussions.bolddesk.com/mcp"
-    }
-  }
-}

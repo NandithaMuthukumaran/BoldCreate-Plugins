@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "syncexemployment-support": {
-      "type": "http",
-      "url": "https://syncexemployment.bolddesk.com/mcp"
-    }
-  }
-}

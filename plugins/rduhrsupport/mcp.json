@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "rduhrsupport": {
-      "type": "http",
-      "url": "https://rduhrsupport.bolddesk.com/mcp"
-    }
-  }
-}

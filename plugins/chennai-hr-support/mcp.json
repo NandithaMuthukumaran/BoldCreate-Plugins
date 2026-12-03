@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "chennai-hr-support": {
-      "type": "http",
-      "url": "https://chennai-hr.bolddesk.com/mcp"
-    }
-  }
-}

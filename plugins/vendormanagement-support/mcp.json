@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "vendormanagement-support": {
-      "type": "http",
-      "url": "https://vendormanagement.bolddesk.com/mcp"
-    }
-  }
-}

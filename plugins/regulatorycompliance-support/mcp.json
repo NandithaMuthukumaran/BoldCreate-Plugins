@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "regulatorycompliance-support": {
-      "type": "http",
-      "url": "https://regulatorycompliance.bolddesk.com/mcp"
-    }
-  }
-}

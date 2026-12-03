@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "taxrduaccounting-support": {
-      "type": "http",
-      "url": "https://taxrduaccounting.bolddesk.com/mcp"
-    }
-  }
-}

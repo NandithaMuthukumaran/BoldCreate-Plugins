@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "vapt-support": {
-      "type": "http",
-      "url": "https://vapt.bolddesk.com/mcp"
-    }
-  }
-}

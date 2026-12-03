@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "kenya-procurement-support": {
-      "type": "http",
-      "url": "https://kenya-procurement.bolddesk.com/mcp"
-    }
-  }
-}

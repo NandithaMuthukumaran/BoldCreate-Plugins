@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "procurement-support": {
-      "type": "http",
-      "url": "https://procurement.bolddesk.com/mcp"
-    }
-  }
-}

@@ -85,21 +85,6 @@
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support (support.boldsign.com)."
     },
     {
-      "name": "chennai-financeandcompliance-support",
-      "source": "plugins/chennai-financeandcompliance-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Chennai Finance & Compliance Support (chennai-financeandcompliance.bolddesk.com)."
-    },
-    {
-      "name": "chennai-hr-support",
-      "source": "plugins/chennai-hr-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Chennai HR Support (chennai-hr.bolddesk.com)."
-    },
-    {
-      "name": "chennai-payrollandcompliance-support",
-      "source": "plugins/chennai-payrollandcompliance-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Chennai Payroll & Compliance Support (chennai-payrollandcompliance.bolddesk.com)."
-    },
-    {
       "name": "clickhouse",
       "source": "third_party/clickhouse",
       "description": "Query and explore your ClickHouse Cloud data."
@@ -153,11 +138,6 @@
       "name": "freshbooks",
       "source": "third_party/freshbooks",
       "description": "Check profit, cash, invoices, clients, and more in your FreshBooks account."
-    },
-    {
-      "name": "frontoffice-support",
-      "source": "plugins/frontoffice-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Front Office Support (frontoffice.bolddesk.com)."
     },
     {
       "name": "gitea",
@@ -325,39 +305,9 @@
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Internal Support (internalsupport.bolddesk.com)."
     },
     {
-      "name": "inventoryandlicense-support",
-      "source": "plugins/inventoryandlicense-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Inventory Support (inventoryandlicense.bolddesk.com)."
-    },
-    {
-      "name": "kenya-financeandcompliance-support",
-      "source": "plugins/kenya-financeandcompliance-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Kenya Finance & Compliance Support (kenya-financeandcompliance.bolddesk.com)."
-    },
-    {
-      "name": "kenya-hr-support",
-      "source": "plugins/kenya-hr-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Kenya HR Support (kenya-hr.bolddesk.com)."
-    },
-    {
-      "name": "kenya-payrollandcompliance-support",
-      "source": "plugins/kenya-payrollandcompliance-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Kenya Payroll & Compliance Support (kenya-payrollandcompliance.bolddesk.com)."
-    },
-    {
-      "name": "kenya-procurement-support",
-      "source": "plugins/kenya-procurement-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Kenya Procurement Support (kenya-procurement.bolddesk.com)."
-    },
-    {
       "name": "linear",
       "source": "third_party/linear",
       "description": "Find, create, and update Linear objects such as issues, projects, and comments."
-    },
-    {
-      "name": "managementdiscussions-support",
-      "source": "plugins/managementdiscussions-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Management Discussions Support (managementdiscussions.bolddesk.com)."
     },
     {
       "name": "mdn",
@@ -400,11 +350,6 @@
       "description": "Browse PagerDuty services, incidents, and change events."
     },
     {
-      "name": "performancecalibration-support",
-      "source": "plugins/performancecalibration-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Performance Calibration Support (performancecalibration.bolddesk.com)."
-    },
-    {
       "name": "pipedrive",
       "source": "third_party/pipedrive",
       "description": "Find deals, update records, manage activities and work with your live CRM data using natural language."
@@ -420,39 +365,14 @@
       "description": "Fix an existing pull request: answer clear review comments, repair failing CI and resolve simple merge conflicts, and ask when intent is unclear. Never merges."
     },
     {
-      "name": "procurement-support",
-      "source": "plugins/procurement-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Procurement Support (procurement.bolddesk.com)."
-    },
-    {
       "name": "railway",
       "source": "third_party/railway",
       "description": "Deploy, manage, and debug your apps and infrastructure on Railway."
     },
     {
-      "name": "rduhrsupport",
-      "source": "plugins/rduhrsupport",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion RDU HR Support (rduhrsupport.bolddesk.com)."
-    },
-    {
       "name": "rdusupport",
       "source": "plugins/rdusupport",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion RDU Support (rdusupport.bolddesk.com)."
-    },
-    {
-      "name": "recruitment-chennai-support",
-      "source": "plugins/recruitment-chennai-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Recruitment Chennai Support (recruitment.syncfusion.com)."
-    },
-    {
-      "name": "recruitment-kisumu-support",
-      "source": "plugins/recruitment-kisumu-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Recruitment Kisumu Support (recruitment-kisumu.syncfusion.com)."
-    },
-    {
-      "name": "regulatorycompliance-support",
-      "source": "plugins/regulatorycompliance-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Regulatory Compliance Support (regulatorycompliance.bolddesk.com)."
     },
     {
       "name": "render",
@@ -480,11 +400,6 @@
       "description": "Search errors, analyze performance, triage issues, read documentation, and manage projects in Sentry."
     },
     {
-      "name": "sfinbox-support",
-      "source": "plugins/sfinbox-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion SF Inbox Support (sfinbox.syncfusion.com)."
-    },
-    {
       "name": "shopify",
       "source": "third_party/shopify",
       "description": "Create and manage your store with Shopify."
@@ -508,11 +423,6 @@
       "name": "swagger",
       "source": "third_party/swagger",
       "description": "Design, govern and document APIs with Swagger: search and edit API definitions in the Swagger registry, scan them against governance rules, and manage API portals."
-    },
-    {
-      "name": "syncexemployment-support",
-      "source": "plugins/syncexemployment-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Ex-employment Verification Support (syncexemployment.bolddesk.com)."
     },
     {
       "name": "syncfusion-angular",
@@ -543,11 +453,6 @@
       "name": "syncfusion-community-license",
       "source": "plugins/syncfusion-community-license",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Community License (communitylicense.syncfusion.com)."
-    },
-    {
-      "name": "syncfusion-content-support",
-      "source": "plugins/syncfusion-content-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Content Support (syncfusion-content.bolddesk.com)."
     },
     {
       "name": "syncfusion-document-sdk",
@@ -650,21 +555,6 @@
       "description": "Skills for moving Xamarin.Forms apps to .NET MAUI: project and framework changes, platform-specific code, renderers to handlers, and Syncfusion Xamarin controls to their .NET MAUI equivalents."
     },
     {
-      "name": "syncoperations-support",
-      "source": "plugins/syncoperations-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Operations Support (syncoperations.bolddesk.com)."
-    },
-    {
-      "name": "syncresignation-support",
-      "source": "plugins/syncresignation-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Sync Resignation Support (syncresignation.bolddesk.com)."
-    },
-    {
-      "name": "taxrduaccounting-support",
-      "source": "plugins/taxrduaccounting-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion TaxRDU Accounting Support (taxrduaccounting.bolddesk.com)."
-    },
-    {
       "name": "ticket-assistant",
       "source": "plugins/ticket-assistant",
       "description": "Check whether a Jira or Linear ticket is ready to build, list the exact questions if not, and write a short implementation brief. Changes the tracker only after you confirm."
@@ -678,16 +568,6 @@
       "name": "twilio",
       "source": "third_party/twilio",
       "description": "Build powerful communications and customer engagement."
-    },
-    {
-      "name": "vapt-support",
-      "source": "plugins/vapt-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion VAPT Support (vapt.bolddesk.com)."
-    },
-    {
-      "name": "vendormanagement-support",
-      "source": "plugins/vendormanagement-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Vendor Management Support (vendormanagement.bolddesk.com)."
     },
     {
       "name": "vercel",

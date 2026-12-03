@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "syncoperations-support": {
-      "type": "http",
-      "url": "https://syncoperations.bolddesk.com/mcp"
-    }
-  }
-}
