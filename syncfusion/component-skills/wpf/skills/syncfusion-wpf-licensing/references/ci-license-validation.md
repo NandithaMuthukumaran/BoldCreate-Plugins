@@ -6,7 +6,7 @@ Syncfusion license key validation in CI/CD services ensures that components are 
 
 **⚠️ SECURITY ALERT:**
 Avoid downloading and executing external utilities from remote URLs in CI/CD pipelines. This introduces supply chain risks. Use programmatic validation instead.
-**NOTE (SECURITY):** Legacy instructions that directed CI systems to download and execute an external `LicenseKeyValidator` binary have been removed from this document. Do NOT fetch or run unvetted third-party binaries in CI pipelines. Use the programmatic `ValidateLicense()` method, unit-test validation, or an internally-hosted, versioned artifact with integrity checks. See `SECURITY_ANALYSIS.md` for details.
+**NOTE (SECURITY):** Legacy instructions that directed CI systems to download and execute an external `LicenseKeyValidator` binary have been removed from this document. Do NOT fetch or run unvetted third-party binaries in CI pipelines. Use the programmatic `ValidateLicense()` method, unit-test validation, or an internally-hosted, versioned artifact with integrity checks.
 
 
 **Recommended Validation Methods (Secure):**
@@ -26,7 +26,7 @@ Avoid downloading and executing external utilities from remote URLs in CI/CD pip
 - Subject to supply chain attacks
 - Requires MITM-safe network conditions
 
-**Recommendation:** Use the programmatic `ValidateLicense()` method instead (see section below). If you must use the external utility, refer to [SECURITY_ANALYSIS.md](../SECURITY_ANALYSIS.md) for secure implementation patterns with checksum verification.
+**Recommendation:** Use the programmatic `ValidateLicense()` method instead (see section below). If you must use the external utility, host a vetted, versioned copy internally and verify its checksum before running it.
 
 ### Why This Approach Is Risky
 
@@ -1192,4 +1192,3 @@ CI/CD license validation ensures:
 - ❌ External tool downloads - Security and supply chain risk
 - ❌ External PowerShell execution - Unverifiable code execution
 
-See [SECURITY_ANALYSIS.md](../SECURITY_ANALYSIS.md) for more security details.

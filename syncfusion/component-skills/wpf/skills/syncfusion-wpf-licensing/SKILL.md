@@ -119,7 +119,7 @@ Use this skill immediately when users need to:
 
 ### ⚠️ SECURITY WARNING
 
-**DO NOT hardcode license keys in your code.** License keys are secrets and must be stored securely. See the **[SECURITY_ANALYSIS.md](references/SECURITY_ANALYSIS.md)** document for secure credential handling patterns.
+**DO NOT hardcode license keys in your code.** License keys are secrets and must be stored securely.
 
 ### WPF Application (Secure with Environment Variable)
 
@@ -282,7 +282,7 @@ REACT_APP_SYNCFUSION_LICENSE_KEY=your_actual_license_key
 8. **Rotate keys regularly**: Update license keys periodically and revoke old keys
 9. **Audit access**: Monitor and log all license key access and usage
 
-⚠️ **SECURITY ALERT:** See [SECURITY_ANALYSIS.md](SECURITY_ANALYSIS.md) for detailed guidance on secure credential handling and CI/CD validation patterns.
+⚠️ **SECURITY ALERT:** Never hardcode license keys; keep them in secure storage or CI/CD secrets.
 
 ## Error Prevention Checklist
 
