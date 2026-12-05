@@ -181,7 +181,7 @@ Runs open-source LLMs locally — no API costs, no cloud connectivity required.
 
 **Windows:** Download installer from [ollama.com](https://ollama.com)  
 **macOS:** Download `.dmg`, drag to Applications  
-**Linux:** `curl https://ollama.ai/install.sh | sh`
+**Linux:** follow the install instructions at [ollama.com/download](https://ollama.com/download)
 
 Verify installation: `ollama --version`
 

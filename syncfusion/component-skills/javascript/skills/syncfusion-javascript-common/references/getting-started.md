@@ -435,10 +435,9 @@ Install Meteor:
 ```bash
 # Windows (using Chocolatey):
 choco install meteor
-
-# macOS/Linux:
-curl https://install.meteor.com/ | sh
 ```
+
+macOS/Linux: follow the official guide at [Meteor install docs](https://docs.meteor.com/about/install.html).
 
 Create a new Meteor project:
 
