@@ -121,10 +121,10 @@ Syncfusion provides pre-built themes that define colors, fonts, spacing, and ani
 ```html
 <head>
     <!-- Base theme -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/material.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/material.css" />
     
     <!-- Component-specific styles -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/styles/material.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/styles/material.css" />
 </head>
 ```
 
@@ -132,8 +132,8 @@ Syncfusion provides pre-built themes that define colors, fonts, spacing, and ani
 
 ```html
 <!-- For Bootstrap 5 projects -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/bootstrap5.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/styles/bootstrap5.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/bootstrap5.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/styles/bootstrap5.css" />
 ```
 
 ### Switching Themes Dynamically
@@ -159,12 +159,12 @@ Load different theme files based on user preference:
         // Add new theme links
         const baseLink = document.createElement('link');
         baseLink.rel = 'stylesheet';
-        baseLink.href = `https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/${themeName}.css`;
+        baseLink.href = `https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/${themeName}.css`;
         document.head.appendChild(baseLink);
         
         const navLink = document.createElement('link');
         navLink.rel = 'stylesheet';
-        navLink.href = `https://cdn.jsdelivr.net/npm/ej2-navigations@latest/styles/${themeName}.css`;
+        navLink.href = `https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/styles/${themeName}.css`;
         document.head.appendChild(navLink);
     }
 </script>

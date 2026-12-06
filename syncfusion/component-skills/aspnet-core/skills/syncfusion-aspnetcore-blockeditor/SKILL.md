@@ -118,12 +118,12 @@ Install-Package Syncfusion.EJ2.AspNet.Core
 **Step 3: Add CSS and Scripts in _Layout.cshtml**
 ```razor
 <head>
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" />
 </head>
 <body>
     @RenderBody()
     
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
     <ejs-scripts></ejs-scripts>
     
     @RenderSection("Scripts", required: false)

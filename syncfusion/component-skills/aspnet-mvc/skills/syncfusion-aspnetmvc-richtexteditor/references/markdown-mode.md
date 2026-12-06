@@ -111,7 +111,8 @@ To show a real-time rendered preview alongside the Markdown editor, combine the 
     })
     .Render()
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/0.3.19/marked.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/15.0.12/marked.min.js" integrity="sha384-948ahk4ZmxYVYOc+rxN1H2gM1EJ2Duhp7uHtZ4WSLkV4Vtx5MUqnV+l7u9B+jFv+" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.5.1/purify.min.js" integrity="sha384-0wW2WsM7JTc/TTsxe+kNSzU+dvZH64ADzDeTAofsegjyZ0zHFqR13c2PNlRYidAV" crossorigin="anonymous"></script>
 <script>
     var rteObj, textArea;
 
@@ -128,7 +129,7 @@ To show a real-time rendered preview alongside the Markdown editor, combine the 
     function updatePreview() {
         var previewEl = document.querySelector('.preview-pane');
         if (previewEl && rteObj) {
-            previewEl.innerHTML = marked(rteObj.contentModule.getEditPanel().value);
+            previewEl.innerHTML = DOMPurify.sanitize(marked.parse(rteObj.contentModule.getEditPanel().value));
         }
     }
 </script>

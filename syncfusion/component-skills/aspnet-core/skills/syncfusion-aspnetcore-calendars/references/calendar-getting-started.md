@@ -46,9 +46,9 @@ In `~/Pages/Shared/_Layout.cshtml`, add inside `<head>`:
 
 ```html
 <!-- Syncfusion ASP.NET Core styles -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/fluent.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
 <!-- Syncfusion ASP.NET Core scripts -->
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 ---

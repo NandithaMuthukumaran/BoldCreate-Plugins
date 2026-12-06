@@ -42,13 +42,13 @@ Add the required EJ2 theme stylesheet and scripts to `Views/Shared/_Layout.cshtm
 ```cshtml
 <head>
     <!-- Syncfusion EJ2 Theme -->
-    <link href="https://cdn.syncfusion.com/ej2/material3.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.2.2/material3.css" rel="stylesheet" />
 </head>
 <body>
     @RenderBody()
 
     <!-- Syncfusion EJ2 Scripts -->
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
     @Html.EJS().ScriptManager()
 </body>
 ```

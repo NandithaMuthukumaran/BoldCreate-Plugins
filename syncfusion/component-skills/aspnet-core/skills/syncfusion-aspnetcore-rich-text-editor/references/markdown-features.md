@@ -78,7 +78,8 @@ Use a Splitter to show both panes side-by-side:
 </ejs-splitter>
 
 <!-- Load Marked.js from CDN -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/0.3.19/marked.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/15.0.12/marked.min.js" integrity="sha384-948ahk4ZmxYVYOc+rxN1H2gM1EJ2Duhp7uHtZ4WSLkV4Vtx5MUqnV+l7u9B+jFv+" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.5.1/purify.min.js" integrity="sha384-0wW2WsM7JTc/TTsxe+kNSzU+dvZH64ADzDeTAofsegjyZ0zHFqR13c2PNlRYidAV" crossorigin="anonymous"></script>
 <script>
     var rteObj;
     function onEditorCreated() {
@@ -90,7 +91,7 @@ Use a Splitter to show both panes side-by-side:
     }
     function renderPreview() {
         var mdContent = rteObj.contentModule.getEditPanel().value;
-        document.getElementById('md-preview').innerHTML = marked(mdContent);
+        document.getElementById('md-preview').innerHTML = DOMPurify.sanitize(marked.parse(mdContent));
     }
 </script>
 ```
@@ -112,7 +113,7 @@ Write **markdown** here and see the preview on the right.";
 **Key points:**
 - `saveInterval="1"` ensures the `change` event fires frequently while typing
 - `rteObj.contentModule.getEditPanel().value` retrieves the raw Markdown text
-- `marked(mdContent)` converts Markdown to HTML for display
+- `marked.parse(mdContent)` converts Markdown to HTML and `DOMPurify.sanitize(...)` removes script and event-handler markup before it is written to `innerHTML`
 
 ---
 

@@ -351,7 +351,7 @@ Themes control overall color scheme. Set in layout:
 <script>
 function changeTheme(theme) {
     let link = document.querySelector("link[rel='stylesheet']");
-    link.href = `https://cdn.syncfusion.com/ej2/latest/${theme}.css`;
+    link.href = `https://cdn.syncfusion.com/ej2/34.2.2/latest/${theme}.css`;
 }
 </script>
 ```

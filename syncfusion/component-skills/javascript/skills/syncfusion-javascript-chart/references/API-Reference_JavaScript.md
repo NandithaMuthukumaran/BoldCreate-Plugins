@@ -593,8 +593,8 @@ Triggers after the zoom selection is completed.
 Browser JavaScript WebMCP samples use the global EJ2 bundle. They must not contain ES module imports and must not call `Chart.Inject(...)` or `ej.charts.Chart.Inject(...)`. The all-in-one browser script supplies the required Chart features.
 
 ```html
-<link href="https://cdn.syncfusion.com/ej2/material.css" rel="stylesheet">
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" rel="stylesheet">
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 
 <div id="feature-tour-chart"></div>
 

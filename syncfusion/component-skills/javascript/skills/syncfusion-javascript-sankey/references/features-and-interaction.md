@@ -2853,7 +2853,7 @@ Use:
 Do not use a URL ending in:
 
 ```text
-  <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+  <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 Use:

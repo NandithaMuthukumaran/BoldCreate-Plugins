@@ -70,7 +70,7 @@ const switchTheme = (themeName) => {
   // Add new theme stylesheet
   const link = document.createElement('link');
   link.rel = 'stylesheet';
-  link.href = `https://cdn.syncfusion.com/ej2/dist/ej2.${themeName}.css`;
+  link.href = `https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.${themeName}.css`;
   link.setAttribute('data-theme-css', 'true');
   document.head.appendChild(link);
   

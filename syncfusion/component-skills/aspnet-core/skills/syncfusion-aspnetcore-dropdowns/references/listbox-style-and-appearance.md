@@ -34,13 +34,13 @@ ListBox supports multiple built-in CSS themes:
 <html>
 <head>
     @* Bootstrap 5 Theme (default) *@
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-bootstrap5@latest/styles/bootstrap5.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-dropdowns@34.2.2/styles/bootstrap5.css" />
     
     @* Or use Fluent theme *@
-    @* <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-fluent@latest/styles/fluent.css" /> *@
+    @* <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-dropdowns@34.2.2/styles/fluent.css" /> *@
     
     @* Or use Tailwind theme *@
-    @* <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-tailwind@latest/styles/tailwind.css" /> *@
+    @* <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-dropdowns@34.2.2/styles/tailwind.css" /> *@
 </head>
 <body>
     @RenderBody()
@@ -54,7 +54,7 @@ ListBox supports multiple built-in CSS themes:
 ```javascript
 function switchTheme(theme) {
     let link = document.getElementById('theme-link');
-    link.href = `https://cdn.jsdelivr.net/npm/ej2-${theme}@latest/styles/${theme}.css`;
+    link.href = `https://cdn.jsdelivr.net/npm/@syncfusion/ej2-dropdowns@34.2.2/styles/${theme}.css`;
 }
 
 // Usage

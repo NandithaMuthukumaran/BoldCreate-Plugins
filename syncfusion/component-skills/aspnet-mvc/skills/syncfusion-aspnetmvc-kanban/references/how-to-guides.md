@@ -668,7 +668,7 @@ Export Kanban data to Excel or PDF format.
     .Created("onCreated")
     .Render()
 
-<script src="https://unpkg.com/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="https://unpkg.com/xlsx@0.18.5/dist/xlsx.full.min.js" integrity="sha384-vtjasyidUo0kW94K5MXDXntzOJpQgBKXmE7e2Ga4LG0skTTLeBi97eFAXsqewJjw" crossorigin="anonymous"></script>
 
 <script>
     var kanbanObj;
@@ -714,7 +714,7 @@ Implement real-time updates using SignalR.
     .DataSourceChanged("onDataSourceChanged")
     .Render()
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.1/signalr.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.1/signalr.min.js" integrity="sha384-hSdpE/TukdAb+49+TgMMZMoaTyI82Ke8OYkzAAJv9DIQO/YiMXrg3KQIFH9qEYo3" crossorigin="anonymous"></script>
 
 <script>
     var kanbanObj, connection;

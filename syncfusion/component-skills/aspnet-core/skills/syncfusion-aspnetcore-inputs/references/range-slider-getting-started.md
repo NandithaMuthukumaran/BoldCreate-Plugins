@@ -57,10 +57,10 @@ In your `_Layout.cshtml` file, add references in the `<head>` section:
 
 ```html
 <!-- CSS -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/latest/ej2.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" />
 
 <!-- Scripts (at end of body) -->
-<script src="https://cdn.syncfusion.com/ej2/latest/ej2.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 ### Step 2: Register Tag Helper

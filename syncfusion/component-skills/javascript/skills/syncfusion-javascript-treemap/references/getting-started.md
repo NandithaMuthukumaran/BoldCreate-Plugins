@@ -257,7 +257,7 @@ Create an HTML file with CDN links:
 <body>
     <div id="treemap-container" style="width: 100%; height: 500px;"></div>
     
-    <script src="https://cdn.syncfusion.com/ej2/latest/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
     <script>
         var data = [
             { Country: 'United States', GDP: 25460 },

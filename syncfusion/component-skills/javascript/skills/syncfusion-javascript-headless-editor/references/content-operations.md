@@ -405,7 +405,7 @@ document.getElementById('insert-node')?.addEventListener('click', () => {
 
     <link href="https://unpkg.com/@syncfusion/ej2-tailwind3-theme@35.1.37/styles/headless-editor/index.css" rel="stylesheet" />
     <link href="index.css" rel="stylesheet" />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/systemjs/0.19.38/system.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/systemjs/0.19.38/system.js" integrity="sha384-zM2pkDN3qZktjCIi7uFkJB3NUizuV1Znkh5SEHONf5agXMNvD7fYV3N2jGPlB9cs" crossorigin="anonymous"></script>
     <script src="systemjs.config.js"></script>
 </head>
 

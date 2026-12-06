@@ -26,8 +26,8 @@
 
 <!-- ✅ CORRECT: Include CSS -->
 <head>
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-base/styles/tailwind3.css">
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-dropdowns/styles/tailwind3.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/styles/tailwind3.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-dropdowns/styles/tailwind3.css">
 </head>
 ```
 

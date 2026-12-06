@@ -938,7 +938,7 @@ ViewBag.WorldMap = GetSimplifiedWorldGeoJSON();  // ~500KB instead of 5MB
 @* IE11+ support requires polyfills *@
 
 @* Add for IE11 support: *@
-<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/7.12.1/polyfill.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/7.12.1/polyfill.min.js" integrity="sha384-FCwalFIn/oY5yqK5WoHWMqsdHAQgG5e8hoHwtQ/stzqubOMOvFXsWocs/XvlofdX" crossorigin="anonymous"></script>
 ```
 
 ## Common Issues
@@ -1030,7 +1030,7 @@ ViewBag.WorldMap = GetSimplifiedWorldGeoJSON();  // ~500KB instead of 5MB
     .Layers(layer => { ... })
 
 @* 2. Include theme CSS file *@
-<link href="https://cdn.syncfusion.com/ej2/material-dark.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/material-dark.css" rel="stylesheet" />
 
 @* 3. Clear browser cache *@
 @* Theme changes may require cache clear *@

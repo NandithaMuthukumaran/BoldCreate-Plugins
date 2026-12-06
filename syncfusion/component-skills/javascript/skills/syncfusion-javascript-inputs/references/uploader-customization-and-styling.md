@@ -87,7 +87,7 @@ HTML:
   <button class="theme-selector" data-theme="fabric">Fabric</button>
 </div>
 
-<link id="themeLink" rel="stylesheet" href="https://cdn.syncfusion.com/ej2/material.css">
+<link id="themeLink" rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css">
 <input type="file" id="fileupload" />
 ```
 

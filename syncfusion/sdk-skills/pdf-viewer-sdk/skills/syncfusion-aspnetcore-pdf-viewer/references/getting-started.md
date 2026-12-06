@@ -79,7 +79,7 @@ Reference the Syncfusion theme in `~/Pages/Shared/_Layout.cshtml` inside the `<h
     <title>@ViewData["Title"] - PDF Viewer</title>
     
     <!-- Syncfusion CSS Theme -->
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/material.css" />
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/31.1.23/material.css" />
 </head>
 ```
 

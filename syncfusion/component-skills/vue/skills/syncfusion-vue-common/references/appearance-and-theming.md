@@ -138,7 +138,7 @@ For quick prototyping or static HTML pages, use CDN links:
   <link href="https://cdn.syncfusion.com/ej2/27.1.48/material3.css" rel="stylesheet" />
   
   <!-- Vue 3 -->
-  <script src="https://cdn.jsdelivr.net/npm/vue@3.2.45/dist/vue.global.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vue@3.2.45/dist/vue.global.js" integrity="sha384-/Yv7JJr5xq1ZjrW3t2shmoSS2rG5HQjNbVmjoTs3/FpXP48eHG7WrwLJt//y5g+e" crossorigin="anonymous"></script>
   
   <!-- Syncfusion Vue Components -->
   <script src="https://cdn.syncfusion.com/ej2/27.1.48/ej2-vue-grids/dist/ej2-vue-grids.umd.min.js"></script>

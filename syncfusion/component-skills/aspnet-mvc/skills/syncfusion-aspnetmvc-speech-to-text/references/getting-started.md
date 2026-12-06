@@ -137,7 +137,7 @@ Add Syncfusion CSS links to your `_Layout.cshtml`:
     <title>@ViewBag.Title</title>
     
     <!-- Syncfusion Material Theme CSS -->
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" />
     
     <!-- Bootstrap CSS (if using) -->
     <link rel="stylesheet" href="~/Content/bootstrap.min.css" />
@@ -163,7 +163,7 @@ Add Syncfusion scripts after your body content:
     <script src="~/Scripts/jquery-3.6.0.min.js"></script>
     
     <!-- Syncfusion EJ2 Scripts -->
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
     
     <!-- Script Manager - initializes all Syncfusion components -->
     @Html.EJS().ScriptManager()
@@ -178,16 +178,16 @@ Replace the CSS link to use different themes:
 
 ```html
 <!-- Bootstrap 5 Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/bootstrap5.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/bootstrap5.css" />
 
 <!-- Fluent Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/fluent.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
 
 <!-- Tailwind Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/tailwind.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/tailwind.css" />
 
 <!-- Material Dark Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/material-dark.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material-dark.css" />
 ```
 
 ## First Component
@@ -381,12 +381,12 @@ namespace MyMVCApp
 <head>
     <meta charset="utf-8" />
     <title>@ViewBag.Title</title>
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" />
 </head>
 <body>
     @RenderBody()
     
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
     @Html.EJS().ScriptManager()
     
     @RenderSection("scripts", required: false)
@@ -464,7 +464,7 @@ namespace MyMVCApp.Controllers
 1. Verify CDN link is correct in `_Layout.cshtml`
 2. Check browser DevTools → Network tab for 404 errors
 3. Ensure `<ejs-scripts>` tag is present
-4. Try using different CDN link: `https://cdn.syncfusion.com/ej2/dist/ej2.min.css`
+4. Try using different CDN link: `https://cdn.syncfusion.com/ej2/34.2.2/material.css`
 
 ### Issue: JavaScript errors
 

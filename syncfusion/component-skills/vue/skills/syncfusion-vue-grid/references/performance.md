@@ -359,8 +359,8 @@ The default ej2.min.js script contains all Syncfusion component scripts, adding 
 
 ```html
 <!-- BEFORE: Using default bundle (2.5MB) -->
-<script src="cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
-<link rel="stylesheet" href="cdn.syncfusion.com/ej2/material.css">
+<script src="cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
+<link rel="stylesheet" href="cdn.syncfusion.com/ej2/34.2.2/material.css">
 
 <!-- AFTER: Using custom CRG bundle (~400KB for Grid only) -->
 <script src="/dist/ej2-grid-custom.min.js"></script>

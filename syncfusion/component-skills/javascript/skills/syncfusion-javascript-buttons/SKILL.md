@@ -425,8 +425,8 @@ All components support these themes:
      For production npm-based projects, import from node_modules instead:
      @import '../node_modules/@syncfusion/ej2-base/styles/material3.css';
      @import '../node_modules/@syncfusion/ej2-buttons/styles/material3.css'; -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-base/styles/material3.css" />
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/material3.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/styles/material3.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/material3.css" />
 ```
 
 ---
@@ -590,8 +590,8 @@ radiobutton.appendTo('#element2');
 <html>
 <head>
   <!-- CDN links for quick prototyping only. Use node_modules imports for production. -->
-  <link href="https://cdn.syncfusion.com/ej2/ej2-base/styles/material.css" rel="stylesheet" />
-  <link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/material.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/styles/material.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/material.css" rel="stylesheet" />
 </head>
 <body>
   <input id="radio1" type="radio" />
@@ -705,10 +705,10 @@ The Syncfusion EJ2 JavaScript SplitButton renders a dual-action button: the prim
 <html>
 <head>
   <!-- CDN links for quick prototyping only. Use node_modules imports for production. -->
-  <link href="https://cdn.syncfusion.com/ej2/ej2-base/styles/material.css" rel="stylesheet" />
-  <link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/material.css" rel="stylesheet" />
-  <link href="https://cdn.syncfusion.com/ej2/ej2-popups/styles/material.css" rel="stylesheet" />
-  <link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/material.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/styles/material.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/material.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-popups/styles/material.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/material.css" rel="stylesheet" />
 </head>
 <body>
   <button id="element">Paste</button>

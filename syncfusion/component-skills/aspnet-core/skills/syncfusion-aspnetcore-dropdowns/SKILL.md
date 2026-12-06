@@ -537,7 +537,7 @@ Code examples in the **Data Binding** and **Filtering** sections reference remot
 
 #### W012 — External CDN Runtime Script
 
-The **Getting Started** examples reference `https://cdn.syncfusion.com/ej2/dist/ej2.min.js` for quickstart convenience only.
+The **Getting Started** examples reference `https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js` for quickstart convenience only.
 
 **Required mitigations before production use:**
 - **Preferred:** Serve scripts locally via the `Syncfusion.EJ2.AspNet.Core` NuGet package — no external network call at runtime.
