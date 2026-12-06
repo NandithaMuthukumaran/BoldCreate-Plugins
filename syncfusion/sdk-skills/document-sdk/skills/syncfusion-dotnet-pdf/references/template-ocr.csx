@@ -1,6 +1,7 @@
 #!/usr/bin/env dotnet-script
-#r "nuget: Syncfusion.PDF.OCR.Net.Core, 33.1.43"
-#r "nuget: Syncfusion.Licensing"
+// All #r versions below must be bumped together (license keys are tied to the major version).
+#r "nuget: Syncfusion.PDF.OCR.Net.Core, 35.2.15"
+#r "nuget: Syncfusion.Licensing, 35.2.15"
 
 using System;
 using System.IO;
@@ -31,9 +32,9 @@ string nugetRoot = Path.Combine(
     ".nuget",
     "packages");
 
-// Change only if you update the NuGet version
+// Must match the #r version above
 string ocrPackageName = "syncfusion.pdf.ocr.net.core";
-string ocrPackageVersion = "26.2.14";
+string ocrPackageVersion = "35.2.15";
 
 // Resolve runtime identifier
 string rid =

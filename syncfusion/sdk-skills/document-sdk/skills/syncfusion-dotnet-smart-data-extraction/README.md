@@ -18,7 +18,8 @@ Produces production-ready C# code and adds it directly into the user's project f
 
 - **.NET SDK 8+**
   ```bash
-  dotnet tool install -g dotnet-script
+  # Ask the user first; skip if `dotnet script --version` already works
+  dotnet tool install -g dotnet-script --version 2.0.1
   ```
 
 ### NuGet Packages (Mode 1 — user's project)

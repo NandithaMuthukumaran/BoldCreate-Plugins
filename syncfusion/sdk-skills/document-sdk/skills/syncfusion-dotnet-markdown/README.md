@@ -64,8 +64,8 @@ When a skill is loaded, AI Agent gains specialized knowledge of Syncfusion .NET 
 # .NET SDK 8+
 dotnet --version
 
-# dotnet-script (required for Mode 2)
-dotnet tool install -g dotnet-script
+# dotnet-script (required for Mode 2): ask the user first; skip if `dotnet script --version` already works
+dotnet tool install -g dotnet-script --version 2.0.1
 ```
 
 ### Syncfusion License
@@ -117,7 +117,7 @@ dotnet add package Syncfusion.Markdown
 
 | Issue | Solution |
 |-------|----------|
-| `dotnet script` not found | `dotnet tool install -g dotnet-script` |
+| `dotnet script` not found | Ask the user before installing: `dotnet tool install -g dotnet-script --version 2.0.1`; if they decline, use Mode 1 |
 | License Watermark | Add key to `SyncfusionLicense.txt` or use env var `SYNCFUSION_LICENSE_KEY` |
 | Missing NuGet package | `dotnet add package Syncfusion.Markdown` |
 | File access error | Ensure the file isn't open in another application |

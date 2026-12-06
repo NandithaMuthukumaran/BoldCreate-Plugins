@@ -2,7 +2,7 @@
   "$schema": "../../../../schemas/boldcreate-plugin.schema.json",
   "name": "syncfusion-document-sdk",
   "displayName": "Syncfusion Document SDK",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Skills for creating, editing and converting PDF, Word, Excel and PowerPoint files with the Syncfusion Document SDK in .NET, JavaScript, Flutter and Java.",
   "author": {
     "name": "Syncfusion"
