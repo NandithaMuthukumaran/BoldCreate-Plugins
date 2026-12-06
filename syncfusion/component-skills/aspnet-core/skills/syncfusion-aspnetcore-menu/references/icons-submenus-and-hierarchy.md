@@ -600,11 +600,10 @@ Customize separator appearance with CSS:
 
 ### Syncfusion e-icons
 
-Syncfusion includes a built-in icon set. Import required files:
+Syncfusion includes a built-in icon set. Import the theme stylesheet (the e-icons are included in it):
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/material.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-icons@latest/styles/ej2-icons.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/33.1.44/material.css" />
 ```
 
 ### Font Awesome Integration

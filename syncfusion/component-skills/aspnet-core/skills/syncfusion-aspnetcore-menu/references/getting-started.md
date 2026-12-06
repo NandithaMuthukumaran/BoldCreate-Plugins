@@ -64,9 +64,10 @@ Syncfusion.Licensing.SyncfusionLicenseProvider.RegisterLicense("YOUR-LICENSE-KEY
 Add the Syncfusion CSS theme to your `_Layout.cshtml` or master page inside the `<head>` section:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/material.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/styles/material.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/33.1.44/material.css" />
 ```
+
+Use the version that matches your installed `Syncfusion.EJ2.AspNet.Core` NuGet package.
 
 Available themes: `material`, `bootstrap`, `bootstrap4`, `bootstrap5`, `fabric`, `highcontrast`, `tailwind`, `fluent`
 
@@ -75,15 +76,10 @@ Available themes: `material`, `bootstrap`, `bootstrap4`, `bootstrap5`, `fabric`,
 Add the following script references before the closing `</body>` tag:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/ej2-base@latest/dist/ej2-base.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/dist/ej2-navigations.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/33.1.44/dist/ej2.min.js"></script>
 ```
 
-Or use a single combined script:
-
-```html
-<script src="https://cdn.jsdelivr.net/npm/ej2-bundle@latest/dist/ej2-bundle.min.js"></script>
-```
+This single script includes the base and navigations modules.
 
 ## Basic Menu Setup
 
@@ -323,12 +319,10 @@ Syncfusion provides multiple pre-built themes for consistency:
 
 ```html
 <!-- Theme CSS -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/material.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/styles/material.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/33.1.44/material.css" />
 
 <!-- Essential JS Scripts -->
-<script src="https://cdn.jsdelivr.net/npm/ej2-base@latest/dist/ej2-base.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/dist/ej2-navigations.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/33.1.44/dist/ej2.min.js"></script>
 ```
 
 **Option 2: Local NuGet Styles (if installed locally)**
