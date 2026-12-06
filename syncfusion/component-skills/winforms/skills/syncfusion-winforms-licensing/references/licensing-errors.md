@@ -181,11 +181,11 @@ Check that license key is complete and properly formatted:
 
 ```csharp
 // ❌ WRONG: Key split across lines or truncated
-SyncfusionLicenseProvider.RegisterLicense("Mgo+DSMBaFt/QHRqVVhkVFpFdEBBXHxAd1p
-/VWJYdVt5flBPcDwsT3RfQF5j...");
+SyncfusionLicenseProvider.RegisterLicense("YOUR_LICENSE_
+KEY");
 
 // ✅ CORRECT: Key on single line, complete
-SyncfusionLicenseProvider.RegisterLicense("Mgo+DSMBaFt/QHRqVVhkVFpFdEBBXHxAd1p/VWJYdVt5flBPcDwsT3RfQF5jS39TdkNnWHxedXRTRA==");
+SyncfusionLicenseProvider.RegisterLicense("YOUR_LICENSE_KEY");
 ```
 
 ## Legacy Licensing Errors (v16.2.0 - v20.3.0)

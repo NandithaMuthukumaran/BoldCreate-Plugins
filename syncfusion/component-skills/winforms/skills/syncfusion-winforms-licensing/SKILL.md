@@ -315,7 +315,7 @@ When purchasing a license after trial:
 **Example - What NOT to Do:**
 ```csharp
 // ❌ WRONG: Hardcoded key in source code
-SyncfusionLicenseProvider.RegisterLicense("Mgo+DSMBaFt/QHRq...");
+SyncfusionLicenseProvider.RegisterLicense("YOUR_LICENSE_KEY");
 ```
 
 **Example - Correct Approach:**
