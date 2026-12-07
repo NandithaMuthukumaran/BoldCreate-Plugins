@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- `syncfusion-javascript-common`: the macOS/Linux Meteor install step links to the official install docs instead of piping a remote script into `sh`.
+
 ## 1.0.2
 
 - `syncfusion-javascript-ai-assistview`: shortened the description to under 1,024 characters, the limit agents accept for a skill description.
