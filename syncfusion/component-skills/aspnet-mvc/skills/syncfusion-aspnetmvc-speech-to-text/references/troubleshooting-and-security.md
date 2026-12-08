@@ -47,7 +47,7 @@ protected void Application_Start()
 
 4. Verify `@Html.EJS().ScriptManager()` is present in `_Layout.cshtml`:
 ```html
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/23.1.36/dist/ej2.min.js"></script>
 @Html.EJS().ScriptManager()
 ```
 
@@ -98,8 +98,8 @@ else
 1. Verify CDN URL in `_Layout.cshtml`:
 ```html
 <!-- Ensure correct order -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/23.1.36/material.css" />
+<script src="https://cdn.syncfusion.com/ej2/23.1.36/dist/ej2.min.js"></script>
 ```
 
 2. Use correct version endpoint:
@@ -112,11 +112,11 @@ else
 3. Use local NuGet assets as fallback:
 ```html
 <!-- Primary: CDN -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/23.1.36/material.css" />
 <!-- Fallback: Local -->
 <link rel="stylesheet" href="~/Content/ej2/ej2.min.css" />
 
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/23.1.36/dist/ej2.min.js"></script>
 <script src="~/Scripts/ej2/ej2.min.js"></script>
 ```
 
@@ -130,13 +130,13 @@ else
 ```html
 <head>
     <!-- CSS first -->
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/23.1.36/material.css" />
 </head>
 <body>
     @RenderBody()
     
     <!-- Scripts at end of body -->
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/23.1.36/dist/ej2.min.js"></script>
     @Html.EJS().ScriptManager()
     
     @RenderSection("scripts", required: false)

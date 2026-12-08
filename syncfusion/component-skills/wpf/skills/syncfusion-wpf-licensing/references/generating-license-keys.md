@@ -41,7 +41,7 @@ License keys are **version and platform specific**. You must:
 Once generated, copy the license key string. It will look something like:
 
 ```
-Mgo+DSMBMAY9C3t2VFhhQlJBfV5AQmBIYVp/TGpJfl96cVxMZVVBJAtUQF1hSn5adEBjXH9acXVdQWhY
+YOUR_LICENSE_KEY
 ```
 
 ### Step 5: Register in Your Application

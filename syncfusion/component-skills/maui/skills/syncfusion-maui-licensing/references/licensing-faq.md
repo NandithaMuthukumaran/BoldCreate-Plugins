@@ -62,7 +62,7 @@ Write-Host $result
 
 **Example:**
 ```powershell
-$result = & $PSScriptRoot"\LicenseKeyValidatorConsole.exe" /platform:"MAUI" /version:"26.2.4" /licensekey:"Mgo+DSMBaFt+QHJqVk1hXk5Hd0BLVGpAblJ3T2ZQdVt5ZDU7a15RRnVfR11gSH5Qd0FiWH5dcXE="
+$result = & $PSScriptRoot"\LicenseKeyValidatorConsole.exe" /platform:"MAUI" /version:"26.2.4" /licensekey:"YOUR_LICENSE_KEY"
 
 Write-Host $result
 ```

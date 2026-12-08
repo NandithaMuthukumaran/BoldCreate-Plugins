@@ -182,16 +182,16 @@ TreeView supports multiple built-in themes. Change theme by adding CSS:
 
 ```html
 <!-- Material theme -->
-<link href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-material@latest/dist/material.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" rel="stylesheet" />
 
 <!-- Bootstrap theme -->
-<link href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-bootstrap@latest/dist/bootstrap.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/bootstrap.css" rel="stylesheet" />
 
 <!-- Fabric theme -->
-<link href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-fabric@latest/dist/fabric.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/fabric.css" rel="stylesheet" />
 
 <!-- High Contrast theme -->
-<link href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-highcontrast@latest/dist/highcontrast.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/highcontrast.css" rel="stylesheet" />
 ```
 
 ## Tooltips

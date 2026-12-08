@@ -11,19 +11,19 @@ Change the theme by updating the CSS link in `_Layout.cshtml`:
 
 ```razor
 <!-- Material Theme (Default) -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" />
 
 <!-- Bootstrap 5 Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/bootstrap5.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/bootstrap5.css" />
 
 <!-- Fluent Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/fluent.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
 
 <!-- Tailwind Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/tailwind.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/tailwind.css" />
 
 <!-- Fabric Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/fabric.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fabric.css" />
 ```
 
 ### Dark Theme Variants
@@ -32,19 +32,19 @@ Add `-dark` before `.min.css` for dark theme:
 
 ```html
 <!-- Material Dark Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2-dark.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material-dark.css" />
 
 <!-- Bootstrap 5 Dark Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/bootstrap5-dark.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/bootstrap5-dark.css" />
 
 <!-- Fluent Dark Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/fluent-dark.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent-dark.css" />
 
 <!-- Tailwind Dark Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/tailwind-dark.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/tailwind-dark.css" />
 
 <!-- Fabric Dark Theme -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/fabric-dark.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fabric-dark.css" />
 ```
 
 ## Width and Height
@@ -729,7 +729,7 @@ new BlockModel
 Add dark theme CSS:
 
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2-dark.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material-dark.css" />
 ```
 
 ### Custom Dark Mode CSS

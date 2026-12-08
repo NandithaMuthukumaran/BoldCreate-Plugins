@@ -990,7 +990,7 @@ export default function App() {
 ### Next steps
 - All reference files have been created and validated against the official Syncfusion API (see `references/api-reference.md`).
 - Next: run the test-case guide and validation checks, then create automated examples or add platform-specific notes on request.
-- Ask me to run tests, update `completion-status.json`, or produce publish-ready artifacts.
+- Ask me to run tests or produce publish-ready artifacts.
 
 ## TimePicker
 

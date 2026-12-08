@@ -191,7 +191,7 @@ Include the Progress Bar global script from the Syncfusion CDN:
     <div id="progress"></div>
 
     <!-- EJ2 Global Scripts -->
-    <script src="https://cdn.syncfusion.com/ej2/latest/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
     <script>
         var progressBar = new ej.progressbar.ProgressBar({
             type: 'Linear',
@@ -476,7 +476,7 @@ function updateProgress(): void {
     <button onclick="updateProgress()">Start Progress</button>
 
     <!-- EJ2 Scripts -->
-    <script src="https://cdn.syncfusion.com/ej2/latest/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
     
     <script>
         var linearProgress;

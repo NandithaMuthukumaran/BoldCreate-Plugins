@@ -126,22 +126,22 @@ Syncfusion provides built-in themes that can be applied via CDN, NPM, or Custom 
 
 ```html
 <!-- Material Theme CSS -->
-<link href="https://cdn.syncfusion.com/ej2/material.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" rel="stylesheet" />
 
 <!-- Material 3 Theme CSS -->
-<link href="https://cdn.syncfusion.com/ej2/material3.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/material3.css" rel="stylesheet" />
 
 <!-- Bootstrap 5 Theme CSS -->
-<link href="https://cdn.syncfusion.com/ej2/bootstrap5.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/bootstrap5.css" rel="stylesheet" />
 
 <!-- Tailwind Theme CSS -->
-<link href="https://cdn.syncfusion.com/ej2/tailwind.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/tailwind.css" rel="stylesheet" />
 
 <!-- Fluent Theme CSS -->
-<link href="https://cdn.syncfusion.com/ej2/fluent.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" rel="stylesheet" />
 
 <!-- High Contrast Theme CSS -->
-<link href="https://cdn.syncfusion.com/ej2/highcontrast.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/highcontrast.css" rel="stylesheet" />
 ```
 
 **Add to _Layout.cshtml or View:**
@@ -153,10 +153,10 @@ Syncfusion provides built-in themes that can be applied via CDN, NPM, or Custom 
     <title>Kanban Board</title>
     
     <!-- Theme CSS (choose one) -->
-    <link href="https://cdn.syncfusion.com/ej2/material3.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.2.2/material3.css" rel="stylesheet" />
     
     <!-- Syncfusion JavaScript -->
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 </head>
 <body>
     @RenderBody()

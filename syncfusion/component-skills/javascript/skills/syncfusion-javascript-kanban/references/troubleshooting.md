@@ -89,7 +89,7 @@ columnButton.onclick = () => {
 <html>
 <head>
     <title>Dynamic Columns</title>
-    <link href="https://cdn.syncfusion.com/ej2/material.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" rel="stylesheet" />
 </head>
 <body>
     <button id="particularColumn">Enable Toggle on In Progress</button>
@@ -199,7 +199,7 @@ function change(args: ChangeEventArgs): void {
 <html>
 <head>
     <title>Filter Cards</title>
-    <link href="https://cdn.syncfusion.com/ej2/material.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" rel="stylesheet" />
 </head>
 <body>
     <div style="padding: 10px 0;">
@@ -353,7 +353,7 @@ document.getElementById('search').onkeyup = (e: KeyboardEvent) => {
 <html>
 <head>
     <title>Search Cards</title>
-    <link href="https://cdn.syncfusion.com/ej2/material.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" rel="stylesheet" />
 </head>
 <body>
     <div style="padding: 10px 0;">

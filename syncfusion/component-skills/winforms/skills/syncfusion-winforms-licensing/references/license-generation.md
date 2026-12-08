@@ -40,7 +40,7 @@ For customers with active paid licenses:
 2. Select: Essential Studio for Windows Forms
 3. Select version: 26.2.4
 4. Click: Generate License
-5. Copy: Mgo+DSMBaFt/QHRqVVhkVFpFdEBBXHxAd1p/VWJYdVt5flBPcDwsT3RfQF5jS39T...
+5. Copy: YOUR_LICENSE_KEY
 ```
 
 ## Method 2: Generating from Trial & Downloads
@@ -183,7 +183,7 @@ If you work with multiple Syncfusion versions:
 ### Example Organization
 
 ```
-Version 26.2.4: Mgo+DSMBaFt/QHRq...
+Version 26.2.4: YOUR_LICENSE_KEY
 Version 26.1.35: Nho+FTNCbGu/RISr...
 Version 25.2.7:  Pjp+GTODcHw/SJTt...
 ```

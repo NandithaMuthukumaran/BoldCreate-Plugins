@@ -330,7 +330,7 @@ Ensure sufficient color contrast ratios for users with visual impairments.
 
 ```html
 <!-- Use high contrast theme -->
-<link href="https://cdn.syncfusion.com/ej2/highcontrast.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/highcontrast.css" rel="stylesheet" />
 ```
 
 **Custom High Contrast Colors:**

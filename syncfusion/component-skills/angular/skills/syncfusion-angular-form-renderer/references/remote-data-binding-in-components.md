@@ -31,7 +31,7 @@ Set the field's `options` to a URL source object. The example uses the `WebApiAd
     "label": "Dropdown List",
     "options": {
       "type": "url",
-      "url": "https://mp9d2842e717a36a4c75.free.beeceptor.com/",
+      "url": "https://example.com/api/options",
       "headers": [],
       "adaptorType": "WebApiAdaptor",
       "dataPath": "response.data[0].records"
@@ -40,6 +40,8 @@ Set the field's `options` to a URL source object. The example uses the `WebApiAd
   }
 }
 ```
+
+`https://example.com/api/options` stands for the application's own API endpoint.
 
 Use the field's normal `properties` entry and place its key in `layout` as a `field` node. Replace the sample endpoint and response path with the service endpoint and response shape used by the application.
 

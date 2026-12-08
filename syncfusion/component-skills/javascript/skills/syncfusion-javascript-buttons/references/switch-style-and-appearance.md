@@ -307,22 +307,22 @@ Include CSS for different themes:
 
 ```html
 <!-- Material 3 Theme (Default) -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/material3.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/material3.css" rel="stylesheet" />
 
 <!-- Bootstrap 5 Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/bootstrap5.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/bootstrap5.css" rel="stylesheet" />
 
 <!-- Fluent 2 Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/fluent2.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/fluent2.css" rel="stylesheet" />
 
 <!-- Tailwind 3 Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/tailwind3.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/tailwind3.css" rel="stylesheet" />
 
 <!-- Fabric Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/fabric.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/fabric.css" rel="stylesheet" />
 
 <!-- High Contrast Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/highcontrast.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/highcontrast.css" rel="stylesheet" />
 ```
 
 ---

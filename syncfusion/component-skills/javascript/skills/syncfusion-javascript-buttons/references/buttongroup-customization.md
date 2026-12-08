@@ -331,19 +331,19 @@ All ButtonGroup styles work with Syncfusion themes. Include the desired theme CS
 
 ```html
 <!-- Material 3 Theme (Default) -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/material3.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/material3.css" rel="stylesheet" />
 
 <!-- Bootstrap 5 Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/bootstrap5.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/bootstrap5.css" rel="stylesheet" />
 
 <!-- Fluent 2 Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/fluent2.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/fluent2.css" rel="stylesheet" />
 
 <!-- Fabric Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/fabric.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/fabric.css" rel="stylesheet" />
 
 <!-- Tailwind 3 Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/tailwind3.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/tailwind3.css" rel="stylesheet" />
 ```
 
 ---

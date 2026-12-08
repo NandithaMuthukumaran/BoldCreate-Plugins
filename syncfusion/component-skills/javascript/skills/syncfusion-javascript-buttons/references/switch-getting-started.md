@@ -35,12 +35,12 @@ Include the CDN links directly in your HTML:
 
 ```html
 <!-- Material 3 Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/material3.css" rel="stylesheet" />
-<script src="https://cdn.syncfusion.com/ej2/ej2-buttons/dist/ej2-buttons.umd.js"></script>
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/material3.css" rel="stylesheet" />
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/dist/global/ej2-buttons.min.js"></script>
 
 <!-- Or Bootstrap 5 Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/bootstrap5.css" rel="stylesheet" />
-<script src="https://cdn.syncfusion.com/ej2/ej2-buttons/dist/ej2-buttons.umd.js"></script>
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/bootstrap5.css" rel="stylesheet" />
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/dist/global/ej2-buttons.min.js"></script>
 ```
 
 ---
@@ -52,7 +52,7 @@ Choose one of the available themes and add it to your HTML or import it in your 
 ```html
 <!-- In your HTML file -->
 <head>
-  <link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/material3.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/material3.css" rel="stylesheet" />
 </head>
 ```
 
@@ -83,7 +83,7 @@ Create an HTML element with an ID where the Switch will render:
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Syncfusion Switch</title>
-  <link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/material3.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/material3.css" rel="stylesheet" />
 </head>
 <body>
   <div id="switch"></div>

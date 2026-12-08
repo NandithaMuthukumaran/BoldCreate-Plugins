@@ -210,8 +210,8 @@ When `allowFloating` is enabled and layout space is insufficient:
 ```html
 <html dir="rtl">
 <head>
-    <link href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base/styles/material.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-layouts/styles/material.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/material.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-layouts@34.2.2/styles/material.css" rel="stylesheet" />
 </head>
 <body>
     <ejs-dashboardlayout id="dashboard" enableRtl="true">

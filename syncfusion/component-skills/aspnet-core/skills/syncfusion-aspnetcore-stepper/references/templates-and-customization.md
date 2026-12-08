@@ -377,19 +377,19 @@ Change the stepper appearance using CSS variables or predefined themes.
 ### Bootstrap 5 Theme (CDN)
 
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/bootstrap5.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/bootstrap5.css" />
 ```
 
 ### Fluent Theme
 
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/fluent.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
 ```
 
 ### Material Theme
 
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/material.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" />
 ```
 
 ### Custom CSS Variables

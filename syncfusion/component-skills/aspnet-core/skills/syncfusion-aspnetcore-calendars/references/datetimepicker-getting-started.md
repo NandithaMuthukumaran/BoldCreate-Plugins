@@ -30,8 +30,8 @@ Open `~/Pages/_ViewImports.cshtml` and add:
 
 In `~/Pages/Shared/_Layout.cshtml`, add inside `<head>`:
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/fluent.css" />
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 Add Script Manager at end of `<body>`:

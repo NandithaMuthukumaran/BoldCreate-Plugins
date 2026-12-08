@@ -147,7 +147,7 @@ The Pivot View supports all modern browsers. For Internet Explorer 11, polyfills
 
 ```html
 <!-- Add polyfills for IE11 -->
-<script src="https://cdn.jsdelivr.net/npm/es6-promise@4/dist/es6-promise.auto.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/es6-promise@4/dist/es6-promise.auto.min.js" integrity="sha384-BMHKx0/VGjlRtXzV+XV8JpOMXGGlnbJHQkaiKK18nfJtdCholC2z69xw1ynAteJh" crossorigin="anonymous"></script>
 ```
 
 **Supported browsers:**
@@ -470,7 +470,7 @@ The application will compile and open in your browser at `http://localhost:8080`
 **Issue:** Pivot table doesn't work in Internet Explorer 11
 
 **Solutions:**
-1. Add ES6 polyfill: `<script src="https://cdn.jsdelivr.net/npm/es6-promise@4/dist/es6-promise.auto.min.js"></script>`
+1. Add ES6 polyfill: `<script src="https://cdn.jsdelivr.net/npm/es6-promise@4/dist/es6-promise.auto.min.js" integrity="sha384-BMHKx0/VGjlRtXzV+XV8JpOMXGGlnbJHQkaiKK18nfJtdCholC2z69xw1ynAteJh" crossorigin="anonymous"></script>`
 2. Ensure polyfills are loaded before Syncfusion scripts
 3. Consider recommending modern browsers to users
 

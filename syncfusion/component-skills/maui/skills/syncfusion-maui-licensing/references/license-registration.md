@@ -289,7 +289,7 @@ namespace ModernMAUIApp
         public static MauiApp CreateMauiApp()
         {
             // Register license before configuring Syncfusion
-            string licenseKey = Environment.GetEnvironmentVariable("Mgo+DSMBaFt+QHJqVk1hXk5Hd0BLVGpAblJ3T2ZQdVt5ZDU7a15RRnVfR11gSH5Qd0FiWH5dcXE=");
+            string licenseKey = Environment.GetEnvironmentVariable("SYNCFUSION_LICENSE_KEY");
             if (!string.IsNullOrEmpty(licenseKey))
             {   
                 SyncfusionLicenseProvider.RegisterLicense(licenseKey);
@@ -342,7 +342,7 @@ namespace MyCompany.Shared
     public static class SyncfusionLicensing
     {
         // Store license key in one place
-        private const string LicenseKey = "Mgo+DSMBaFt+QHJqVk1hXk5Hd0BLVGpAblJ3T2ZQdVt5ZDU7a15RRnVfR11gSH5Qd0FiWH5dcXE=";
+        private const string LicenseKey = "YOUR_LICENSE_KEY";
         
         public static void RegisterLicense()
         {

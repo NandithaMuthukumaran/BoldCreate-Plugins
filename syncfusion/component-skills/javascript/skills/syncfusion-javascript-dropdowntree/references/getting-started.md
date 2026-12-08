@@ -84,7 +84,7 @@ Replace `fluent2` with one of these options:
 Alternatively, reference CSS from CDN in `index.html`:
 
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/20.4.38/material.css" />
 ```
 
 ---

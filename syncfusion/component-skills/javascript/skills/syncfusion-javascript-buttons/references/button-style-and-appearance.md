@@ -196,16 +196,16 @@ element.style.borderRadius = '4px';
 <html>
 <head>
   <!-- Material theme (default) -->
-  <link href="https://cdn.syncfusion.com/ej2/ej2-base/styles/material.css" rel="stylesheet" />
-  <link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/material.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/styles/material.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/material.css" rel="stylesheet" />
   
   <!-- Or Bootstrap theme -->
-  <!-- <link href="https://cdn.syncfusion.com/ej2/ej2-base/styles/bootstrap5.css" rel="stylesheet" />
-  <link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/bootstrap5.css" rel="stylesheet" /> -->
+  <!-- <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/styles/bootstrap5.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/bootstrap5.css" rel="stylesheet" /> -->
   
   <!-- Or Fluent theme -->
-  <!-- <link href="https://cdn.syncfusion.com/ej2/ej2-base/styles/fluent.css" rel="stylesheet" />
-  <link href="https://cdn.syncfusion.com/ej2/ej2-buttons/styles/fluent.css" rel="stylesheet" /> -->
+  <!-- <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/styles/fluent.css" rel="stylesheet" />
+  <link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/fluent.css" rel="stylesheet" /> -->
 </head>
 <body>
   <button id="button"></button>
@@ -228,7 +228,7 @@ function switchTheme(themeName: string): void {
   // Load new theme
   const themeLink = document.createElement('link');
   themeLink.rel = 'stylesheet';
-  themeLink.href = `https://cdn.syncfusion.com/ej2/ej2-buttons/styles/${themeName}.css`;
+  themeLink.href = `https://cdn.syncfusion.com/ej2/34.2.2/ej2-buttons/styles/${themeName}.css`;
   themeLink.setAttribute('data-theme', themeName);
   document.head.appendChild(themeLink);
 }

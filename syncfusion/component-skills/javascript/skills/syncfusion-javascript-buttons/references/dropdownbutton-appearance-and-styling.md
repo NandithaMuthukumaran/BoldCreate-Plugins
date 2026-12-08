@@ -302,17 +302,17 @@ All components support multiple themes. Include the desired theme CSS:
 
 ```html
 <!-- Material 3 Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/material3.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/material3.css" rel="stylesheet" />
 
 <!-- Bootstrap 5 Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/bootstrap5.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/bootstrap5.css" rel="stylesheet" />
 
 <!-- Fluent Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/fluent2.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/fluent2.css" rel="stylesheet" />
 
 <!-- Fabric Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/fabric.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/fabric.css" rel="stylesheet" />
 
 <!-- Tailwind Theme -->
-<link href="https://cdn.syncfusion.com/ej2/ej2-splitbuttons/styles/tailwind3.css" rel="stylesheet" />
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-splitbuttons/styles/tailwind3.css" rel="stylesheet" />
 ```

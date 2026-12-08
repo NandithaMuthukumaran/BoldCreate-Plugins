@@ -50,9 +50,9 @@ Reference theme CSS and the EJ2 bundle script inside the `<head>` of `~/Pages/Sh
 ```html
 <head>
     <!-- Syncfusion ASP.NET Core controls styles -->
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/fluent.css" />
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
     <!-- Syncfusion ASP.NET Core controls scripts -->
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 </head>
 ```
 

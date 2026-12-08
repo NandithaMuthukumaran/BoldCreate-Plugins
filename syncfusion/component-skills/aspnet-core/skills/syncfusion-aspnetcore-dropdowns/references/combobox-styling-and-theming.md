@@ -29,27 +29,27 @@ Syncfusion ComboBox comes with several professional themes. Choose one based on 
 **Tailwind 3 Theme (Recommended):**
 ```html
 <head>
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-base/styles/tailwind3.css">
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-inputs/styles/tailwind3.css">
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-dropdowns/styles/tailwind3.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/styles/tailwind3.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-inputs/styles/tailwind3.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-dropdowns/styles/tailwind3.css">
 </head>
 ```
 
 **Bootstrap 5 Theme:**
 ```html
 <head>
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-base/styles/bootstrap5.css">
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-inputs/styles/bootstrap5.css">
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-dropdowns/styles/bootstrap5.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/styles/bootstrap5.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-inputs/styles/bootstrap5.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-dropdowns/styles/bootstrap5.css">
 </head>
 ```
 
 **Material Theme:**
 ```html
 <head>
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-base/styles/material.css">
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-inputs/styles/material.css">
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/ej2-dropdowns/styles/material.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/styles/material.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-inputs/styles/material.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/ej2-dropdowns/styles/material.css">
 </head>
 ```
 

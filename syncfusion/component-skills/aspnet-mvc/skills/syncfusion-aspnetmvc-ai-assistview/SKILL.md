@@ -189,7 +189,7 @@ A full-featured conversational AI interface component for ASP.NET MVC. Renders p
 
 ### Pattern: Streaming Response with Markdown
 ```javascript
-// Include marked.js: <script src="https://cdn.jsdelivr.net/npm/marked@latest/marked.min.js"></script>
+// Include marked.js: <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js" integrity="sha384-948ahk4ZmxYVYOc+rxN1H2gM1EJ2Duhp7uHtZ4WSLkV4Vtx5MUqnV+l7u9B+jFv+" crossorigin="anonymous"></script>
 async function streamResponse(responseText) {
     let current = '';
     let i = 0;

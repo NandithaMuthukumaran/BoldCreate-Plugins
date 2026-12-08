@@ -127,7 +127,7 @@ Verify when generating key:
 **Step 5: Register Correctly**
 ```csharp
 // Correct format
-SyncfusionLicenseProvider.RegisterLicense("Mgo+DSMBaFt+QHJqVk1hXk5Hd0BLVGpAblJ3T2ZQdVt5ZDU7a15RRnVfR11gSH5Qd0FiWH5dcXE=");
+SyncfusionLicenseProvider.RegisterLicense("YOUR_LICENSE_KEY");
 
 // Common mistakes to avoid:
 // ❌ Missing quotes

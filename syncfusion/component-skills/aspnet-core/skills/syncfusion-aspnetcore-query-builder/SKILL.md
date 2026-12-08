@@ -209,7 +209,7 @@ The Syncfusion QueryBuilder requires runtime execution of external JavaScript fr
    - Include SRI hash attributes to validate script integrity:
    ```html
    <script src="https://cdn.syncfusion.com/ej2/23.1.43/dist/ej2.min.js" 
-           integrity="sha384-[HASH]" 
+           integrity="sha384-XEZFx0JK4o966w+bEUGbeOt16yTtUtd/BrPCBizflHKfp7xXSBkNSPsisYyW5bKR" 
            crossorigin="anonymous"></script>
    ```
 

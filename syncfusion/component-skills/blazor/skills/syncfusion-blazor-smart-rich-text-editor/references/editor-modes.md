@@ -105,7 +105,7 @@ For Markdown mode, use markdown-specific toolbar commands instead of the HTML de
 Add the **Marked** library and render the preview on `ValueChange`:
 ```html
 <!-- wwwroot/index.html or Pages/_Host.cshtml -->
-<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js" integrity="sha384-948ahk4ZmxYVYOc+rxN1H2gM1EJ2Duhp7uHtZ4WSLkV4Vtx5MUqnV+l7u9B+jFv+" crossorigin="anonymous"></script>
 ```
 ```razor
 @using Syncfusion.Blazor.SmartRichTextEditor

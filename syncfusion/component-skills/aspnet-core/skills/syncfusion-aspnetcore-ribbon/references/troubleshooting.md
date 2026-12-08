@@ -39,7 +39,7 @@
    ```html
    <!-- _Layout.cshtml -->
    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2@24.2.3/Material.css">
-   <script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2@24.2.3/dist/ej2.min.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2@24.2.3/dist/ej2.min.js" integrity="sha384-bJ7Q8mflKmnRFAJ4xRzaA4KpoaxW8moQvFTtbnR0EUSDChVnKf6IQu71DiHjvTNA" crossorigin="anonymous"></script>
    ```
 
 4. **Check Ribbon ID**

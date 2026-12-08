@@ -49,7 +49,7 @@ Integrate with Azure Bot Service using the Direct Line channel for secure, real-
 
 ```bash
 # Frontend dependencies
-npm install directline-js axios
+npm install botframework-directlinejs axios
 
 # Backend dependencies (for token server)
 npm install express axios cors dotenv
@@ -137,7 +137,7 @@ import {
   MessagesDirective as EMessages,
   MessageDirective as EMessage 
 } from '@syncfusion/ej2-vue-interactive-chat';
-import { DirectLine } from 'directline-js';
+import { DirectLine } from 'botframework-directlinejs';
 import axios from 'axios';
 
 const currentUser = ref({
@@ -233,7 +233,7 @@ const onMessageSend = (args) => {
 <script setup>
 import { ref, onMounted } from 'vue';
 import { ChatUIComponent as EjsChatui } from '@syncfusion/ej2-vue-interactive-chat';
-import { DirectLine } from 'directline-js';
+import { DirectLine } from 'botframework-directlinejs';
 import axios from 'axios';
 
 const currentUser = ref({
