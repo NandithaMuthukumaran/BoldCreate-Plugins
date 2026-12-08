@@ -3,7 +3,7 @@ name: Validate plugins
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [development]
 
 permissions:
   contents: read
@@ -12,12 +12,32 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Runs for every pull request, forks included. Prints file and line only, never the value.
+      - name: No secrets in the added lines
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node eng/scan-secrets.mjs --diff "$BASE_SHA" HEAD
+      # Values already on the branch are never in a diff; license keys are looked for in every tracked file.
+      - name: No license keys in the tracked files
+        run: node eng/scan-secrets.mjs --tree
+      # Every MCP plugin (third_party/<name>/mcp.json) needs tests/<name>/mcp-tools/eval.yaml, or it ships unevaluated.
+      - name: Every MCP plugin has a tool eval
+        run: node eng/check-tool-coverage.mjs
+      # Every tracked file, vendor copies included: skill-lint and skill-eval skip syncfusion/ and third_party/.
+      - name: No hidden Unicode or pipe-to-shell installs
+        run: node eng/check-content.mjs
+      # A package name in a skill that is not on npm can be registered by anyone, with an install script.
+      - name: Every npm package named in skills exists
+        run: node eng/check-skill-packages.mjs
       - name: Generated files are up to date
         run: npm run build -- --check
       - name: Manifests, components and context budgets

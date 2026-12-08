@@ -1,7 +1,7 @@
 {
   "name": "pr-fixer",
   "displayName": "PR Fixer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Fix an existing pull request: answer clear review comments, repair failing CI and resolve simple merge conflicts, and ask when intent is unclear. Never merges.",
   "author": {
     "name": "Syncfusion"

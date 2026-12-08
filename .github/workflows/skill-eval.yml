@@ -1,0 +1,181 @@
+name: Skill eval
+
+# Agent-backed evaluation through the BoldCreate executor. It needs credentials, so it runs only for
+# changes that can read secrets: same-repo PRs, pushes to development that touch the eval paths, a nightly
+# schedule and a manual start. Fork PRs run skill-lint.yml only. Never switch this to pull_request_target: that would run untrusted
+# fork code with secrets.
+on:
+  pull_request:
+    paths:
+      # Any plugin, wherever it lives (plugins/<name>/ or a folder at the root), but not the vendor copies.
+      - "**/skills/**"
+      - "**/agents/**"
+      - "**/rules/**"
+      - "!syncfusion/**"
+      - "!third_party/**"
+      # An MCP server definition is the one thing under third_party that has an evaluation.
+      - "third_party/*/mcp.json"
+      - "tests/**"
+      - "tools/vally-executor-boldcreate/**"
+      - "eng/**"
+      - ".vally.yaml"
+      - ".github/workflows/skill-eval.yml"
+  push:
+    branches: [development]
+    paths:
+      # Any plugin, wherever it lives (plugins/<name>/ or a folder at the root), but not the vendor copies.
+      - "**/skills/**"
+      - "**/agents/**"
+      - "**/rules/**"
+      - "!syncfusion/**"
+      - "!third_party/**"
+      # An MCP server definition is the one thing under third_party that has an evaluation.
+      - "third_party/*/mcp.json"
+      - "tests/**"
+      - "tools/vally-executor-boldcreate/**"
+      - "eng/**"
+      - ".vally.yaml"
+      - ".github/workflows/skill-eval.yml"
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+    inputs:
+      eval_spec:
+        description: "One spec, e.g. tests/<plugin>/plugin/eval.yaml. Empty runs every spec."
+        required: false
+        default: ""
+      tool_sample:
+        description: "MCP tool evals: how many random read-only tools to run per plugin (1 by default), or 'all' for every stimulus."
+        required: false
+        default: "1"
+      environment:
+        description: "Where the MCP tool evals run. dev for everything else; prod only by choosing it here."
+        type: choice
+        options: [dev, prod]
+        default: dev
+
+permissions:
+  contents: read
+
+concurrency:
+  group: skill-eval-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  eval:
+    # Skip forks: secrets are not available to them, and their code is untrusted.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    # Pull requests, pushes and the nightly run always use dev. Only a manual run can choose prod. The gateway
+    # address and organization key are secrets of the GitHub Environment (dev or prod), so a run can never read
+    # the other environment's key. `prod` MUST have required reviewers in the repository settings: the agent reads
+    # live third-party content, and a reviewer is the only gate before a run can use the production key.
+    environment: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.environment || 'dev' }}
+    env:
+      VALLY_TELEMETRY_OPTOUT: "1"
+      EVAL_ENVIRONMENT: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.environment || 'dev' }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Install and build the executor
+        run: |
+          npm run eval:setup
+          npm run eval:executor:build
+          node tools/vally-executor-boldcreate/node_modules/@microsoft/vally-cli/dist/index.js --version
+
+      - name: Resolve eval specs
+        id: specs
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          BEFORE_SHA: ${{ github.event.before }}
+          INPUT_SPEC: ${{ github.event.inputs.eval_spec }}
+        run: |
+          set -euo pipefail
+          case "$EVENT" in
+            workflow_dispatch)
+              if [ -n "$INPUT_SPEC" ]; then node eng/resolve-eval-specs.mjs --spec "$INPUT_SPEC" > specs.txt
+              else node eng/resolve-eval-specs.mjs --all > specs.txt; fi ;;
+            schedule)
+              node eng/resolve-eval-specs.mjs --all > specs.txt ;;
+            pull_request)
+              node eng/resolve-eval-specs.mjs --base "$BASE_SHA" --head HEAD > specs.txt ;;
+            push)
+              if [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ] && git cat-file -e "$BEFORE_SHA^{commit}" 2>/dev/null; then
+                node eng/resolve-eval-specs.mjs --base "$BEFORE_SHA" --head HEAD > specs.txt
+              else node eng/resolve-eval-specs.mjs --all > specs.txt; fi ;;
+          esac
+          echo "Specs to run:"; cat specs.txt
+          if [ -s specs.txt ]; then echo "any=true" >> "$GITHUB_OUTPUT"; else echo "any=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Lint the specs (strict)
+        if: steps.specs.outputs.any == 'true'
+        run: |
+          set -euo pipefail
+          args=(); while read -r s; do args+=(--spec "$s"); done < specs.txt
+          node eng/lint-evals.mjs "${args[@]}"
+
+      - name: Compare each skill with a no-skill baseline
+        if: steps.specs.outputs.any == 'true'
+        env:
+          # Credentials reach this step only. The executor reads them by name and masks them in errors. None of them
+          # reaches the agent's shell: the trial env is an allow-list, and MCP tool evals run with the shell off.
+          # The judge uses BOLDCREATE_TOKEN through the same gateway when no GITHUB_TOKEN is given.
+          BOLDCREATE_TOKEN: ${{ secrets.BOLDCREATE_TOKEN }}
+          BOLDCREATE_CLIENT_ID: ${{ secrets.BOLDCREATE_CLIENT_ID }}
+          BOLDCREATE_CLIENT_SECRET: ${{ secrets.BOLDCREATE_CLIENT_SECRET }}
+          BOLDCREATE_GATEWAY_URL: ${{ secrets.BOLDCREATE_GATEWAY_URL }}
+          # MCP tool evals go through the BoldCreate gateway with a For You organization key. The gateway calls each
+          # plugin with the key maker's own "For me" sign-in, so no plugin token is stored here. Use a key made by a
+          # sandbox account. Unset, or not authenticated, the tool eval stops with "authentication required".
+          BOLDCREATE_INTEGRATIONS_URL: ${{ secrets.BOLDCREATE_INTEGRATIONS_URL }}
+          BOLDCREATE_INTEGRATIONS_API_KEY: ${{ secrets.BOLDCREATE_INTEGRATIONS_API_KEY }}
+          # Each MCP plugin runs a random sample of its read-only tools, not all of them. Scheduled and push runs use 1.
+          EVAL_TOOL_SAMPLE: ${{ github.event.inputs.tool_sample || '1' }}
+          WORKERS: "2"
+          RESULTS_DIR: eval-results
+          # Model and reasoning effort come from eng/eval-config.json. Set EVAL_MODEL or EVAL_REASONING_EFFORT
+          # here only to override that file for every run.
+        run: |
+          set -euo pipefail
+          args=(); while read -r s; do args+=(--spec "$s"); done < specs.txt
+          # A regression or an inconclusive comparison fails the step. No-change and underpowered are
+          # reported only, as in dotnet/skills, unless EVAL_STRICT=1.
+          node eng/compare-skills.mjs "${args[@]}"
+
+      # Trajectories can echo tokens or vendor data. Redact known secret values and token shapes, then fail the
+      # job if any is left, so nothing unredacted is uploaded.
+      - name: Redact secrets from results
+        if: always() && steps.specs.outputs.any == 'true'
+        env:
+          BOLDCREATE_TOKEN: ${{ secrets.BOLDCREATE_TOKEN }}
+          BOLDCREATE_CLIENT_SECRET: ${{ secrets.BOLDCREATE_CLIENT_SECRET }}
+          BOLDCREATE_INTEGRATIONS_API_KEY: ${{ secrets.BOLDCREATE_INTEGRATIONS_API_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -d eval-results ]; then
+            node eng/scan-secrets.mjs eval-results
+            node eng/scan-secrets.mjs eval-results --check
+          fi
+
+      # Saved even on failure. Raw trajectories sit in eval-results/_experiment and can be re-graded offline.
+      # Trajectories and workspace patches can contain code and echoed values: keep retention short.
+      - name: Upload results
+        if: always() && steps.specs.outputs.any == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: eval-results
+          path: eval-results
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Summary
+        if: always() && steps.specs.outputs.any == 'true'
+        run: |
+          { echo "Environment: **$EVAL_ENVIRONMENT**"; echo; [ -f eval-results/summary.md ] && cat eval-results/summary.md; } >> "$GITHUB_STEP_SUMMARY" || true

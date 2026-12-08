@@ -1,0 +1,87 @@
+name: Skill lint
+
+# Free checks, no agent and no secrets: runs on every PR, including PRs from forks, and lints when it
+# touches a skill, an eval or its tooling.
+on:
+  # No path filter: this is a required check, so it must report on every PR. The first step ends the job
+  # early when no lint path changed.
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: skill-lint-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      # Same rules as a workflow path filter: in order, the last matching pattern wins, "!" excludes. When the
+      # diff cannot be computed, everything is linted.
+      - name: Did a lint path change?
+        id: scope
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          LINT_GLOBS: |
+            # lint-globs:start
+            **/skills/**
+            **/agents/**
+            **/rules/**
+            !syncfusion/**
+            !third_party/**
+            tests/**
+            tools/vally-executor-boldcreate/**
+            eng/**
+            .vally.yaml
+            .github/workflows/skill-lint.yml
+            .github/workflows/skill-eval.yml
+            # lint-globs:end
+        run: |
+          set -uo pipefail
+          if [ "$EVENT" != "pull_request" ] || ! changed="$(git diff --name-only "$BASE_SHA" HEAD)"; then
+            echo "lint=true" >> "$GITHUB_OUTPUT"; echo "Linting everything."; exit 0
+          fi
+          printf '%s\n' "$changed" | node -e '
+            const toRe = (g) => new RegExp("^" + g.replace(/[.+^${}()|[\]\\]/g, "\\$&").replace(/\*\*\//g, "\x01").replace(/\*\*/g, "\x02").replace(/\*/g, "[^/]*").replace(/\x01/g, "(?:.*/)?").replace(/\x02/g, ".*") + "$");
+            const rules = process.env.LINT_GLOBS.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#"))
+              .map((l) => (l.startsWith("!") ? { keep: false, re: toRe(l.slice(1)) } : { keep: true, re: toRe(l) }));
+            const files = require("fs").readFileSync(0, "utf-8").split("\n").filter(Boolean);
+            const hit = files.filter((f) => rules.reduce((k, r) => (r.re.test(f) ? r.keep : k), false));
+            console.log(hit.length ? `Lint paths changed:\n${hit.join("\n")}` : "No lint path changed.");
+            require("fs").appendFileSync(process.env.GITHUB_OUTPUT, `lint=${hit.length > 0}\n`);
+          '
+      - if: steps.scope.outputs.lint == 'true'
+        run: npm ci
+      # The executor package reads its scoped .npmrc: @boldcreate packages come from the internal Nexus.
+      - if: steps.scope.outputs.lint == 'true'
+        name: Install executor and Vally
+        run: npm run eval:setup
+      - if: steps.scope.outputs.lint == 'true'
+        name: Build and test the executor
+        run: |
+          npm run eval:executor:build
+          npm run eval:executor:test
+      - if: steps.scope.outputs.lint == 'true'
+        name: Script and quality-gate tests
+        run: |
+          npm run eval:scripts:test
+          npm run eval:quality:selftest
+      - if: steps.scope.outputs.lint == 'true'
+        name: Eval quality gate
+        run: npm run eval:quality
+      - if: steps.scope.outputs.lint == 'true'
+        name: Vally lint (skills and specs, strict)
+        run: npm run eval:lint
+      - if: steps.scope.outputs.lint == 'true'
+        name: Graders pass on golden evidence and fail without it
+        run: npm run eval:oracle

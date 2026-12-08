@@ -5,7 +5,7 @@
   "description": "<plugin>/.boldcreate-plugin/plugin.json, where <plugin> is third_party/<name> or a first-party <name> at the repo root. Self-contained: everything BoldCreate needs to ingest, review and install the plugin.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["name", "version", "description", "logo", "rollout", "variables", "components", "supportedByGateway"],
+  "required": ["name", "version", "description", "license", "logo", "rollout", "variables", "components", "supportedByGateway"],
   "properties": {
     "$schema": { "type": "string" },
     "name": { "type": "string", "pattern": "^[a-z0-9]([a-z0-9.-]*[a-z0-9])?$" },
