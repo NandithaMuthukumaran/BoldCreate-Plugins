@@ -616,10 +616,10 @@ Add the following scripts to your Layout.cshtml or Index.cshtml:
 
 ```html
 <!-- EJ2 Scripts -->
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 
 <!-- Collaborator Client Script -->
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2-collaborator.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2-collaborator.min.js"></script>
 
 <!-- Document Editor Adapter (your adapter.js file) -->
 <script src="~/js/adapter.js"></script>

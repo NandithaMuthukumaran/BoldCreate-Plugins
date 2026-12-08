@@ -1,6 +1,7 @@
 #!/usr/bin/env dotnet-script
-#r "nuget: Syncfusion.Markdown"
-#r "nuget: Syncfusion.Licensing"
+// All #r versions below must be bumped together (license keys are tied to the major version).
+#r "nuget: Syncfusion.Markdown, 35.2.15"
+#r "nuget: Syncfusion.Licensing, 35.2.15"
 
 using System;
 using System.IO;

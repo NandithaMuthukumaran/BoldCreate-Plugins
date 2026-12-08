@@ -57,10 +57,10 @@ Note: If RectangleF, PointF, SizeF, or Color types are needed, use the ones from
 **Trigger keywords:** "create a pdf document", "make a document", "generate a document", "open", "edit", "modify", "change" a `.pdf` file, "without modifying my project", "run a csx script", or when the user provides a file path (e.g., `output/report.pdf`).
 
 **Workflow:**
-1. Create `{skill-root}/syncfusion-dotnet-pdf/scripts/temp-{timestamp}.csx` using `references/template.csx` as the base or `references/template-ocr.csx` for OCR-specific operations. Example, `skill-root` = `.github/skills`.
+1. Create `<workspace>/.syncfusion-tmp/<uniqueId>/script.csx` (`<workspace>` = workspace root, `<uniqueId>` = a new random ID per run) using `references/template.csx` as the base or `references/template-ocr.csx` for OCR-specific operations.
 2. Add required operations from `references/*.md` snippets and replace placeholders with actual content
-3. Run: `dotnet script {skill-root}/syncfusion-dotnet-pdf/scripts/temp-{timestamp}.csx`
-4. Delete the temp script after execution
+3. Run from the workspace root (so `output/` and `SyncfusionLicense.txt` resolve there): `dotnet script "<workspace>/.syncfusion-tmp/<uniqueId>/script.csx"`
+4. Delete `<workspace>/.syncfusion-tmp/<uniqueId>/` after every run, whether it succeeded or failed, and delete `<workspace>/.syncfusion-tmp/` too if it is left empty
 5. Report SUCCESS/ERROR and show the output file path
 
 Note: Use `Syncfusion.Drawing` namespace for this csx script, not `System.Drawing`.
@@ -122,7 +122,7 @@ All templates and snippets are in the `references/` folder:
 ## Rules
 
 - Output files go in `./output/` directory
-- Temp `.csx` scripts must be created inside `{skill-root}/syncfusion-dotnet-pdf/scripts/` — never in the workspace root or customer `scripts/` folder
+- Temp `.csx` scripts go only in `<workspace>/.syncfusion-tmp/<uniqueId>/`; never in the skill folder, the workspace root or the customer `scripts/` folder. If that folder cannot be created, report the error and stop; there is no fallback location
 - Use license key from `SyncfusionLicense.txt` at workspace root
 - Never use Python libraries (e.g., python-pdf)
 - Never leave temp `.csx` files after execution
@@ -130,7 +130,7 @@ All templates and snippets are in the `references/` folder:
 
 ## Prerequisites
 
-- .NET SDK 8+ and `dotnet-script`: `dotnet tool install -g dotnet-script`
+- .NET SDK 8+ and `dotnet-script` (Mode 2): check `dotnet script --version` first and use any version already installed. If it is missing, ask the user before installing it globally; if they decline or the install fails, offer Mode 1 instead. Install command: `dotnet tool install -g dotnet-script --version 2.0.1`
 - Syncfusion License: `SyncfusionLicense.txt` or env var `SYNCFUSION_LICENSE_KEY`
 - Free license: https://www.syncfusion.com/products/communitylicense
 

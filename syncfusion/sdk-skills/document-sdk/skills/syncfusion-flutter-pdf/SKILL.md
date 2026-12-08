@@ -68,7 +68,7 @@ All snippets are in the `references/` folder:
 ## Rules
 
 - Output files go in `./output/` directory
-- Temp `.dart` scripts must be created inside `{skill-root}/flutter/pdf/scripts/` — never in the workspace root or customer `scripts/` folder
+- Temp `.dart` scripts go only in `<workspace>/.syncfusion-tmp/<uniqueId>/`; never in the skill folder, the workspace root or the customer `scripts/` folder. If that folder cannot be created, report the error and stop; there is no fallback location
 - Never leave temp `.dart` files after execution
 - Always call `document.dispose()` after saving
 - All units in PDF are in **points** (not pixels)

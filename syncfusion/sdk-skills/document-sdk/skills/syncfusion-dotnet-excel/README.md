@@ -55,8 +55,8 @@ Produces production-ready C# code and adds it directly into the user's project f
 #### Step 1 — Create Temp CSX Script
 
 - Start with `references/template.csx` as the base
-- Create at: `{skill-root}/syncfusion-dotnet-excel/scripts/temp-{timestamp}.csx` (e.g., `skill-root` = `.codestudio/skills`)
-- Use Unix timestamp for unique filename; never create in workspace root
+- Create at: `<workspace>/.syncfusion-tmp/<uniqueId>/script.csx`, where `<workspace>` is the workspace root
+- Use a new random `<uniqueId>` (e.g., `a3f7b2c1`) for every run
 
 #### Step 2 — Build Script from Reference Files
 
@@ -66,11 +66,11 @@ Produces production-ready C# code and adds it directly into the user's project f
 
 #### Step 3 — Execute Script
 
-- Run: `dotnet script {skill-root}/syncfusion-dotnet-excel/scripts/temp-{timestamp}.csx`
+- Run from the workspace root (so `output/` and `SyncfusionLicense.txt` resolve there): `dotnet script "<workspace>/.syncfusion-tmp/<uniqueId>/script.csx"`
 - Verify successful execution and capture any errors
 
 #### Step 4 — Clean Up and Report
-- Delete the temp `.csx` file after execution
+- Delete `<workspace>/.syncfusion-tmp/<uniqueId>/` after every run, whether it succeeded or failed, and delete `<workspace>/.syncfusion-tmp/` too if it is left empty
 - Report SUCCESS/ERROR with output file path(s) and any error messages with fixes
 
 ---
@@ -82,7 +82,8 @@ Produces production-ready C# code and adds it directly into the user's project f
 - **.NET SDK 8+**
 - **dotnet-script** (required for Mode 2):
   ```bash
-  dotnet tool install -g dotnet-script
+  # Ask the user first; skip if `dotnet script --version` already works
+  dotnet tool install -g dotnet-script --version 2.0.1
   ```
 - **Syncfusion License** — place your key in `SyncfusionLicense.txt` at the workspace root, or set the `SYNCFUSION_LICENSE_KEY` environment variable.
   Free license: [Syncfusion Community License](https://www.syncfusion.com/products/communitylicense)
@@ -99,7 +100,7 @@ dotnet add package Syncfusion.XlsIORenderer.Net.Core  # For PDF conversion
 ## Rules
 
 - Output files go in the `./output/` directory
-- Temp `.csx` scripts must be created inside `scripts/` — never in the workspace root or the user's own folders
+- Temp `.csx` scripts go only in `<workspace>/.syncfusion-tmp/<uniqueId>/`; never in the skill folder, the workspace root or the customer `scripts/` folder. If that folder cannot be created, report the error and stop; there is no fallback location
 - Use the license key from `SyncfusionLicense.txt` at the workspace root or env var `SYNCFUSION_LICENSE_KEY`
 - Never use Python libraries (e.g., openpyxl, pandas) for these tasks — use Syncfusion XlsIO
 - Never leave temp `.csx` files after execution
@@ -156,7 +157,7 @@ When working with Excel, Copilot can automatically:
 | Missing NuGet package | `dotnet add package Syncfusion.XlsIO.Net.Core` |
 | License error | Add key to `SyncfusionLicense.txt` or register via `SyncfusionLicenseProvider.RegisterLicense()` |
 | File access error | Check path, permissions, and ensure the file isn't open elsewhere |
-| `dotnet script` not found | `dotnet tool install -g dotnet-script` |
+| `dotnet script` not found | Ask the user before installing: `dotnet tool install -g dotnet-script --version 2.0.1`; if they decline, use Mode 1 |
 
 ---
 
