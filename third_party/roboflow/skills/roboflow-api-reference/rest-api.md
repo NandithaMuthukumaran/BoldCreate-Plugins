@@ -6,6 +6,8 @@ Base URL: `https://api.roboflow.com`
 
 All endpoints require `?api_key=YOUR_KEY` as a query parameter.
 
+> **Key in the URL:** these endpoints take the key only as `?api_key=`. URLs end up in shell history, proxy logs and server logs, so read the key from `$ROBOFLOW_API_KEY` (never paste it into the command), avoid sharing the command output, and prefer the MCP tools or the Python SDK where they cover the call.
+
 API keys can be managed programmatically for supported workspaces via the API Key Management endpoints; see [api-key-management.md](api-key-management.md). Users can also find theirs at **Workspace Settings > API Keys** in the Roboflow dashboard (`app.roboflow.com/{workspace}/settings/api`).
 
 ## Projects
@@ -19,7 +21,7 @@ API keys can be managed programmatically for supported workspaces via the API Ke
 ### Create Project
 
 ```bash
-curl -X POST "https://api.roboflow.com/my-workspace/projects?api_key=KEY" \
+curl -X POST "https://api.roboflow.com/my-workspace/projects?api_key=$ROBOFLOW_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"name": "My Project", "type": "object-detection", "annotation": "my-annotation-group"}'
 ```
@@ -40,7 +42,7 @@ Project types: `object-detection`, `single-label-classification`, `multi-label-c
 
 ```bash
 curl -X POST "https://api.roboflow.com/my-workspace/my-project/upload?\
-api_key=KEY&\
+api_key=$ROBOFLOW_API_KEY&\
 name=photo.jpg&\
 split=train&\
 image=https%3A%2F%2Fexample.com%2Fphoto.jpg"
@@ -49,7 +51,7 @@ image=https%3A%2F%2Fexample.com%2Fphoto.jpg"
 ### Upload via File (multipart)
 
 ```bash
-curl -X POST "https://api.roboflow.com/my-workspace/my-project/upload?api_key=KEY" \
+curl -X POST "https://api.roboflow.com/my-workspace/my-project/upload?api_key=$ROBOFLOW_API_KEY" \
   -F "name=image.jpg" \
   -F "split=train" \
   -F "file=@image.jpg" \
@@ -97,7 +99,7 @@ Image limits: max 20 MB, max 16400x10900 px. Duplicate images are skipped.
 Creates a new version with preprocessing and augmentation applied.
 
 ```bash
-curl -X POST "https://api.roboflow.com/my-workspace/my-project/generate?api_key=KEY" \
+curl -X POST "https://api.roboflow.com/my-workspace/my-project/generate?api_key=$ROBOFLOW_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
     "preprocessing": { "auto-orient": true, "resize": { "width": 640, "height": 640 } },
@@ -114,7 +116,7 @@ curl -X POST "https://api.roboflow.com/my-workspace/my-project/generate?api_key=
 ### Start Training
 
 ```bash
-curl -X POST "https://api.roboflow.com/my-workspace/my-project/1/train?api_key=KEY"
+curl -X POST "https://api.roboflow.com/my-workspace/my-project/1/train?api_key=$ROBOFLOW_API_KEY"
 ```
 
 Training status is included in the version GET response (`GET /{workspace}/{project}/{version}`) under the `version.train` field. There is no separate training-status endpoint.

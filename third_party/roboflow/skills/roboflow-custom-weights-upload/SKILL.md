@@ -37,11 +37,16 @@ environment used for training (it already has `torch` and the matching
    hunting for one — permission systems rightly block that. If
    `ROBOFLOW_API_KEY` is already set in the environment
    (`test -n "$ROBOFLOW_API_KEY"`) or the working project has a `.env` that
-   defines it, use it. Otherwise mint a scoped key with the MCP
-   `api_keys_create` tool — it returns the secret once (`api_keys_roll` is
-   the only other tool that does; `api_keys_list` / `api_keys_get` return
-   masked metadata) — and write it yourself to a `.gitignore`'d `.env` as
-   `ROBOFLOW_API_KEY`. Writing `.env` does not populate `os.environ`: load it
+   defines it, use it. Otherwise **stop and ask the user** which they prefer:
+   (a) they set `ROBOFLOW_API_KEY` themselves (in their shell or a
+   `.gitignore`'d `.env`) and tell you when it is done, or (b) you mint a new
+   scoped key. Say which scopes the key will get, that it is a new long-lived
+   credential in their workspace, and that you will write it to `.env`. Only
+   after they agree to (b), mint it with the MCP `api_keys_create` tool — it
+   returns the secret once (`api_keys_roll` is the only other tool that does;
+   `api_keys_list` / `api_keys_get` return masked metadata) — check that
+   `.env` is listed in `.gitignore` (ask before editing `.gitignore`), and
+   write it to `.env` as `ROBOFLOW_API_KEY`. Never print the key. Writing `.env` does not populate `os.environ`: load it
    before running. For a `.env` you just wrote yourself,
    `set -a; source .env; set +a` is fine. For a pre-existing `.env`, never
    `source` it — sourcing executes any shell in the file and exports every

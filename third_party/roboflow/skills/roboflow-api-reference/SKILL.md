@@ -24,7 +24,8 @@ Use the `inference-sdk` Python package as the preferred client for all inference
 
 | Method | Where | Format |
 |--------|-------|--------|
-| Query parameter | All hosts | `?api_key=YOUR_KEY` |
+| Header | API key management endpoints | `Authorization: Bearer $ROBOFLOW_API_KEY` (preferred where accepted) |
+| Query parameter | All hosts | `?api_key=$ROBOFLOW_API_KEY`; the key lands in shell history and logs, so use it only where nothing else is accepted |
 | Request body | Platform API + Workflow inference | `"api_key": "YOUR_KEY"` in JSON body |
 | Header | MCP server (`mcp.roboflow.com`) | `x-api-key: YOUR_KEY` (handled automatically by MCP) |
 

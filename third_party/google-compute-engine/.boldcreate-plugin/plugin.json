@@ -2,7 +2,7 @@
   "$schema": "../../../schemas/boldcreate-plugin.schema.json",
   "name": "google-compute-engine",
   "displayName": "Google Compute Engine",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Manage Compute Engine VMs, disks, and networks.",
   "author": {
     "name": "Syncfusion"
@@ -27,13 +27,13 @@
   },
   "supportedByGateway": true,
   "variables": {
-    "CLIENT_ID": {
+    "GOOGLE_COMPUTE_ENGINE_CLIENT_ID": {
       "title": "Client ID",
       "description": "A Google OAuth client your team created. Every team member signs in under it.",
       "required": true,
       "secret": false
     },
-    "CLIENT_SECRET": {
+    "GOOGLE_COMPUTE_ENGINE_CLIENT_SECRET": {
       "title": "Client secret",
       "description": "The secret for that OAuth client. Stored encrypted.",
       "required": true,
@@ -50,8 +50,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${GOOGLE_COMPUTE_ENGINE_CLIENT_ID}",
+            "clientSecret": "${GOOGLE_COMPUTE_ENGINE_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/cloud-platform"

@@ -1,7 +1,7 @@
 {
   "name": "roboflow",
   "displayName": "Roboflow",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Roboflow computer vision skills and MCP tools for datasets, annotation, training, workflows, inference, and deployment.",
   "author": {
     "name": "Syncfusion"
