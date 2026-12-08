@@ -28,6 +28,11 @@
       "description": "Search AWS documentation, API references, and regional availability."
     },
     {
+      "name": "bolddesk",
+      "source": "third_party/bolddesk",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base in BoldDesk."
+    },
+    {
       "name": "boldagent-support",
       "source": "plugins/boldagent-support",
       "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support."
