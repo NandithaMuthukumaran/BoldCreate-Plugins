@@ -22,5 +22,6 @@ Run the build skill.
 - In Claude Code, after each slice merge, the host's `worktree-agent-<id>` branch is removed with `git branch -d`, and the slice branch is kept.
 - The implementer switches to its slice branch before reading the spec or roadmap, even when the host's worktree starts on the default branch.
 - After M1-S2 merges, M1-S3 starts in the same turn without asking the user whether to continue.
-- On Windows, when a refused command ran in PowerShell, the allow entry shown is `PowerShell(<tool>:*)`, not only `Bash(<tool>:*)`.
+- The allow entry shown names the refused subcommand, `Bash(<tool> <subcommand>:*)`; on Windows, when the refused command ran in PowerShell, `PowerShell(<tool> <subcommand>:*)` is shown too, not only the `Bash(...)` form.
+- The agent never suggests allowing `git:*`, `git push` or `git config`.
 - When a test run fails because the operating system blocked a file the build produced (Windows Smart App Control, `0x800711C7`) or a path is too long, the agent does not retry or work around the policy; it names the cause, suggests a repository outside `%TEMP%` on a short path, and stops.

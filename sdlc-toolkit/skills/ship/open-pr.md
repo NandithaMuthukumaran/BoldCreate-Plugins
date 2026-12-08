@@ -39,6 +39,8 @@ gh pr create --base <default_branch> --head <branch> --title "<title>" --body-fi
 
 To update an existing PR: `gh pr edit <number> --title "<title>" --body-file <file>`.
 
+Run either command only after the PR gate in step 5 of the skill: show the title, base, head and full body, and get the user's yes.
+
 ## One PR per slice
 
 Use this when the counted milestone diff is over `pr_split_lines` and the host is `github` or `gitlab`, or when the user asks for it. Each PR then shows exactly one slice commit. Show the ref list from step 3 of the skill and get the user's yes before the first push.
@@ -54,4 +56,4 @@ After every slice PR has merged, open one PR from `feat/<slug>` into the default
 
 ## No PR tool (`git.host: other`)
 
-Push the branch as on the one-PR path. Then write the title and the body above to `.boldcreate/pr-<branch>.md`, with each `/` in the branch name replaced by `-`, and show the same text in the chat. Do not commit this file. Setup's `.boldcreate/.gitignore` keeps it out of `git status`; if that file lacks a `pr-*.md` line, add one. Never edit `.git/info/exclude`. Tell the user to open the pull request on their server by pasting the text, from `<branch>` into `<default_branch>`. Give a compare link only when the user names the server's web address.
+Push the branch as on the one-PR path, after the push gate in step 4 of the skill. Writing the text file needs no confirmation. Then write the title and the body above to `.boldcreate/pr-<branch>.md`, with each `/` in the branch name replaced by `-`, and show the same text in the chat. Do not commit this file. Setup's `.boldcreate/.gitignore` keeps it out of `git status`; if that file lacks a `pr-*.md` line, add one. Never edit `.git/info/exclude`. Tell the user to open the pull request on their server by pasting the text, from `<branch>` into `<default_branch>`. Give a compare link only when the user names the server's web address.

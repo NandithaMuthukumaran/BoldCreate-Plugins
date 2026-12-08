@@ -2,7 +2,7 @@
   "$schema": "../../schemas/boldcreate-plugin.schema.json",
   "name": "sdlc-toolkit",
   "displayName": "SDLC Toolkit",
-  "version": "0.7.2",
+  "version": "0.7.6",
   "description": "Skills, reviewer agents and rules that take any project from idea to release: specs, test-first builds, two-axis code review and pull requests.",
   "author": {
     "name": "Syncfusion"
@@ -58,6 +58,7 @@
       "verify-before-done"
     ],
     "hooks": [
+      "PreToolUse",
       "SessionStart"
     ],
     "agents": [

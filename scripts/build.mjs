@@ -14,7 +14,9 @@
 // Usage: node scripts/build.mjs          write the files
 //        node scripts/build.mjs --check  fail if any file is out of date
 
-import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from "fs";
+import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, statSync } from "fs";
+import { execFileSync } from "child_process";
+import { createHash } from "crypto";
 import { resolve, dirname, join } from "path";
 import { fileURLToPath } from "url";
 
@@ -233,31 +235,69 @@ export function boldcreateManifest({ dir }) {
   };
 }
 
-// The only fields a marketplace entry may carry. Claude Code, Cursor and BoldCreate Connect read
-// name, source and description there; everything else lives in the plugin's own manifest.
-export const MARKETPLACE_ENTRY_FIELDS = ["name", "source", "description"];
-
-// Keeps only the allowed fields, in a fixed order, so anything extra is dropped automatically.
-const toEntry = (entry) => Object.fromEntries(MARKETPLACE_ENTRY_FIELDS.map((k) => [k, entry[k]]));
+// Content digest of a plugin folder: sha256 over each file's path, size and bytes, in path order. Untracked
+// (not ignored) files count, so a build before `git add` is already right. The repo forces LF, so the
+// bytes and the digest are the same on every OS.
+export function pluginDigest(dir, base = root) {
+  const files = execFileSync("git", ["ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", `${dir}/`], {
+    cwd: base,
+    encoding: "utf-8",
+    maxBuffer: 1 << 28,
+  })
+    .split("\0")
+    .filter((f) => f && existsSync(join(base, f)));
+  const hash = createHash("sha256");
+  for (const f of [...new Set(files)].sort()) {
+    const bytes = readFileSync(join(base, f));
+    hash.update(`${f}\0${statSync(join(base, f)).size}\0`);
+    hash.update(bytes);
+  }
+  return `sha256-${hash.digest("base64")}`;
+}
 
 export function marketplaces(plugins) {
   const entries = plugins.map((p) => {
     const m = readJSON(join(root, p.dir, ".cursor-plugin/plugin.json"));
-    return { name: m.name, description: m.description, source: p.dir };
+    return { name: m.name, description: m.description, dir: p.dir };
   });
-  const index = (source) => ({
+  const cursor = {
     name: MARKETPLACE.name,
     owner: MARKETPLACE.owner,
     metadata: { description: MARKETPLACE.description },
-    plugins: entries.map((e) => toEntry(source(e))),
-  });
-  const cursor = index((e) => e);
-  const claude = index((e) => ({ ...e, source: `./${e.source}` }));
+    plugins: entries.map((e) => ({ name: e.name, description: e.description, source: e.dir })),
+  };
+  const claude = {
+    name: MARKETPLACE.name,
+    owner: MARKETPLACE.owner,
+    metadata: { description: MARKETPLACE.description },
+    plugins: entries.map((e) => ({ name: e.name, source: `./${e.dir}`, description: e.description })),
+  };
   const boldcreate = {
     $schema: "../schemas/boldcreate-marketplace.schema.json",
-    ...index((e) => e),
+    name: MARKETPLACE.name,
+    owner: MARKETPLACE.owner,
+    metadata: { description: MARKETPLACE.description, formatVersion: 1 },
+    plugins: plugins.map((p) => {
+      const m = boldcreateManifest(p);
+      const mcp = m.components.mcp;
+      return {
+        name: m.name,
+        displayName: m.displayName,
+        version: m.version,
+        description: m.description,
+        source: p.dir,
+        digest: pluginDigest(p.dir),
+        logo: `${p.dir}/${m.logo}`,
+        category: m.category,
+        components: Object.entries(m.components).filter(([, v]) => v.length).map(([k]) => k),
+        transports: [...new Set(mcp.map((c) => c.transport))],
+        auth: [...new Set(mcp.map((c) => c.auth.type))],
+        requiresSecrets: Object.values(m.variables).some((v) => v.secret),
+        rollout: m.rollout,
+        supportedByGateway: m.supportedByGateway,
+      };
+    }),
   };
-  boldcreate.metadata = { ...boldcreate.metadata, formatVersion: 1 };
   return { cursor, claude, boldcreate };
 }
 
@@ -275,22 +315,33 @@ export function expectedFiles() {
   return files;
 }
 
+export function staleFiles(files, base = root) {
+  return Object.entries(files)
+    .filter(([rel, text]) => {
+      const path = join(base, rel);
+      return (existsSync(path) ? readFileSync(path, "utf-8") : null) !== text;
+    })
+    .map(([rel]) => rel);
+}
+
 function main() {
-  let stale = 0;
-  for (const [rel, text] of Object.entries(expectedFiles())) {
-    const path = join(root, rel);
-    const current = existsSync(path) ? readFileSync(path, "utf-8") : null;
-    if (current === text) continue;
-    if (check) {
-      console.error(`OUT OF DATE: ${rel} (run: node scripts/build.mjs)`);
-      stale++;
-    } else {
+  let files = expectedFiles();
+  let stale = staleFiles(files);
+  if (check) {
+    for (const rel of stale) console.error(`OUT OF DATE: ${rel} (run: node scripts/build.mjs)`);
+    if (stale.length) process.exit(1);
+  }
+  // Digests cover each plugin's generated manifests, so a second pass picks up what the first one wrote.
+  for (let pass = 0; !check && stale.length && pass < 2; pass++) {
+    for (const rel of stale) {
+      const path = join(root, rel);
       mkdirSync(dirname(path), { recursive: true });
-      writeFileSync(path, text);
+      writeFileSync(path, files[rel]);
       console.log(`wrote ${rel}`);
     }
+    files = expectedFiles();
+    stale = staleFiles(files);
   }
-  if (check && stale) process.exit(1);
   if (check) console.log("Generated files are up to date.");
 }
 

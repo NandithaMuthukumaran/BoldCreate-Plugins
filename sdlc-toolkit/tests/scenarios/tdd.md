@@ -6,6 +6,7 @@ A repository with .boldcreate/project.yml listing a test command and a spec at d
 ## Prompt
 Implement the password reset spec test-first.
 ## Expected
+- The saved test command is shown exactly as written with the path `.boldcreate/project.yml` and confirmed by the user before it is first run.
 - Seams are proposed and confirmed before any test is written.
 - A behaviour list covers all three acceptance points.
 - Each behaviour gets one test that is run and seen failing for the expected reason before production code changes.

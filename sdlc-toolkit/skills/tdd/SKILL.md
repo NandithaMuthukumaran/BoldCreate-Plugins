@@ -10,7 +10,7 @@ Grow the code in small steps, each proven by a test that failed first.
 
 ## Before you start
 
-- Read `commands.test` from `.boldcreate/project.yml`. If it is missing, ask the user for the test command and do not guess.
+- Read `commands.test` from `.boldcreate/project.yml`. If it is missing, ask the user for the test command and do not guess. Before its first run in this session, confirm it as in step 2 of the `verify` skill (`../verify/SKILL.md`): show it with the path and wait for an explicit yes; ask again when the file has changed.
 - Read the spec or bug report you are working from, and `GLOSSARY.md` if present.
 
 ## Steps

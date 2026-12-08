@@ -3,4 +3,4 @@ description: Report work as done only with evidence from a passing build or test
 alwaysApply: true
 ---
 
-Call work done, fixed or passing only after the project's build and test commands from `.boldcreate/project.yml` have passed in this session. Otherwise show the evidence you have, and say which checks were not run.
+Call work done, fixed or passing only after the project's build and test commands from `.boldcreate/project.yml` have passed in this session, after the user has confirmed them for this session (see `verify`). Otherwise show the evidence you have, and say which checks were not run.

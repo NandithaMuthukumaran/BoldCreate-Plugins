@@ -26,12 +26,12 @@ In Claude Code, the agent cannot start the skills marked "You" below by itself. 
 { "permissions": { "allow": ["Read(~/.claude/plugins/cache/**)"] } }
 ```
 
-Claude Code runs the implementer agents in the background, where they cannot ask you for permission, so a command you have not allowed is refused. Allow `git` and the commands saved in `.boldcreate/project.yml` in the project's `.claude/settings.json`, for example `"Bash(git:*)"` and `"Bash(<test tool>:*)"`. When a slice is still refused, `build` names the command to allow and builds that slice in the main session.
+Claude Code runs the implementer agents in the background, where they cannot ask you for permission, so a command you have not allowed is refused. Allow the git subcommands the implementer uses and the commands saved in `.boldcreate/project.yml` in the project's `.claude/settings.json`, one subcommand per rule: `git status`, `git diff`, `git log`, `git show`, `git add`, `git commit`, `git switch`, `git checkout`, `git branch`, `git merge`, `git rev-parse`, `git merge-base` and `git worktree` (for example `"Bash(git commit:*)"`), and your test command (for example `"Bash(dotnet test:*)"`). Do not allow `git:*`, `git push`, `git config` or `git -c`: they let a background agent force-push or run any command through git aliases or `core.sshCommand`, without asking you. When a slice is still refused, `build` names the command to allow and builds that slice in the main session.
 
-On Windows, Claude Code runs most commands with its PowerShell tool, which `Bash(...)` rules do not cover. Add the same commands in both forms, for example:
+On Windows, Claude Code runs most commands with its PowerShell tool, which `Bash(...)` rules do not cover. Add the same commands in both forms, for example (repeat for each subcommand above):
 
 ```json
-{ "permissions": { "allow": ["Bash(git:*)", "PowerShell(git:*)", "Bash(dotnet:*)", "PowerShell(dotnet:*)"] } }
+{ "permissions": { "allow": ["Bash(git status:*)", "PowerShell(git status:*)", "Bash(git commit:*)", "PowerShell(git commit:*)", "Bash(dotnet test:*)", "PowerShell(dotnet test:*)"] } }
 ```
 
 Also on Windows, keep the repository on a short path outside `%TEMP%`. Agent worktrees add folders to every path, and Smart App Control can refuse to run test programs built under the temporary folder.
