@@ -21,13 +21,8 @@
 
 <html lang="@ViewBag.Culture">
 <head>
-<<<<<<< HEAD
-    <!-- Localized CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-locale@34.2.2/src/es.json" />
-=======
     <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/33.1.44/material.css" />
     <script src="https://cdn.syncfusion.com/ej2/33.1.44/dist/ej2.min.js"></script>
->>>>>>> origin/development
 </head>
 <body>
     <ejs-multicolumncombobox id="combo"
@@ -41,16 +36,12 @@
         </e-multicolumncombobox-columns>
     </ejs-multicolumncombobox>
     
-<<<<<<< HEAD
-    <script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-locale@34.2.2/src/es.json" integrity="sha384-LeyRtDfvDWbfTM9l0Ze3rntrSX27OhWLnjFq4O30YJFk6a7MskqP6e0HvZmGmY3I" crossorigin="anonymous"></script>
-=======
     <script>
         // Inline strings replace a separate locale file; add the keys your component needs
         ej.base.L10n.load({
             "es": { "multicolumncombobox": { "noRecordsTemplate": "No se encontraron registros" } }
         });
     </script>
->>>>>>> origin/development
 </body>
 </html>
 ```
@@ -93,16 +84,6 @@ public IActionResult Index()
 
 ```cshtml
 <head>
-<<<<<<< HEAD
-    <!-- English (default) -->
-    <!-- English is built in and needs no locale file -->
-    <!-- Spanish -->
-    <script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-locale@34.2.2/src/es.json" integrity="sha384-LeyRtDfvDWbfTM9l0Ze3rntrSX27OhWLnjFq4O30YJFk6a7MskqP6e0HvZmGmY3I" crossorigin="anonymous"></script>
-    <!-- French -->
-    <script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-locale@34.2.2/src/fr.json" integrity="sha384-2WMwQPUphYqvG0kjlR/OJLV5LNB6rc4X+C/Hsf2iKq/VBQ1MqW44r5rYLagVtSxS" crossorigin="anonymous"></script>
-    <!-- German -->
-    <script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-locale@34.2.2/src/de.json" integrity="sha384-eknZbVMrKqi20mx2Ow/pQ+s9yqqnGUonAX2KiiHCEWd0lKd5yco1u8gZiyTZx1Py" crossorigin="anonymous"></script>
-=======
     <script src="https://cdn.syncfusion.com/ej2/33.1.44/dist/ej2.min.js"></script>
     <script>
         // English is built in; load the other languages inline
@@ -112,7 +93,6 @@ public IActionResult Index()
             "de": { "multicolumncombobox": { "noRecordsTemplate": "Keine Datensätze gefunden" } }
         });
     </script>
->>>>>>> origin/development
 </head>
 
 <body>
