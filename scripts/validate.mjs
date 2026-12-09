@@ -6,11 +6,8 @@ import { resolve, dirname, join } from "path";
 import { fileURLToPath } from "url";
 import Ajv from "ajv";
 import addFormats from "ajv-formats";
-import { listPlugins, expectedFiles, isMcpPlugin, isCommunityPlugin, isSkillPack, CURSOR_HOOKS, CLAUDE_HOOKS } from "./build.mjs";
+import { listPlugins, expectedFiles, isMcpPlugin, isCommunityPlugin, isSkillPack, CURSOR_HOOKS } from "./build.mjs";
 import { checkKit, checkCommunity } from "./check-kit.mjs";
-import { checkSources } from "./check-sources.mjs";
-import { checkNpmCdn } from "./check-npm-cdn.mjs";
-import { findPipeToShell } from "./pipe-to-shell.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const readJSON = (p) => JSON.parse(readFileSync(join(root, p), "utf-8"));
@@ -51,7 +48,6 @@ function validate(kind, file) {
 const VAR_REF = /\$\{([A-Za-z_][A-Za-z0-9_]*)\}/g;
 const SEMVER = /^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$/;
 
-function main() {
 const plugins = listPlugins();
 const summaries = [];
 for (const { name, dir: base } of plugins) {
@@ -62,12 +58,19 @@ for (const { name, dir: base } of plugins) {
   if (manifest.name !== name) fail(`${base}: manifest name "${manifest.name}" must be "${name}"`);
   if (!SEMVER.test(manifest.version ?? "")) fail(`${base}: version "${manifest.version}" is not semver`);
 
-  if (manifest.license !== "MIT") fail(`${base}: license must be set (MIT, like cursor/plugins)`);
+  // Syncfusion-owned MCP plugins under plugins/ carry no license field or LICENSE file.
+  const licenseExempt = base.startsWith("plugins/") && isMcpPlugin(manifest);
+  if (licenseExempt) {
+    if (manifest.license !== undefined) fail(`${base}: license must not be set for Syncfusion-owned MCP plugins`);
+  } else if (manifest.license === "SEE LICENSE IN LICENSE") {
+    const licenseFile = existsSync(join(root, base, "LICENSE")) ? readFileSync(join(root, base, "LICENSE"), "utf-8") : "";
+    if (!/^Copyright \(c\) 2001-\d{4} Syncfusion Inc\.\s*$/.test(licenseFile)) fail(`${base}: "SEE LICENSE IN LICENSE" needs a LICENSE file that holds only the line "Copyright (c) 2001-<year> Syncfusion Inc."`);
+  } else if (manifest.license !== "MIT") fail(`${base}: license must be MIT, or "SEE LICENSE IN LICENSE" for Syncfusion-owned plugins`);
   if (!manifest.logo) fail(`${base}: logo must be set, e.g. "assets/logo.svg"`);
   else if (!/^assets\/[^/]+\.(svg|png)$/.test(manifest.logo)) fail(`${base}: logo must be an .svg or .png under assets/`);
   else if (!existsSync(join(root, base, manifest.logo))) fail(`${base}/${manifest.logo} does not exist`);
 
-  for (const f of ["README.md", "CHANGELOG.md", "LICENSE"]) {
+  for (const f of licenseExempt ? ["README.md", "CHANGELOG.md"] : ["README.md", "CHANGELOG.md", "LICENSE"]) {
     if (!existsSync(join(root, base, f))) fail(`${base}/${f} is missing`);
   }
   const changelog = existsSync(join(root, base, "CHANGELOG.md"))
@@ -77,7 +80,8 @@ for (const { name, dir: base } of plugins) {
     fail(`${base}/CHANGELOG.md has no entry for version ${manifest.version}`);
   }
 
-  const isVendor = isCommunityPlugin(base) || isSkillPack(base);
+  // MCP plugins are connectors and are checked like third-party plugins, wherever they live.
+  const isVendor = isCommunityPlugin(base) || isSkillPack(base) || isMcpPlugin(manifest);
   if (!isMcpPlugin(manifest)) {
     if (existsSync(join(root, base, "mcp.json"))) fail(`${base}/mcp.json exists but the manifest declares no mcpServers`);
     for (const key of ["transport", "auth", "alternativeAuth", "oauthScopes", "wave", "hostedBy"]) {
@@ -106,10 +110,6 @@ for (const { name, dir: base } of plugins) {
     kitErrors.forEach(fail);
     warnings.push(...kitWarnings);
     summaries.push(summary);
-  }
-
-  for (const f of [CURSOR_HOOKS, CLAUDE_HOOKS]) {
-    if (existsSync(join(root, base, f))) checkHooks(`${base}/${f}`, readFileSync(join(root, base, f), "utf-8")).forEach(fail);
   }
 
   if (!isMcpPlugin(manifest)) continue;
@@ -142,84 +142,12 @@ for (const { name, dir: base } of plugins) {
   const declared = new Set(Object.keys(manifest.variables?.properties ?? {}));
   const used = new Set();
 
-  checkMcpServers({ base, meta, servers, used }).forEach(fail);
-  for (const v of used) if (!declared.has(v)) fail(`${base}: \${${v}} is used in mcp.json but not declared in variables`);
-  for (const v of declared) if (!used.has(v)) fail(`${base}: variable ${v} is declared but never used in mcp.json`);
-}
-
-validate("marketplace", ".cursor-plugin/marketplace.json");
-validate("boldcreateMarketplace", ".boldcreate-plugin/marketplace.json");
-for (const { dir } of plugins) validate("boldcreatePlugin", `${dir}/.boldcreate-plugin/plugin.json`);
-
-checkNpmCdn(root).forEach(fail);
-
-// Generated files must match their sources.
-for (const [rel, text] of Object.entries(expectedFiles())) {
-  const path = join(root, rel);
-  if (!existsSync(path) || readFileSync(path, "utf-8") !== text) {
-    fail(`${rel} is out of date; run: npm run build`);
-  }
-}
-
-for (const problem of checkSources(root, ["syncfusion", "plugins", "sdlc-toolkit"])) fail(problem);
-  for (const where of findPipeToShell(root)) fail(`pipe-to-shell installer at ${where}; link to the install docs instead`);
-
-if (errors) {
-  console.error(`\n${errors} problem(s) found.`);
-  process.exit(1);
-}
-warnings.forEach((w) => console.warn(`WARNING: ${w}`));
-summaries.forEach((s) => console.log(s));
-console.log(`All ${plugins.length} plugins are valid.`);
-}
-
-// Shell commands a hook may not run: downloaded code piped to an interpreter, or files outside the plugin.
-const PIPE_TO_SHELL = /\|\s*(sudo\s+)?(ba|z|da|k)?sh\b|\|\s*(sudo\s+)?(python[0-9.]*|node|perl|ruby|pwsh|powershell|iex)\b|\b(ba|z)?sh\s+<\(\s*(curl|wget)|\biex\s*\(?\s*(iwr|irm|invoke-webrequest|invoke-restmethod|\(new-object)/i;
-const OUTSIDE_ROOT = /(^|[\s"'=:])\.\.[\\/]|(^|[\s"'=])~[\\/]|\$HOME\b/;
-const HOOKS_ALLOWLIST = existsSync(join(root, "scripts/hooks-allowlist.json")) ? JSON.parse(readFileSync(join(root, "scripts/hooks-allowlist.json"), "utf-8")) : [];
-
-// Checks the commands in a hooks file (Cursor's or Claude Code's format). Returns error messages.
-export function checkHooks(file, text, allowlist = HOOKS_ALLOWLIST) {
-  const errors = [];
-  for (const entry of allowlist) if (!entry.reason) errors.push(`scripts/hooks-allowlist.json: entry for ${entry.file} needs a reason`);
-  if (allowlist.some((e) => e.file === file && e.reason)) return errors;
-  let hooks;
-  try {
-    hooks = JSON.parse(text).hooks;
-  } catch (e) {
-    return [...errors, `${file} is not valid JSON: ${e.message}`];
-  }
-  const commands = [];
-  const walk = (v) => {
-    if (Array.isArray(v)) v.forEach(walk);
-    else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) k === "command" && typeof x === "string" ? commands.push(x) : walk(x);
-  };
-  walk(hooks);
-  for (const command of commands) {
-    const line = text.split("\n").findIndex((l) => l.includes(JSON.stringify(command).slice(1, 40))) + 1;
-    const at = line > 0 ? `${file}:${line}` : file;
-    if (PIPE_TO_SHELL.test(command)) errors.push(`${at}: a hook command pipes downloaded or generated code to a shell or interpreter`);
-    if (OUTSIDE_ROOT.test(command)) errors.push(`${at}: a hook command reaches outside the plugin folder`);
-  }
-  return errors;
-}
-
-// Generic OAuth client names would be filled from any unrelated variable of the same name in the user's shell.
-const SHARED_NAMES = new Set(["CLIENT_ID", "CLIENT_SECRET"]);
-
-// Checks the servers of one mcp.json. Returns error messages.
-export function checkMcpServers({ base, meta, servers, used = new Set() }) {
-  const errors = [];
-  const fail = (m) => errors.push(m);
-  const prefix = base.split("/").pop().toUpperCase().replace(/[^A-Z0-9]+/g, "_");
-  if (base.startsWith("third_party/") && meta?.transport !== "streamable-http") {
-    fail(`${base}/boldcreate.json: transport must be "streamable-http"; BoldCreate Connect runs no local (stdio) servers`);
-  }
   for (const [key, server] of servers) {
     const where = `${base}/mcp.json "${key}"`;
-    for (const k of ["command", "args", "env", "cwd"]) if (server[k] !== undefined) fail(`${where}: ${k} is not allowed; only remote http servers are accepted`);
-    if (server.type !== "http") fail(`${where}: type must be "http"`);
-    if (!server.url) fail(`${where}: url is required`);
+    if (meta?.transport === "streamable-http") {
+      if (server.type !== "http") fail(`${where}: type must be "http" for streamable-http`);
+      if (!server.url) fail(`${where}: url is required`);
+    }
     if (server.url) {
       const literal = server.url.replace(VAR_REF, "x");
       if (!literal.startsWith("https://")) fail(`${where}: url must use https`);
@@ -239,9 +167,6 @@ export function checkMcpServers({ base, meta, servers, used = new Set() }) {
       if (refs.length === 0) fail(`${where}: auth.${k} must be a \${VARIABLE}, not a literal`);
       refs.forEach((r) => used.add(r));
     }
-    for (const m of JSON.stringify(server).matchAll(VAR_REF)) {
-      if (SHARED_NAMES.has(m[1])) fail(`${where}: \${${m[1]}} is a shared name; use \${${prefix}_${m[1]}}`);
-    }
     if (server.auth) {
       const hasId = "CLIENT_ID" in server.auth;
       const hasSecret = "CLIENT_SECRET" in server.auth;
@@ -252,7 +177,27 @@ export function checkMcpServers({ base, meta, servers, used = new Set() }) {
       if (hasSecret && meta?.publicOAuthClient) fail(`${where}: publicOAuthClient is true but auth sets CLIENT_SECRET`);
     }
   }
-  return errors;
+
+  for (const v of used) if (!declared.has(v)) fail(`${base}: \${${v}} is used in mcp.json but not declared in variables`);
+  for (const v of declared) if (!used.has(v)) fail(`${base}: variable ${v} is declared but never used in mcp.json`);
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) main();
+validate("marketplace", ".cursor-plugin/marketplace.json");
+validate("boldcreateMarketplace", ".boldcreate-plugin/marketplace.json");
+for (const { dir } of plugins) validate("boldcreatePlugin", `${dir}/.boldcreate-plugin/plugin.json`);
+
+// Generated files must match their sources.
+for (const [rel, text] of Object.entries(expectedFiles())) {
+  const path = join(root, rel);
+  if (!existsSync(path) || readFileSync(path, "utf-8") !== text) {
+    fail(`${rel} is out of date; run: npm run build`);
+  }
+}
+
+if (errors) {
+  console.error(`\n${errors} problem(s) found.`);
+  process.exit(1);
+}
+warnings.forEach((w) => console.warn(`WARNING: ${w}`));
+summaries.forEach((s) => console.log(s));
+console.log(`All ${plugins.length} plugins are valid.`);

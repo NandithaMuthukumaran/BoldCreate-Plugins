@@ -2,9 +2,9 @@
 
 Syncfusion's BoldCreate plugins for BoldCreate Connect, Cursor and Claude Code. The repository holds three kinds of plugin, each in its own directory with its own manifests:
 
-- **Syncfusion plugins**, made of skills, agents and rules: `sdlc-toolkit/` at the repository root gives agents one software delivery lifecycle on any stack, and new ones live under `plugins/`, one folder each.
+- **Syncfusion plugins**, made of skills, agents and rules: `sdlc-toolkit/` at the repository root gives agents one software delivery lifecycle on any stack, and the rest live under `plugins/`, one folder each, including the Syncfusion support and licensing connectors.
 - **Syncfusion skill packs** under `syncfusion/`, one plugin per platform. Each is copied from Syncfusion's skill repository for that platform and teaches agents to build with Syncfusion components.
-- **MCP plugins** under `third_party/`. Each connects agents to a service's remote [Model Context Protocol](https://modelcontextprotocol.io/) server over streamable HTTP.
+- **Third-party MCP plugins** under `third_party/`. Each connects agents to a service's remote [Model Context Protocol](https://modelcontextprotocol.io/) server over streamable HTTP.
 
 ## Install
 
@@ -56,7 +56,6 @@ The platform and SDK skill packs listed on [ai.syncfusion.com](https://ai.syncfu
 | `android-management` | [Android Management](third_party/android-management/) | Devices | Manage enterprise Android devices, policies, and apps with the Android Management API. |
 | `atlassian` | [Atlassian (Jira + Confluence)](third_party/atlassian/) | Project Management | Connect to Atlassian products including Jira and Confluence. Search and create issues, access documentation, manage sprints, and integrate your development workflow with Atlassian's collaboration tools. |
 | `aws-knowledge` | [AWS Knowledge](third_party/aws-knowledge/) | Documentation | Search AWS documentation, API references, and regional availability. |
-| `bolddesk` | [BoldDesk](third_party/bolddesk/) | Customer Support | Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base in BoldDesk. |
 | `clickhouse` | [ClickHouse](third_party/clickhouse/) | Analytics | Connect AI assistants to ClickHouse Cloud: list databases and tables, inspect schemas, and run scoped, read-only SELECT queries. |
 | `close` | [Close](third_party/close/) | CRM | Connect agents to Close CRM to research leads, review pipeline and activity, prepare follow-ups, and create or update CRM records. |
 | `context7` | [Context7](third_party/context7/) | Documentation | Pull up-to-date, version-specific library docs and code examples into the prompt. |
@@ -132,9 +131,6 @@ sdlc-toolkit/                   # Syncfusion plugin
 ├── README.md
 ├── CHANGELOG.md
 └── LICENSE
-tests/<plugin>/plugin/eval.yaml     # One evaluation per plugin: skills, agents and rules together (Vally); see docs/skill-evaluation.md
-tools/vally-executor-boldcreate/  # Vally executor built on @boldcreate/agent-sdk
-eng/                              # Evaluation scripts (npm run eval:*)
 syncfusion/
 └── <group>/<pack>/                   # component-skills, sdk-skills or migration-skills; named syncfusion-<pack>
     ├── .cursor-plugin/plugin.json

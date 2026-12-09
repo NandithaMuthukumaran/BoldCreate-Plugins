@@ -1,12 +1,2 @@
 node_modules/
 .DS_Store
-dist/
-dist-test/
-vally-results/
-vally-experiment-results/
-.eval.experiment.generated.yaml
-eval-results/
-.oracle.eval.yaml
-.env
-.env.local
-.eval-sample/

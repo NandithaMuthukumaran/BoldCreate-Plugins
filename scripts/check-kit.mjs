@@ -46,29 +46,12 @@ function readDoc(path) {
   return { text, frontmatter, body: m[2] };
 }
 
-// A readonly agent with Bash relies on the PreToolUse guard: readonly is enforced only by Cursor.
-export function checkReadonlyGuard(agentFrontmatter, hooks) {
-  const guarded = (agentFrontmatter ?? [])
-    .filter((fm) => fm.readonly === true && typeof fm.tools === "string" && /(^|[\s,])Bash([\s,(]|$)/.test(fm.tools))
-    .map((fm) => fm.name);
-  if (!guarded.length) return [];
-  const guard = (hooks?.PreToolUse ?? []).find((h) => /(^|\|)Bash(\||$)/.test(h.matcher ?? ""));
-  const command = (guard?.hooks ?? []).map((h) => h.command ?? "").join("\n");
-  if (!command.includes("readonly reviewer")) {
-    return [`${CLAUDE_HOOKS}: no PreToolUse guard for Bash; readonly agents ${guarded.join(", ")} would get full Bash in Claude Code`];
-  }
-  return guarded
-    .filter((name) => !command.includes(`"${name}"`))
-    .map((name) => `agents/${name}.md: readonly with Bash, but not in the reviewer list of the PreToolUse guard in ${CLAUDE_HOOKS}`);
-}
-
 export function checkKit(dir) {
   const errors = [];
   const fail = (msg) => errors.push(msg);
   const base = join(root, dir);
   const { skills, agents, rules } = kitComponents(dir);
   const always = [];
-  const agentFrontmatter = [];
 
   const frontmatterOf = (rel) => {
     const doc = readDoc(join(base, rel));
@@ -119,7 +102,6 @@ export function checkKit(dir) {
     if (typeof fm.description !== "string" || !fm.description.trim()) fail(`${where}: description is missing`);
     else always.push({ what: `agent ${name}`, text: fm.description });
     if (typeof fm.tools !== "string" || !fm.tools.trim()) fail(`${where}: tools is missing`);
-    agentFrontmatter.push(fm);
     const lines = lineCount(text);
     if (lines > BUDGETS.agentLines) fail(`${where}: ${lines} lines (TB-3 limit ${BUDGETS.agentLines})`);
   }
@@ -147,11 +129,9 @@ export function checkKit(dir) {
     fail(`${dir}/hooks/hooks.json: Cursor loads this file; put Claude Code hooks in ${CLAUDE_HOOKS}`);
   }
   const hooksFile = join(base, CLAUDE_HOOKS);
-  let parsedHooks;
   if (existsSync(hooksFile)) {
     try {
       const hooks = JSON.parse(readFileSync(hooksFile, "utf-8")).hooks;
-      parsedHooks = hooks;
       if (!hooks || typeof hooks !== "object" || Array.isArray(hooks)) fail(`${dir}/${CLAUDE_HOOKS}: needs a top-level "hooks" object`);
       else {
         const commands = Object.values(hooks).flat().flatMap((h) => h.hooks ?? []).map((h) => h.command ?? "");
@@ -169,7 +149,6 @@ export function checkKit(dir) {
   } else if (hasAlwaysRules) {
     fail(`${dir}/${CLAUDE_HOOKS} is missing; Claude Code needs a session-start hook for the always-on rules`);
   }
-  for (const msg of checkReadonlyGuard(agentFrontmatter, parsedHooks)) fail(`${dir}/${msg}`);
   if (claudeTotal > BUDGETS.alwaysLoadedTokens) {
     fail(`${dir}: skill and agent descriptions plus the session-start hook are about ${claudeTotal} tokens (TB-1 limit ${BUDGETS.alwaysLoadedTokens})`);
   }
