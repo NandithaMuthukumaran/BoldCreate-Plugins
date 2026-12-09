@@ -2,6 +2,27 @@
 
 All notable changes to this plugin will be documented here.
 
+## 0.7.6 - 2026-12-07
+
+- `build` and the README no longer suggest allowing `Bash(git:*)` or `PowerShell(git:*)`, which also allowed `git push --force` and running any command through `git config` aliases or `core.sshCommand`. `build` now shows an allow rule for the refused subcommand only (for example `Bash(git commit:*)`), and the README lists the git subcommands the implementer needs. If you added `git:*` before, replace it with those subcommands.
+
+## 0.7.5 - 2026-12-07
+
+- The doc, spec, security and standards reviewers can now run only one plain read-only git command per Bash or PowerShell call (`git diff`, `log`, `show`, `merge-base`, `rev-parse`, `ls-files` or `blame`). A new Claude Code `PreToolUse` hook in `hooks/claude-hooks.json` enforces this, because `readonly: true` only works in Cursor. Any other command, including one that a reviewed diff asks for, is refused. The main session and other agents are not affected.
+- The spec reviewer no longer runs tests, and the security reviewer no longer runs audit commands. They report those checks as not run, and the main session or `verify` runs them.
+- The hook needs `node` on PATH. If Node is missing, Claude Code reports a hook error and the call goes ahead as before.
+- `npm run check:kit` fails when a `readonly` agent with Bash is not covered by the guard.
+
+## 0.7.4 - 2026-12-07
+
+- `verify` now shows the commands saved in `.boldcreate/project.yml` exactly as written and asks the user to confirm them before the first run in a session, and again whenever the file changes. A no or no answer runs nothing and returns `INCONCLUSIVE`. `tdd` and the always-on "verify before done" rule use the same confirmation, so a cloned repository can no longer get its commands run unseen.
+
+## 0.7.3 - 2026-12-04
+
+- `ship` now asks before the first push of a branch (showing the branch, remote and commits) and before opening a pull request or updating its body (showing title, base, head and body). On a no, or with nobody to answer, nothing is pushed or opened and the report lists the unpushed commits and the PR draft.
+- `bc-start`: confirming the path no longer counts as consent to push or open a pull request; the chain stops at `ship`'s two confirmations.
+- Security: in `ship`, pushes and replies driven by review comments or CI logs now wait for your explicit yes after you see the finding table, the full diff and the reply texts. Editing CI config or dependencies because of comment or log text needs a separate confirmation, and commands from files the PR changes run only after your yes.
+
 ## 0.7.2 - 2026-11-01
 
 - The plugin is renamed to `sdlc-toolkit` and is now shown as SDLC Toolkit. The folder, the plugin name and the marketplace entries all use the new name. Reinstall it under the new name: in Claude Code, `/plugin install sdlc-toolkit@boldcreate-plugins`, and type `/sdlc-toolkit:bc-start`. Remove the previous install. `setup` commits as `Set up SDLC Toolkit`. Skills, agents and rules are otherwise unchanged.

@@ -84,14 +84,14 @@ app.Run();
 <html>
 <head>
     <!-- Syncfusion CSS -->
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/latest/ej2.min.css">
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/latest/material.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css">
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css">
 </head>
 <body>
     @RenderBody()
     
     <!-- Syncfusion Scripts -->
-    <script src="https://cdn.syncfusion.com/ej2/latest/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 </body>
 </html>
 ```

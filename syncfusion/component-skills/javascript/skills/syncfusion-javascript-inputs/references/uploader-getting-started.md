@@ -59,10 +59,10 @@ Alternatively, use a CDN link in your HTML:
 
 ```html
 <!-- Syncfusion Material Theme -->
-<link href="https://cdn.syncfusion.com/ej2/material.css" rel="stylesheet" type="text/css">
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" rel="stylesheet" type="text/css">
 
 <!-- Syncfusion Inputs Global Script -->
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js" type="text/javascript"></script>
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js" type="text/javascript"></script>
 ```
 
 ---

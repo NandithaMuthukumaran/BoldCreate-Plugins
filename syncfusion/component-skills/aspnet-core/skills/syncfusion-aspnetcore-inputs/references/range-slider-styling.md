@@ -154,28 +154,28 @@ This reference covers styling options, CSS customization, predefined themes, and
 
 **CSS Link in _Layout.cshtml:**
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/latest/material.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" />
 ```
 
 ### Bootstrap Theme
 
 **CSS Link in _Layout.cshtml:**
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/latest/bootstrap.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/bootstrap.css" />
 ```
 
 ### Tailwind Theme
 
 **CSS Link in _Layout.cshtml:**
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/latest/tailwind.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/tailwind.css" />
 ```
 
 ### Fabric Theme
 
 **CSS Link in _Layout.cshtml:**
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/latest/fabric.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fabric.css" />
 ```
 
 ---

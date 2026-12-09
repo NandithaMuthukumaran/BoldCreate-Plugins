@@ -1,7 +1,8 @@
 #!/usr/bin/env dotnet-script
-#r "nuget: Syncfusion.Presentation.Net.Core"
-#r "nuget: Syncfusion.PresentationRenderer.Net.Core"
-#r "nuget: Syncfusion.Licensing"
+// All #r versions below must be bumped together (license keys are tied to the major version).
+#r "nuget: Syncfusion.Presentation.Net.Core, 35.2.15"
+#r "nuget: Syncfusion.PresentationRenderer.Net.Core, 35.2.15"
+#r "nuget: Syncfusion.Licensing, 35.2.15"
 
 using System;
 using System.IO;

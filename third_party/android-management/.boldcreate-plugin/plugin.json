@@ -2,7 +2,7 @@
   "$schema": "../../../schemas/boldcreate-plugin.schema.json",
   "name": "android-management",
   "displayName": "Android Management",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Manage enterprise Android devices, policies, and apps with the Android Management API.",
   "author": {
     "name": "Syncfusion"
@@ -28,13 +28,13 @@
   },
   "supportedByGateway": true,
   "variables": {
-    "CLIENT_ID": {
+    "ANDROID_MANAGEMENT_CLIENT_ID": {
       "title": "Client ID",
       "description": "A Google OAuth client your team created. Every team member signs in under it.",
       "required": true,
       "secret": false
     },
-    "CLIENT_SECRET": {
+    "ANDROID_MANAGEMENT_CLIENT_SECRET": {
       "title": "Client secret",
       "description": "The secret for that OAuth client. Stored encrypted.",
       "required": true,
@@ -51,8 +51,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${ANDROID_MANAGEMENT_CLIENT_ID}",
+            "clientSecret": "${ANDROID_MANAGEMENT_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/androidmanagement"

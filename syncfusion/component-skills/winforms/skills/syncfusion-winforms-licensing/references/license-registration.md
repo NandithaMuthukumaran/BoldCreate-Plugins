@@ -482,7 +482,7 @@ static void Main()
 ```csharp
 // ❌ DANGEROUS: Hardcoded license key - NEVER DO THIS
 // This exposes your license key in source control and to anyone with code access
-SyncfusionLicenseProvider.RegisterLicense("Mgo+DSMBaFt...");
+SyncfusionLicenseProvider.RegisterLicense("YOUR_LICENSE_KEY");
 ```
 
 **✅ Secure Approaches:**

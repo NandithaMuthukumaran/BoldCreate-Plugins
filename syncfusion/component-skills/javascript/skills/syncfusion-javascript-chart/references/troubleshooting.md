@@ -1058,7 +1058,7 @@ Syncfusion's browser documentation states that Internet Explorer 11 requires an 
 If IE 11 is part of the application's validated support policy, include the required Promise polyfill before EJ2 scripts.
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/es6-promise@4/dist/es6-promise.auto.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/es6-promise@4/dist/es6-promise.auto.min.js" integrity="sha384-BMHKx0/VGjlRtXzV+XV8JpOMXGGlnbJHQkaiKK18nfJtdCholC2z69xw1ynAteJh" crossorigin="anonymous"></script>
 ```
 
 Only load the polyfill version required by the application.

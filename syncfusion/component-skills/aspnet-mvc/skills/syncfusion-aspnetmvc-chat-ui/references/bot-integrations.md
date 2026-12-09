@@ -64,7 +64,7 @@ public class TokenController : Controller
 Include `botframework-directlinejs` from CDN:
 
 ```html
-<script src="https://unpkg.com/botframework-directlinejs/dist/botframework-directline.js"></script>
+<script src="https://unpkg.com/botframework-directlinejs@0.16.0/dist/directline.js" integrity="sha384-RnoDPSdPXrxgfKD/ccqFLcw9npxaL3KHpzWDAUrSOHWpa4xNaaCMi5dZmReSHKC6" crossorigin="anonymous"></script>
 ```
 
 ```razor

@@ -307,7 +307,7 @@ In `~/www/index.html`, add RequireJS at the end of `<body>`:
 
 ```html
 <script type="text/javascript" src="cordova.js"></script>
-<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.5/require.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.5/require.min.js" integrity="sha384-hxmy0cotCVDcwxUPioaFiCsYBruB49o00SQ+o2TynFXfSHC2aPZNkNHv6Iylzgeb" crossorigin="anonymous"></script>
 ```
 
 ### Step 4: Add npm Build Script
@@ -338,7 +338,7 @@ Add Button element to `~/www/index.html`:
 </head>
 <body>
     <button id="normalbtn">Normal</button>
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.5/require.min.js" data-main="js/ej2"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.5/require.min.js" integrity="sha384-hxmy0cotCVDcwxUPioaFiCsYBruB49o00SQ+o2TynFXfSHC2aPZNkNHv6Iylzgeb" crossorigin="anonymous" data-main="js/ej2"></script>
 </body>
 ```
 
@@ -435,10 +435,9 @@ Install Meteor:
 ```bash
 # Windows (using Chocolatey):
 choco install meteor
-
-# macOS/Linux:
-curl https://install.meteor.com/ | sh
 ```
+
+macOS/Linux: follow the official guide at [Meteor install docs](https://docs.meteor.com/about/install.html).
 
 Create a new Meteor project:
 

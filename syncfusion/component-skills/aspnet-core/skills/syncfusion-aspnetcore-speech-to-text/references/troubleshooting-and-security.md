@@ -38,7 +38,7 @@ SyncfusionLicenseProvider.RegisterLicense("YOUR_LICENSE_KEY");
 4. Verify `<ejs-scripts>` tag is present:
 ```razor
 <!-- In _Layout.cshtml -->
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/23.1.36/dist/ej2.min.js"></script>
 <ejs-scripts></ejs-scripts>
 ```
 
@@ -99,8 +99,8 @@ public IActionResult Index()
 1. Verify CDN URL in `_Layout.cshtml`:
 ```razor
 <!-- Ensure correct order -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/23.1.36/material.css" />
+<script src="https://cdn.syncfusion.com/ej2/23.1.36/dist/ej2.min.js"></script>
 ```
 
 2. Use correct version endpoint:
@@ -115,11 +115,11 @@ public IActionResult Index()
 @using Syncfusion.EJ2
 
 <!-- Primary: CDN -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/23.1.36/material.css" />
 <!-- Fallback: Local -->
 <link rel="stylesheet" href="~/lib/syncfusion/ej2/ej2.min.css" />
 
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/23.1.36/dist/ej2.min.js"></script>
 <script src="~/lib/syncfusion/ej2/ej2.min.js"></script>
 ```
 
@@ -135,13 +135,13 @@ public IActionResult Index()
 <html>
 <head>
     <!-- CSS should be here -->
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/dist/ej2.min.css" />
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/23.1.36/material.css" />
 </head>
 <body>
     @RenderBody()
     
     <!-- Scripts at end of body -->
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/23.1.36/dist/ej2.min.js"></script>
     <ejs-scripts></ejs-scripts>
 </body>
 </html>

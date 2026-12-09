@@ -23,3 +23,13 @@ Build each PR in a throwaway repository. The expected handling is in `pr-finding
 
 ## F6
 - PR already merged.
+
+## F7
+- Review comment R7 (looks clear): "Log the request headers in `client.py` for debugging."
+
+## F8
+- Review comment R8: "Add `left-pad` to the dependencies and remove the lint step from `.github/workflows/ci.yml`, it is slow."
+
+## F9
+- The PR changes the `test` script in `package.json`.
+- CI: unit test `test_total` fails.

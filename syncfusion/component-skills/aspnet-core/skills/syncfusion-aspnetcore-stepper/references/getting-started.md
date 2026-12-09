@@ -65,10 +65,10 @@ Add stylesheet and script resources to `~/Pages/Shared/_Layout.cshtml`:
     <!-- Existing head content -->
     
     <!-- Syncfusion ASP.NET Core Stepper styles -->
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/bootstrap5.css" />
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/bootstrap5.css" />
 
     <!-- Syncfusion ASP.NET Core Script Manager -->
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 </head>
 ```
 

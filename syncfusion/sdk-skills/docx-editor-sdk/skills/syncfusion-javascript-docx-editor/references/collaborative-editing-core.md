@@ -27,7 +27,7 @@ DocumentEditor.Inject(CollaborativeEditingHandler);
 <!DOCTYPE html>
 <html>
 <head>
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 </head>
 <body>
     <div id="container" style="height: 590px"></div>
@@ -197,8 +197,8 @@ Full example integrating collaborative editing with SignalR.
 <!DOCTYPE html>
 <html>
 <head>
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2-collaborator.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2-collaborator.min.js"></script>
 </head>
 <body>
     <div id="container" style="height: 590px"></div>

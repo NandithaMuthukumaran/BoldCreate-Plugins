@@ -19,72 +19,72 @@ Generate content, run predictions, and manage models, endpoints, tuning, and eva
       "type": "http",
       "url": "https://aiplatform.googleapis.com/mcp/generate",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
       }
     },
     "agent-platform-predict": {
       "type": "http",
       "url": "https://aiplatform.googleapis.com/mcp/predict",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
       }
     },
     "agent-platform-models": {
       "type": "http",
       "url": "https://aiplatform.googleapis.com/mcp/models",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
       }
     },
     "agent-platform-endpoints": {
       "type": "http",
       "url": "https://aiplatform.googleapis.com/mcp/endpoints",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
       }
     },
     "agent-platform-tuning": {
       "type": "http",
       "url": "https://aiplatform.googleapis.com/mcp/tuning",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
       }
     },
     "agent-platform-evaluation": {
       "type": "http",
       "url": "https://aiplatform.googleapis.com/mcp/evaluation",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
       }
     },
     "agent-platform-prompts": {
       "type": "http",
       "url": "https://aiplatform.googleapis.com/mcp/prompts",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
       }
     },
     "agent-platform-retrieval": {
       "type": "http",
       "url": "https://aiplatform.googleapis.com/mcp/retrieval",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
       }
     },
     "agent-platform-notebook": {
       "type": "http",
       "url": "https://aiplatform.googleapis.com/mcp/notebook",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
       }
     }
   }
@@ -97,8 +97,8 @@ Set these when you install the plugin. Secrets are stored encrypted and sent onl
 
 | Setting | Required | Secret | What to enter |
 | --- | --- | --- | --- |
-| **Client ID** (`CLIENT_ID`) | Yes | No | A Google OAuth client your team created. Every team member signs in under it. |
-| **Client secret** (`CLIENT_SECRET`) | Yes | Yes | The secret for that OAuth client. Stored encrypted. |
+| **Client ID** (`GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID`) | Yes | No | A Google OAuth client your team created. Every team member signs in under it. |
+| **Client secret** (`GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET`) | Yes | Yes | The secret for that OAuth client. Stored encrypted. |
 
 Auth is OAuth. The first time the agent calls a tool, each member signs in to their own account in the browser. Tool calls run with that member's permissions.
 

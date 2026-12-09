@@ -420,7 +420,7 @@ The combined bundle is the simplest getting-started option.
 
 ```html
 <script
-    src="https://cdn.syncfusion.com/ej2/34.1.29/dist/ej2.min.js"></script>
+    src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 Create the gauge through the global namespace:
@@ -451,13 +451,13 @@ For a package-specific global setup, load the required dependencies before the L
 
 ```html
 <script
-    src="https://cdn.syncfusion.com/ej2/34.1.29/ej2-base/dist/global/ej2-base.min.js"></script>
+    src="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/dist/global/ej2-base.min.js"></script>
 
 <script
-    src="https://cdn.syncfusion.com/ej2/34.1.29/ej2-svg-base/dist/global/ej2-svg-base.min.js"></script>
+    src="https://cdn.syncfusion.com/ej2/34.2.2/ej2-svg-base/dist/global/ej2-svg-base.min.js"></script>
 
 <script
-    src="https://cdn.syncfusion.com/ej2/34.1.29/ej2-lineargauge/dist/global/ej2-lineargauge.min.js"></script>
+    src="https://cdn.syncfusion.com/ej2/34.2.2/ej2-lineargauge/dist/global/ej2-lineargauge.min.js"></script>
 ```
 
 Rules:
@@ -3122,7 +3122,7 @@ Avoid an unversioned production dependency:
 
 ```html
 <script
-    src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"
+    src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"
 ></script>
 ```
 
@@ -3138,8 +3138,8 @@ Avoid:
 
 ```html
 <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
-<script src="https://cdn.syncfusion.com/ej2/34.1.29/ej2-base/dist/global/ej2-base.min.js"></script>
-<script src="https://cdn.syncfusion.com/ej2/34.1.29/ej2-lineargauge/dist/global/ej2-lineargauge.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/dist/global/ej2-base.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/ej2-lineargauge/dist/global/ej2-lineargauge.min.js"></script>
 script>
 ```
 

@@ -80,7 +80,7 @@ Add required scripts and stylesheets to your layout file (`_Layout.cshtml`):
     <title>HeatMap Application</title>
     
     <!-- Syncfusion CSS -->
-    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/material.css" />
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" />
 </head>
 <body>
     @RenderBody()
@@ -89,8 +89,8 @@ Add required scripts and stylesheets to your layout file (`_Layout.cshtml`):
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
     <!-- Syncfusion Scripts -->
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
-    <script src="https://cdn.syncfusion.com/ej2/dist/ej2-layouts.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/ej2-layouts/dist/global/ej2-layouts.min.js"></script>
 
     <!-- Scripts -->
     @RenderSection("scripts", required: false)
@@ -140,13 +140,13 @@ For CDN delivery without downloads:
 
 ```html
 <!-- Material Theme CSS -->
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/material.css" />
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" />
 
 <!-- jQuery -->
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
 <!-- Syncfusion HeatMap Script -->
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 ## Creating First HeatMap

@@ -107,7 +107,7 @@ The included Syncfusion license key is invalid.
 1. **Verify key format:**
    - License keys are long Base64 strings
    - Should have no spaces, line breaks, or special characters
-   - Example format: `Mgo+DSMBMAY9C3t2VFhhQlJBfV5AQmBIYVp/TGpJfl96cVxMZVVBJAtUQF1h...`
+   - Example format: `YOUR_LICENSE_KEY`
 
 2. **Check version match:**
    ```xml

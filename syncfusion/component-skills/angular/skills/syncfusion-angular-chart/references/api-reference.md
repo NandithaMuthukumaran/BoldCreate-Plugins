@@ -246,7 +246,7 @@ Developers often don't know:
 | Chart | `[legendSettings]` | `legendSettings` | `LegendSettingsModel` | ✅ Correct | NOT `[legend]` |
 | Chart | `[tooltipRender]` | `tooltipRender` | `EventEmitter` | ✅ Correct | Use `(tooltipRender)=` for events |
 | Chart | `[title]` | `title` | `string` | ✅ Correct | Simple string, not an object |
-| Axis | `[primary​XAxis]` | `primaryXAxis` | `AxisModel` | ✅ Correct | Singular "Axis" not "Axes" |
+| Axis | `[primaryXAxis]` | `primaryXAxis` | `AxisModel` | ✅ Correct | Singular "Axis" not "Axes" |
 | Series | `[marker]` | `marker` | `MarkerSettingsModel` | ✅ Correct | On `<e-series>`, not on `<ejs-chart>` |
 
 **API Property Naming Conventions:**

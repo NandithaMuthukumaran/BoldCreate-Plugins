@@ -66,12 +66,12 @@ const themes = ref(['material', 'bootstrap5', 'fluent', 'tailwind']);
 const loadTheme = (theme) => {
   const link = document.createElement('link');
   link.rel = 'stylesheet';
-  link.href = `https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base/styles/${theme}.css`;
+  link.href = `https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/${theme}.css`;
   document.head.appendChild(link);
 
   const navLink = document.createElement('link');
   navLink.rel = 'stylesheet';
-  navLink.href = `https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations/styles/${theme}.css`;
+  navLink.href = `https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/styles/${theme}.css`;
   document.head.appendChild(navLink);
 };
 

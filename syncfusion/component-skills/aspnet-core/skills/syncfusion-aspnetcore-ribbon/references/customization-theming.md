@@ -28,7 +28,7 @@ In `_Layout.cshtml`, add theme CSS:
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2@24.2.3/fluent.css">
 
 <!-- Script -->
-<script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2@24.2.3/dist/ej2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2@24.2.3/dist/ej2.min.js" integrity="sha384-bJ7Q8mflKmnRFAJ4xRzaA4KpoaxW8moQvFTtbnR0EUSDChVnKf6IQu71DiHjvTNA" crossorigin="anonymous"></script>
 ```
 
 ## Theme Switching

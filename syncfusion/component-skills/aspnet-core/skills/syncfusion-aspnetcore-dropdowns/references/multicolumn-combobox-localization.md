@@ -21,8 +21,8 @@
 
 <html lang="@ViewBag.Culture">
 <head>
-    <!-- Localized CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-locales@latest/es.js" />
+    <link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/33.1.44/material.css" />
+    <script src="https://cdn.syncfusion.com/ej2/33.1.44/dist/ej2.min.js"></script>
 </head>
 <body>
     <ejs-multicolumncombobox id="combo"
@@ -36,7 +36,12 @@
         </e-multicolumncombobox-columns>
     </ejs-multicolumncombobox>
     
-    <script src="https://cdn.jsdelivr.net/npm/ej2-locales@latest/es.js"></script>
+    <script>
+        // Inline strings replace a separate locale file; add the keys your component needs
+        ej.base.L10n.load({
+            "es": { "multicolumncombobox": { "noRecordsTemplate": "No se encontraron registros" } }
+        });
+    </script>
 </body>
 </html>
 ```
@@ -79,14 +84,15 @@ public IActionResult Index()
 
 ```cshtml
 <head>
-    <!-- English (default) -->
-    <script src="https://cdn.jsdelivr.net/npm/ej2-locales@latest/en.js"></script>
-    <!-- Spanish -->
-    <script src="https://cdn.jsdelivr.net/npm/ej2-locales@latest/es.js"></script>
-    <!-- French -->
-    <script src="https://cdn.jsdelivr.net/npm/ej2-locales@latest/fr.js"></script>
-    <!-- German -->
-    <script src="https://cdn.jsdelivr.net/npm/ej2-locales@latest/de.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/33.1.44/dist/ej2.min.js"></script>
+    <script>
+        // English is built in; load the other languages inline
+        ej.base.L10n.load({
+            "es": { "multicolumncombobox": { "noRecordsTemplate": "No se encontraron registros" } },
+            "fr": { "multicolumncombobox": { "noRecordsTemplate": "Aucun enregistrement trouvé" } },
+            "de": { "multicolumncombobox": { "noRecordsTemplate": "Keine Datensätze gefunden" } }
+        });
+    </script>
 </head>
 
 <body>
@@ -212,8 +218,7 @@ public IActionResult GetLocale(string lang)
 ```cshtml
 <html dir="rtl" lang="ar">
 <head>
-    <!-- RTL CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-rtl@latest/ej2-rtl.css" />
+    <!-- RTL is applied by enableRtl="true" on the component; no separate stylesheet is needed -->
 </head>
 <body>
     <ejs-multicolumncombobox id="combo"

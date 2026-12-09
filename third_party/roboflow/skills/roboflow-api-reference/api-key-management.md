@@ -6,7 +6,7 @@ Base URLs:
 - Production: `https://api.roboflow.com`
 - Staging: `https://api.roboflow.one`
 
-**Auth for management endpoints:** pass the API key via `?api_key=` query parameter or `Authorization: Bearer` header. The workspace publishable key (`rf_<workspaceId>`) is NOT accepted — you must use a private API key (or a scoped key that includes `api-key:read` / `api-key:create` / etc.).
+**Auth for management endpoints:** pass the API key in the `Authorization: Bearer` header (the `?api_key=` query parameter also works, but puts the key in shell history and logs; do not use it). The workspace publishable key (`rf_<workspaceId>`) is NOT accepted — you must use a private API key (or a scoped key that includes `api-key:read` / `api-key:create` / etc.).
 
 Keys are addressed by their non-secret `keyId` field. Secret key values are **never returned** by any list or get endpoint — they are shown exactly once, in the response from the create endpoint (or from the roll endpoint, which mints a replacement).
 
@@ -36,7 +36,8 @@ Query params: `includeDisabled` (bool), `includeFolders` (bool)
 Returns all non-secret key metadata for the workspace. The secret value is never included.
 
 ```bash
-curl "https://api.roboflow.com/my-workspace/api-keys?api_key=KEY"
+curl "https://api.roboflow.com/my-workspace/api-keys" \
+  -H "Authorization: Bearer $ROBOFLOW_API_KEY"
 ```
 
 Response:
@@ -71,7 +72,8 @@ GET /:workspace/api-keys/:keyId
 ```
 
 ```bash
-curl "https://api.roboflow.com/my-workspace/api-keys/abc123?api_key=KEY"
+curl "https://api.roboflow.com/my-workspace/api-keys/abc123" \
+  -H "Authorization: Bearer $ROBOFLOW_API_KEY"
 ```
 
 Response: `{ "apiKey": { ...same fields as above... } }`
@@ -97,7 +99,8 @@ GET /:workspace/api-keys/publishable
 ```
 
 ```bash
-curl "https://api.roboflow.com/my-workspace/api-keys/publishable?api_key=KEY"
+curl "https://api.roboflow.com/my-workspace/api-keys/publishable" \
+  -H "Authorization: Bearer $ROBOFLOW_API_KEY"
 ```
 
 Response: `{ "publishableKey": "rf_myworkspaceid" }`
@@ -126,12 +129,13 @@ Body fields (all optional):
 
 **Scopes are stored as explicit leaves.** A section name (e.g. `model`) or a `role:<name>` preset is expanded to its current leaf scopes at create time, so a key never auto-gains an ability added to that group later — request the new scope explicitly when you need it.
 
-**Agents: scope to least privilege.** When you create a key on a workspace that has **Advanced API Keys**, you should pass an explicit `scopes` array covering only the abilities the key actually needs (e.g. `["image:create"]` for an upload-only key) rather than a full-access key. If the workspace does **not** have Advanced API Keys, only full-access keys can be created — tell the user that scoped, least-privilege keys are available on the **Enterprise** plan.
+**Agents: ask first, then scope to least privilege.** Creating, rolling, disabling or deleting a key changes the user's credentials: describe the change and get the user's confirmation before calling these endpoints. When you create a key on a workspace that has **Advanced API Keys**, you should pass an explicit `scopes` array covering only the abilities the key actually needs (e.g. `["image:create"]` for an upload-only key) rather than a full-access key. If the workspace does **not** have Advanced API Keys, only full-access keys can be created — tell the user that scoped, least-privilege keys are available on the **Enterprise** plan.
 
 **A workspace-wide key** (no `folderIds`) requires the caller to have access to **all** folders in the workspace; otherwise scope the key to specific `folderIds` you can access.
 
 ```bash
-curl -X POST "https://api.roboflow.com/my-workspace/api-keys?api_key=KEY" \
+curl -X POST "https://api.roboflow.com/my-workspace/api-keys" \
+  -H "Authorization: Bearer $ROBOFLOW_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"name": "read-only ingest", "scopes": ["image:read"]}'
 ```
@@ -180,7 +184,8 @@ Body fields (all optional — send only the fields you want to change):
 Sending `scopes` (including `[]` or `null`), `customMetadata`, or `disabled` requires the **Advanced API Keys** plan feature.
 
 ```bash
-curl -X PATCH "https://api.roboflow.com/my-workspace/api-keys/abc123?api_key=KEY" \
+curl -X PATCH "https://api.roboflow.com/my-workspace/api-keys/abc123" \
+  -H "Authorization: Bearer $ROBOFLOW_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"name": "renamed key", "disabled": true}'
 ```
@@ -196,7 +201,8 @@ DELETE /:workspace/api-keys/:keyId
 ```
 
 ```bash
-curl -X DELETE "https://api.roboflow.com/my-workspace/api-keys/abc123?api_key=KEY"
+curl -X DELETE "https://api.roboflow.com/my-workspace/api-keys/abc123" \
+  -H "Authorization: Bearer $ROBOFLOW_API_KEY"
 ```
 
 Response: `{ "status": "revoked", "keyId": "abc123" }`
@@ -212,7 +218,8 @@ POST /:workspace/api-keys/:keyId/roll
 ```
 
 ```bash
-curl -X POST "https://api.roboflow.com/my-workspace/api-keys/abc123/roll?api_key=KEY"
+curl -X POST "https://api.roboflow.com/my-workspace/api-keys/abc123/roll" \
+  -H "Authorization: Bearer $ROBOFLOW_API_KEY"
 ```
 
 Response: `{ "keyId": "def456", "key": "<new secret, shown once>", "name": "...", "scopes": null, "folderIds": [], "protected": false, "disabled": false, "revokedKeyId": "abc123" }`

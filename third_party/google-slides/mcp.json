@@ -4,8 +4,8 @@
       "type": "http",
       "url": "https://slidesmcp.googleapis.com/mcp/v1",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_SLIDES_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_SLIDES_CLIENT_SECRET}"
       }
     }
   }

@@ -106,13 +106,13 @@ Syncfusion provides pre-built themes that define colors, fonts, spacing, and ani
 
 | Theme | CDN Link | Best For |
 |-------|----------|----------|
-| Material | `ej2-base@latest/styles/material.css` | Modern, Material Design |
-| Bootstrap 5 | `ej2-base@latest/styles/bootstrap5.css` | Bootstrap 5 projects |
-| Tailwind | `ej2-base@latest/styles/tailwind.css` | Tailwind CSS projects |
-| Fluent | `ej2-base@latest/styles/fluent.css` | Microsoft Fluent Design |
-| Fabric | `ej2-base@latest/styles/fabric.css` | Microsoft Office style |
-| Bootstrap | `ej2-base@latest/styles/bootstrap.css` | Bootstrap 3 projects |
-| High Contrast | `ej2-base@latest/styles/highcontrast.css` | Accessibility |
+| Material | `ej2/33.1.44/material.css` | Modern, Material Design |
+| Bootstrap 5 | `ej2/33.1.44/bootstrap5.css` | Bootstrap 5 projects |
+| Tailwind | `ej2/33.1.44/tailwind.css` | Tailwind CSS projects |
+| Fluent | `ej2/33.1.44/fluent.css` | Microsoft Fluent Design |
+| Fabric | `ej2/33.1.44/fabric.css` | Microsoft Office style |
+| Bootstrap | `ej2/33.1.44/bootstrap.css` | Bootstrap 3 projects |
+| High Contrast | `ej2/33.1.44/highcontrast.css` | Accessibility |
 
 ### Importing a Theme
 
@@ -121,10 +121,10 @@ Syncfusion provides pre-built themes that define colors, fonts, spacing, and ani
 ```html
 <head>
     <!-- Base theme -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/material.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/material.css" />
     
     <!-- Component-specific styles -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/styles/material.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/styles/material.css" />
 </head>
 ```
 
@@ -132,8 +132,8 @@ Syncfusion provides pre-built themes that define colors, fonts, spacing, and ani
 
 ```html
 <!-- For Bootstrap 5 projects -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/bootstrap5.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/styles/bootstrap5.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/bootstrap5.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/styles/bootstrap5.css" />
 ```
 
 ### Switching Themes Dynamically
@@ -153,18 +153,18 @@ Load different theme files based on user preference:
 <script>
     function switchTheme(themeName) {
         // Remove existing theme links
-        const existingLinks = document.querySelectorAll('link[rel="stylesheet"][href*="styles/"]');
+        const existingLinks = document.querySelectorAll('link[rel="stylesheet"][href*="cdn.syncfusion.com/ej2/"]');
         existingLinks.forEach(link => link.remove());
         
         // Add new theme links
         const baseLink = document.createElement('link');
         baseLink.rel = 'stylesheet';
-        baseLink.href = `https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/${themeName}.css`;
+        baseLink.href = `https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/${themeName}.css`;
         document.head.appendChild(baseLink);
         
         const navLink = document.createElement('link');
         navLink.rel = 'stylesheet';
-        navLink.href = `https://cdn.jsdelivr.net/npm/ej2-navigations@latest/styles/${themeName}.css`;
+        navLink.href = `https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/styles/${themeName}.css`;
         document.head.appendChild(navLink);
     }
 </script>

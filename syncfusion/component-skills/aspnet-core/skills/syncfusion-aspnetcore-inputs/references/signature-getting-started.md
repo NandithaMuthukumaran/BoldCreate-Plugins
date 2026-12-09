@@ -35,16 +35,16 @@ Install-Package Syncfusion.EJ2.AspNetCore.Inputs
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
 
     <!-- Syncfusion CSS -->
-    <link href="https://cdn.syncfusion.com/ej2/latest/bootstrap.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.2.2/bootstrap.css" rel="stylesheet" />
 </head>
 <body>
     @RenderBody()
 
     <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
 
     <!-- Syncfusion JS -->
-    <script src="https://cdn.syncfusion.com/ej2/latest/dist/ej2.min.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 </body>
 </html>
 ```

@@ -263,7 +263,7 @@ fetchOrders().then(orders => console.log(orders));
 ### Vanilla JavaScript (Browser)
 
 ```html
-<script src="cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<script src="cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 <script>
   const dataManager = new ej2.data.DataManager({
     url: 'api.example.com/orders',

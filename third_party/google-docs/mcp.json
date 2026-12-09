@@ -4,8 +4,8 @@
       "type": "http",
       "url": "https://docsmcp.googleapis.com/mcp/v1",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_DOCS_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_DOCS_CLIENT_SECRET}"
       }
     }
   }

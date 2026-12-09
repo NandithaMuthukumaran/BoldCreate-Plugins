@@ -21,8 +21,8 @@ Search, read, and create files in Google Drive.
       "type": "http",
       "url": "https://drivemcp.googleapis.com/mcp/v1",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_DRIVE_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_DRIVE_CLIENT_SECRET}"
       }
     }
   }
@@ -35,8 +35,8 @@ Set these when you install the plugin. Secrets are stored encrypted and sent onl
 
 | Setting | Required | Secret | What to enter |
 | --- | --- | --- | --- |
-| **Client ID** (`CLIENT_ID`) | Yes | No | A Google OAuth client your team created. Every team member signs in under it. |
-| **Client secret** (`CLIENT_SECRET`) | Yes | Yes | The secret for that OAuth client. Stored encrypted. |
+| **Client ID** (`GOOGLE_DRIVE_CLIENT_ID`) | Yes | No | A Google OAuth client your team created. Every team member signs in under it. |
+| **Client secret** (`GOOGLE_DRIVE_CLIENT_SECRET`) | Yes | Yes | The secret for that OAuth client. Stored encrypted. |
 
 Auth is OAuth. The first time the agent calls a tool, each member signs in to their own account in the browser. Tool calls run with that member's permissions.
 

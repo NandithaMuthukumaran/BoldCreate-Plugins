@@ -9,7 +9,7 @@ disable-model-invocation: true
 
 Classify the request, show the path in one line, let the user change it, then hand off to the first skill of that path.
 
-Most kit skills start only when the user runs them, so the host may refuse to start one for you. Then read `SKILL.md` in the `<name>` folder next to this skill's folder (`../<name>/SKILL.md` from this file) and follow it; do not search for the file. In Claude Code, the session-start message also prints the kit's skills folder as an absolute path. This applies to every skill this one starts, `setup` included. Running `bc-start` is the user's request to run the skills on the chosen path.
+Most kit skills start only when the user runs them, so the host may refuse to start one for you. Then read `SKILL.md` in the `<name>` folder next to this skill's folder (`../<name>/SKILL.md` from this file) and follow it; do not search for the file. In Claude Code, the session-start message also prints the kit's skills folder as an absolute path. This applies to every skill this one starts, `setup` included. The user's confirmation of the path covers running the skills on it; it does not cover pushing code or opening a pull request, which `ship` asks for separately.
 
 ## Steps
 
@@ -42,6 +42,8 @@ Most kit skills start only when the user runs them, so the host may refuse to st
    Path: <name> (<reason>). <skill> → <skill> → ... Reply "go", or name another path.
    ```
 
+   Add that `ship` will ask before the first push and before opening the pull request.
+
    For a new application, name the lane and its counts in the reason, for example `New application, small lane (4 must features, one user group)`, so the user can correct it.
    On the Bug path, do not name a suspected cause or a line of code, here or anywhere before `debug` runs. `debug` must reach the cause from a failing check.
 
@@ -66,7 +68,7 @@ Most kit skills start only when the user runs them, so the host may refuse to st
 
    Done when the first skill has started.
 
-5. **Continue the path.** When a skill returns without handing off, start the next skill on the confirmed path, until `ship` has run. Do not end a turn just to say which skill comes next. Stop only where a skill asks the user a question, waits for an approval, or returns `NOT VERIFIED`, `INCONCLUSIVE` or findings the user must decide. Done when `ship` reports or the user stops the work.
+5. **Continue the path.** When a skill returns without handing off, start the next skill on the confirmed path, until `ship` has run. Do not end a turn just to say which skill comes next. Stop only where a skill asks the user a question, waits for an approval, returns `NOT VERIFIED`, `INCONCLUSIVE` or findings the user must decide, or reaches `ship`'s push gate or PR gate; the path confirmation is never the yes for those. Done when `ship` reports or the user stops the work.
 
 ## Which skill when
 

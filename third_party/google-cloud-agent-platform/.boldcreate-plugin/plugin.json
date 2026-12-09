@@ -2,7 +2,7 @@
   "$schema": "../../../schemas/boldcreate-plugin.schema.json",
   "name": "google-cloud-agent-platform",
   "displayName": "Gemini Enterprise Agent Platform (Vertex AI)",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Generate content, run predictions, and manage models, endpoints, tuning, and evaluation on Vertex AI.",
   "author": {
     "name": "Syncfusion"
@@ -29,13 +29,13 @@
   },
   "supportedByGateway": true,
   "variables": {
-    "CLIENT_ID": {
+    "GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID": {
       "title": "Client ID",
       "description": "A Google OAuth client your team created. Every team member signs in under it.",
       "required": true,
       "secret": false
     },
-    "CLIENT_SECRET": {
+    "GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET": {
       "title": "Client secret",
       "description": "The secret for that OAuth client. Stored encrypted.",
       "required": true,
@@ -52,8 +52,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+            "clientSecret": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/cloud-platform"
@@ -68,8 +68,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+            "clientSecret": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/cloud-platform"
@@ -84,8 +84,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+            "clientSecret": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/cloud-platform"
@@ -100,8 +100,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+            "clientSecret": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/cloud-platform"
@@ -116,8 +116,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+            "clientSecret": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/cloud-platform"
@@ -132,8 +132,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+            "clientSecret": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/cloud-platform"
@@ -148,8 +148,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+            "clientSecret": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/cloud-platform"
@@ -164,8 +164,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+            "clientSecret": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/cloud-platform"
@@ -180,8 +180,8 @@
           "type": "oauth",
           "alternatives": [],
           "oauthClient": {
-            "clientId": "${CLIENT_ID}",
-            "clientSecret": "${CLIENT_SECRET}"
+            "clientId": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_ID}",
+            "clientSecret": "${GOOGLE_CLOUD_AGENT_PLATFORM_CLIENT_SECRET}"
           },
           "scopes": [
             "https://www.googleapis.com/auth/cloud-platform"

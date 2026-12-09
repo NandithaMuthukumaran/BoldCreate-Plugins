@@ -1,11 +1,22 @@
 {
   "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e 'let s = \"\"; process.stdin.setEncoding(\"utf8\"); process.stdin.on(\"data\", (d) => (s += d)).on(\"end\", () => { let j; try { j = JSON.parse(s); } catch (e) { process.exit(0); } const R = new Set([\"doc-reviewer\", \"spec-reviewer\", \"security-reviewer\", \"standards-reviewer\"]); const a = j && typeof j.agent_type === \"string\" ? j.agent_type.replace(/^sdlc-toolkit:/, \"\") : \"\"; if (!R.has(a)) process.exit(0); let c = \"\"; try { c = j.tool_input.command; if (typeof c !== \"string\" || !ok(c)) throw 0; process.exit(0); } catch (e) { process.stderr.write(\"readonly reviewer: only one read-only git command (diff, log, show, merge-base, rev-parse, ls-files, blame) is allowed per call: \" + String(c).slice(0, 200) + \"\\n\"); process.exit(2); } function ok(c) { if (/[;&|<>`$()*?[\\]{}\\\\\\r\\n]/.test(c)) return false; const t = []; let w = null, q = null; for (const ch of c.trim()) { if (q) { if (ch === q) q = null; else w += ch; } else if (ch === \"\\\"\" || ch === String.fromCharCode(39)) { q = ch; w = w ?? \"\"; } else if (/\\s/.test(ch)) { if (w !== null) { t.push(w); w = null; } } else w = (w ?? \"\") + ch; } if (q) return false; if (w !== null) t.push(w); if (t[0] !== \"git\") return false; let i = 1; for (;;) { if (t[i] === \"--no-pager\") i++; else if (t[i] === \"-C\") { if (t[i + 1] === undefined) return false; i += 2; } else if (/^-C./.test(t[i] ?? \"\")) i++; else break; } if (![\"diff\", \"log\", \"show\", \"merge-base\", \"rev-parse\", \"ls-files\", \"blame\"].includes(t[i])) return false; const F = [\"--output\", \"--ext-diff\", \"--textconv\", \"--config-env\", \"--exec-path\"]; for (const x of t.slice(i + 1)) { if (!x.startsWith(\"--\")) continue; const n = x.split(\"=\")[0]; if (n === \"--text\") continue; if (F.some((f) => n.startsWith(f) || (n.length >= 4 && f.startsWith(n)))) return false; } return true; } });'"
+          }
+        ]
+      }
+    ],
     "SessionStart": [
       {
         "hooks": [
           {
             "type": "command",
-            "command": "printf '%s\\n' '# SDLC Toolkit rules' '' '- Follow `.boldcreate/principles.md` when it exists, and check each change against it before calling it finished. If a request or existing code conflicts with a principle, name both and ask the user first.' '- Call work done, fixed or passing only after the build and test commands in `.boldcreate/project.yml` pass in this session. Otherwise show your evidence and name the checks not run.' '- Never write keys, tokens, passwords or connection strings into code, tests, logs, commits or docs; read them from the environment or a secret store. Mask secrets in output. If you find a committed secret, stop and tell the user.' '- To run a kit skill the host will not start, read `../<name>/SKILL.md` from the folder of the kit skill you are running, and follow it.'; if [ -n \"$CLAUDE_PLUGIN_ROOT\" ]; then printf '\\nKit skills: %s/skills\\n' \"$CLAUDE_PLUGIN_ROOT\"; fi"
+            "command": "printf '%s\\n' '# SDLC Toolkit rules' '' '- Follow `.boldcreate/principles.md` when it exists, and check each change against it before calling it finished. If a request or existing code conflicts with a principle, name both and ask the user first.' '- Call work done, fixed or passing only after the build and test commands in `.boldcreate/project.yml`, once user-confirmed, pass in this session. Otherwise show your evidence and name the checks not run.' '- Never write keys, tokens, passwords or connection strings into code, tests, logs, commits or docs; read them from the environment or a secret store. Mask secrets in output. If you find a committed secret, stop and tell the user.' '- To run a kit skill the host will not start, read `../<name>/SKILL.md` from the folder of the kit skill you are running, and follow it.'; if [ -n \"$CLAUDE_PLUGIN_ROOT\" ]; then printf '\\nKit skills: %s/skills\\n' \"$CLAUDE_PLUGIN_ROOT\"; fi"
           }
         ]
       }

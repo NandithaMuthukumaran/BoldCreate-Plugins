@@ -64,9 +64,11 @@ Syncfusion.Licensing.SyncfusionLicenseProvider.RegisterLicense("YOUR-LICENSE-KEY
 Add the Syncfusion CSS theme to your `_Layout.cshtml` or master page inside the `<head>` section:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/material.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/styles/material.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/material.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/styles/material.css" />
 ```
+
+Use the version that matches your installed `Syncfusion.EJ2.AspNet.Core` NuGet package.
 
 Available themes: `material`, `bootstrap`, `bootstrap4`, `bootstrap5`, `fabric`, `highcontrast`, `tailwind`, `fluent`
 
@@ -75,14 +77,14 @@ Available themes: `material`, `bootstrap`, `bootstrap4`, `bootstrap5`, `fabric`,
 Add the following script references before the closing `</body>` tag:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/ej2-base@latest/dist/ej2-base.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/dist/ej2-navigations.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/dist/ej2-base.min.js" integrity="sha384-MpSe4DZK1za+yR27hXwlJgKp0Yhean04LzpdpsaLFgG34uusxT3S3B+Va4ulWjlA" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/dist/ej2-navigations.min.js" integrity="sha384-wXuu85lmE2ffCVYqVsKe3IbivEuJBlWExM7sYsh1aWD058VbGTxjXdvcsdorbLiE" crossorigin="anonymous"></script>
 ```
 
 Or use a single combined script:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/ej2-bundle@latest/dist/ej2-bundle.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 ## Basic Menu Setup
@@ -323,12 +325,12 @@ Syncfusion provides multiple pre-built themes for consistency:
 
 ```html
 <!-- Theme CSS -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/material.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/styles/material.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/material.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/styles/material.css" />
 
 <!-- Essential JS Scripts -->
-<script src="https://cdn.jsdelivr.net/npm/ej2-base@latest/dist/ej2-base.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/ej2-navigations@latest/dist/ej2-navigations.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/dist/ej2-base.min.js" integrity="sha384-MpSe4DZK1za+yR27hXwlJgKp0Yhean04LzpdpsaLFgG34uusxT3S3B+Va4ulWjlA" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-navigations@34.2.2/dist/ej2-navigations.min.js" integrity="sha384-wXuu85lmE2ffCVYqVsKe3IbivEuJBlWExM7sYsh1aWD058VbGTxjXdvcsdorbLiE" crossorigin="anonymous"></script>
 ```
 
 **Option 2: Local NuGet Styles (if installed locally)**

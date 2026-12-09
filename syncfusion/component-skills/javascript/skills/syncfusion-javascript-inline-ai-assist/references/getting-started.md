@@ -154,7 +154,7 @@ document.getElementById('summarizeBtn').addEventListener('click', function() {
         <div id="inlineAssist"></div>
     </div>
     
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/systemjs/0.19.38/system.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/systemjs/0.19.38/system.js" integrity="sha384-zM2pkDN3qZktjCIi7uFkJB3NUizuV1Znkh5SEHONf5agXMNvD7fYV3N2jGPlB9cs" crossorigin="anonymous"></script>
     <script src="app.js"></script>
 </body>
 </html>

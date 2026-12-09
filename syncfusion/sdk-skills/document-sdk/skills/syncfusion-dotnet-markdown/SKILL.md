@@ -22,7 +22,7 @@ This skill supports two operational modes — generating C# code for the user's 
 
 ## Prerequisites
 
-- .NET SDK 8+ and `dotnet-script`: `dotnet tool install -g dotnet-script`
+- .NET SDK 8+ and `dotnet-script` (Mode 2): check `dotnet script --version` first and use any version already installed. If it is missing, ask the user before installing it globally; if they decline or the install fails, offer Mode 1 instead. Install command: `dotnet tool install -g dotnet-script --version 2.0.1`
 - Syncfusion License: https://www.syncfusion.com/products/communitylicense
 
 ## Quick Start Examples
@@ -78,8 +78,8 @@ Use this mode only when the user explicitly requests execution, file generation,
 #### Step 1 — Create Temp CSX Script
 
 - Start with `references/template.csx` as the base
-- Create at: `{skill-root}/syncfusion-dotnet-markdown/scripts/temp-{uniqueId}.csx` (e.g., `skill-root` = `.codestudio/skills`)
-- Use random GUID for unique filename (e.g., `temp-a3f7b2c1.csx`); never create in workspace root
+- Create at: `<workspace>/.syncfusion-tmp/<uniqueId>/script.csx`, where `<workspace>` is the workspace root
+- Use a new random `<uniqueId>` (e.g., `a3f7b2c1`) for every run
 
 #### Step 2 — Build Script from Reference Files
 
@@ -89,12 +89,12 @@ Use this mode only when the user explicitly requests execution, file generation,
 
 #### Step 3 — Execute Script
 
-- Run: `dotnet script {skill-root}/syncfusion-dotnet-markdown/scripts/temp-{uniqueId}.csx`
+- Run from the workspace root (so `output/` and `SyncfusionLicense.txt` resolve there): `dotnet script "<workspace>/.syncfusion-tmp/<uniqueId>/script.csx"`
 - Verify successful execution and capture any errors
 
 #### Step 4 — Clean Up and Report
 
-- Delete the temp `.csx` file after execution
+- Delete `<workspace>/.syncfusion-tmp/<uniqueId>/` after every run, whether it succeeded or failed, and delete `<workspace>/.syncfusion-tmp/` too if it is left empty
 - Report SUCCESS/ERROR with output file path(s) and any error messages with fixes
 
 ---
@@ -124,6 +124,6 @@ All templates and snippets are in the `references/` folder:
 ## Rules
 
 - Output files go in `./output/` directory
-- Temp `.csx` scripts must be created inside `{skill-root}/syncfusion-dotnet-markdown/scripts/` — never in the workspace root or customer `scripts/` folder
+- Temp `.csx` scripts go only in `<workspace>/.syncfusion-tmp/<uniqueId>/`; never in the skill folder, the workspace root or the customer `scripts/` folder. If that folder cannot be created, report the error and stop; there is no fallback location
 - Never use Python libraries (e.g., python-markdown)
 - Never leave temp `.csx` files after execution

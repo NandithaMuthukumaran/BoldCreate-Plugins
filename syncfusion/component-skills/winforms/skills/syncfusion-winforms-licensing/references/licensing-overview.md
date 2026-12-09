@@ -128,7 +128,7 @@ Key characteristics:
 License keys are long alphanumeric strings that look like this:
 
 ```
-Mgo+DSMBaFt/QHRqVVhkVFpFdEBBXHxAd1p/VWJYdVt5flBPcDwsT3RfQF5jS39TdkNnWHxedXRTRA==
+YOUR_LICENSE_KEY
 ```
 
 The license key:

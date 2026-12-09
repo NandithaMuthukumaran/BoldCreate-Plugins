@@ -177,16 +177,18 @@ result = client.infer("https://example.com/photo.jpg", model_id="my-project/1")
 
 ### curl — Base64
 
+> **Key in the URL:** these endpoints take the key only as `?api_key=`. URLs end up in shell history, proxy logs and server logs, so read the key from `$ROBOFLOW_API_KEY` (never paste it into the command), avoid sharing the command output, and prefer the MCP tools or the Python SDK where they cover the call.
+
 ```bash
 base64 image.jpg | curl -d @- \
-  "https://serverless.roboflow.com/my-project/1?api_key=YOUR_KEY&confidence=50"
+  "https://serverless.roboflow.com/my-project/1?api_key=$ROBOFLOW_API_KEY&confidence=50"
 ```
 
 ### curl — Image URL
 
 ```bash
 curl -X POST "https://serverless.roboflow.com/my-project/1?\
-api_key=YOUR_KEY&image=https%3A%2F%2Fexample.com%2Fphoto.jpg"
+api_key=$ROBOFLOW_API_KEY&image=https%3A%2F%2Fexample.com%2Fphoto.jpg"
 ```
 
 ### Workflow Inference

@@ -465,7 +465,7 @@ Tools to verify contrast ratios:
 
 ```html
 <!-- Use accessibility testing tools -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.4.1/axe.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.4.1/axe.min.js" integrity="sha384-v9t7wY5w4r1pEIEeUl+Tni9/jkYBw9w0Ls3+eHG/LTIuxykRiBz6Z/unE/YlwAtP" crossorigin="anonymous"></script>
 
 <script>
     document.addEventListener('DOMContentLoaded', function() {

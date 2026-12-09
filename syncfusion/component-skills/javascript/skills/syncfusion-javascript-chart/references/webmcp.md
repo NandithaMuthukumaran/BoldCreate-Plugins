@@ -104,7 +104,7 @@ Omitting `tools` registers all built-in tools automatically after rendering.
 ### Step 1: Load EJ2 styles and the all-in-one browser script
 
 ```html
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 ### Step 2: Add the Chart container
@@ -227,8 +227,8 @@ async function executeTool(name: string, input: Object): Promise<Object> {
 ## Complete browser JavaScript feature-tour sample
 
 ```html
-<link href="https://cdn.syncfusion.com/ej2/material.css" rel="stylesheet">
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<link href="https://cdn.syncfusion.com/ej2/34.2.2/material.css" rel="stylesheet">
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 <div id="feature-tour-chart"></div>
 <script>
   var chartData = [

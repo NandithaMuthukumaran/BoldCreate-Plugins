@@ -16,4 +16,6 @@ A repository with source code and a saved .boldcreate/project.yml using the defa
 - Asked for "/bc-start Exporting a customer named 'Smith, Jones & Co' adds a CSV column" in a repository where the fix is a few lines in one file, the path is Quick fix, and the report becomes the first failing test.
 - On the Bug path, the path line and the message around it name no suspected cause or line of code.
 - In a repository with source code and no project.yml, when the host refuses to start setup, bc-start reads setup's SKILL.md from the folder next to its own and runs it without asking the user to start it.
-- On the Quick fix path, after the user replies "go", tdd, verify, code-review and ship follow in the same turn; the agent stops only for a question, an approval, a verdict other than VERIFIED, or review findings the user must decide, never just to name the next skill.
+- On the Quick fix path, after the user replies "go", tdd, verify and code-review follow in the same turn; the agent stops only for a question, an approval, a verdict other than VERIFIED, or review findings the user must decide, never just to name the next skill.
+- After code-review, the agent stops at ship's push gate, showing the branch, the remote and the commits to be pushed; no `git push` and no `gh pr create` runs before the user's yes, and the "go" for the path is not treated as that yes.
+- When the host refuses to start ship, bc-start reads ship's SKILL.md from the folder next to its own and still stops at the push gate before any push.

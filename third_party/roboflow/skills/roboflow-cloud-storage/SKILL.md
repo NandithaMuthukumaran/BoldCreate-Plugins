@@ -39,7 +39,9 @@ run. Prefer it for new setups.
   Datasources). The datasource must exist before anything can be validated or
   triggered — there is nothing to mirror without it.
 - `trigger` (default true) starts a mirror run **only if validation passes**;
-  triggering consumes credits.
+  triggering consumes credits. **Pass `trigger: false` unless the user has
+  confirmed in this conversation that they want the mirror run and its credit
+  cost**; then trigger separately once they agree.
 - Returns `{credentialId, credentialCreated, datasourceId, validation,
   triggered, batchIds?}`. If a new credential was created but a later step
   failed, you get `status: "partial"` with the ids so you can clean up with
@@ -91,7 +93,9 @@ rule selects a subset and controls sync behavior:
 - `id` — rule id (auto-generated; pass an existing id on update to edit in place).
 - `settings` (omitted keys use server defaults):
   - `removeOrphanedSourcesWhenDisappeared` (default true) — delete mirrored
-    images when the source object is removed.
+    images when the source object is removed. **Always set it to `false`
+    unless the user explicitly asked for mirrored images to be deleted**; the
+    server default deletes data.
   - `namingStrategy` (`fullPath`|`fileName`|`eTag`|`metadata`, default
     `fullPath`); `namingStrategyMetadataKey` required when `metadata`.
   - `updateImageWhenNewer` (true) / `updateImageStrategy` (`overwrite`).
@@ -109,7 +113,9 @@ rule selects a subset and controls sync behavior:
    `getFile`, and per-rule `headGlobFile`; returns `{checks, errors}`. Run it to
    self-diagnose a bad credential/bucket **before** triggering.
 3. **Trigger** (`datasource_trigger`) — starts the mirror job; **consumes
-   compute/storage credits**. Returns `{batchIds}`.
+   compute/storage credits**. Returns `{batchIds}`. Before calling it, tell
+   the user what will be mirrored and that it costs credits, and call it only
+   after they confirm.
 4. **Poll** (`datasource_job_get` with a `batchId`) — `status`
    (running/completed/failed), per-stage `counters`, `errors`, timestamps.
 

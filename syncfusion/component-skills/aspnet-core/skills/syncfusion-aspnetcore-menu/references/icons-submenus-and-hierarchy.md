@@ -129,7 +129,7 @@ Use your own icon classes with Font Awesome, Bootstrap Icons, or Material Icons:
     };
 }
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@latest/font/bootstrap-icons.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
 
 <ejs-menu id="menu" items="menuItems"></ejs-menu>
 ```
@@ -600,11 +600,11 @@ Customize separator appearance with CSS:
 
 ### Syncfusion e-icons
 
-Syncfusion includes a built-in icon set. Import required files:
+Syncfusion includes a built-in icon set. Import the theme stylesheet (the e-icons are included in it):
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-base@latest/styles/material.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ej2-icons@latest/styles/ej2-icons.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-base@34.2.2/styles/material.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@syncfusion/ej2-icons@34.2.2/styles/material.css" />
 ```
 
 ### Font Awesome Integration

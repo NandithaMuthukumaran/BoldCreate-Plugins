@@ -4,8 +4,8 @@
       "type": "http",
       "url": "https://iam.googleapis.com/mcp",
       "auth": {
-        "CLIENT_ID": "${CLIENT_ID}",
-        "CLIENT_SECRET": "${CLIENT_SECRET}"
+        "CLIENT_ID": "${GOOGLE_CLOUD_IAM_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_CLOUD_IAM_CLIENT_SECRET}"
       }
     }
   }

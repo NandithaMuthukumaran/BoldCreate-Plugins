@@ -40,7 +40,7 @@ To enable the built-in Text-to-Speech functionality, add the `e-assist-audio` ic
     </div>
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/marked@latest/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js" integrity="sha384-948ahk4ZmxYVYOc+rxN1H2gM1EJ2Duhp7uHtZ4WSLkV4Vtx5MUqnV+l7u9B+jFv+" crossorigin="anonymous"></script>
 <script>
     var assistObj = null;
     var stopStreaming = false;
@@ -253,7 +253,7 @@ You can use the `e-aiassistview-textToSpeechSettings` tag to customize the speec
     </div>
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/marked@latest/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js" integrity="sha384-948ahk4ZmxYVYOc+rxN1H2gM1EJ2Duhp7uHtZ4WSLkV4Vtx5MUqnV+l7u9B+jFv+" crossorigin="anonymous"></script>
 <script>
     var assistObj = null;
     var stopStreaming = false;

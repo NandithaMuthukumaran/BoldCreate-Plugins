@@ -22,10 +22,10 @@ Creates a temporary `.csx` script, runs it with `dotnet script`, and produces an
 
 **Workflow:**
 
-1. Create `scripts/temp-{timestamp}.csx` using `references/template.csx` as the base
+1. Create `<workspace>/.syncfusion-tmp/<uniqueId>/script.csx` (`<workspace>` = workspace root, `<uniqueId>` = a new random ID per run) using `references/template.csx` as the base
 2. Add required operations from `references/*.md` snippets and replace placeholders with actual content
-3. Run: `dotnet script scripts/temp-{timestamp}.csx`
-4. Delete the temp script after execution
+3. Run from the workspace root (so `output/` and `SyncfusionLicense.txt` resolve there): `dotnet script "<workspace>/.syncfusion-tmp/<uniqueId>/script.csx"`
+4. Delete `<workspace>/.syncfusion-tmp/<uniqueId>/` after every run, whether it succeeded or failed, and delete `<workspace>/.syncfusion-tmp/` too if it is left empty
 5. Report SUCCESS/ERROR and show the output file path
 
 ---
@@ -38,7 +38,8 @@ Creates a temporary `.csx` script, runs it with `dotnet script`, and produces an
 - **dotnet-script** (required for Mode 2):
 
   ```bash
-  dotnet tool install -g dotnet-script
+  # Ask the user first; skip if `dotnet script --version` already works
+  dotnet tool install -g dotnet-script --version 2.0.1
   ```
 
 - **Syncfusion License** — place your key in `SyncfusionLicense.txt` at the workspace root, or set the `SYNCFUSION_LICENSE_KEY` environment variable.
@@ -109,7 +110,7 @@ All templates and snippets used by the skill are in the `references/` folder:
 ## Rules
 
 - Output files go in `./output/` directory
-- Temp `.csx` scripts must be created inside `{skill-root}/syncfusion-dotnet-pdf/scripts/` — never in the workspace root or customer `scripts/` folder
+- Temp `.csx` scripts go only in `<workspace>/.syncfusion-tmp/<uniqueId>/`; never in the skill folder, the workspace root or the customer `scripts/` folder. If that folder cannot be created, report the error and stop; there is no fallback location
 - Use license key from `SyncfusionLicense.txt` at workspace root
 - Never use Python libraries (e.g., python-pdf)
 - Never leave temp `.csx` files after execution
@@ -178,7 +179,7 @@ Then:
 | Missing NuGet package | `dotnet add package Syncfusion.Pdf.Net.Core` |
 | License error | Add key to `SyncfusionLicense.txt` or register via `SyncfusionLicenseProvider.RegisterLicense()` |
 | File access error | Check path, permissions, and ensure the file isn't open elsewhere |
-| `dotnet script` not found | `dotnet tool install -g dotnet-script` |
+| `dotnet script` not found | Ask the user before installing: `dotnet tool install -g dotnet-script --version 2.0.1`; if they decline, use Mode 1 |
 
 ---
 

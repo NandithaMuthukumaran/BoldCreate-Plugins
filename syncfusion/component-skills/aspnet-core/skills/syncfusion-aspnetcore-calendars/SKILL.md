@@ -100,8 +100,8 @@ Install-Package Syncfusion.EJ2.AspNet.Core
 
 **3. Add CSS and script** in `~/Pages/Shared/_Layout.cshtml`:
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/fluent.css" />
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 **4. Add Script Manager** at end of `<body>`:
@@ -262,8 +262,8 @@ Install-Package Syncfusion.EJ2.AspNet.Core
 
 **3. Add CSS and script** in `~/Pages/Shared/_Layout.cshtml`:
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/fluent.css" />
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 **4. Add Script Manager** at end of `<body>`:
@@ -432,8 +432,8 @@ Install-Package Syncfusion.EJ2.AspNet.Core
 
 **3. Add CSS and script** in `~/Pages/Shared/_Layout.cshtml`:
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/fluent.css" />
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 **4. Add Script Manager** at end of `<body>`:
@@ -595,8 +595,8 @@ Install-Package Syncfusion.EJ2.AspNet.Core
 
 **3. Add CSS and script** in `~/Pages/Shared/_Layout.cshtml`:
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/fluent.css" />
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 **4. Add Script Manager** at end of `<body>`:
@@ -784,8 +784,8 @@ Install-Package Syncfusion.EJ2.AspNet.Core
 
 **3. Add CSS and script** in `~/Pages/Shared/_Layout.cshtml`:
 ```html
-<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/fluent.css" />
-<script src="https://cdn.syncfusion.com/ej2/dist/ej2.min.js"></script>
+<link rel="stylesheet" href="https://cdn.syncfusion.com/ej2/34.2.2/fluent.css" />
+<script src="https://cdn.syncfusion.com/ej2/34.2.2/dist/ej2.min.js"></script>
 ```
 
 **4. Add Script Manager** at end of `<body>`:
