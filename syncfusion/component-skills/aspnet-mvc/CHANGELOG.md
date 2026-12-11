@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.3
+
+- jsdeliver CDN links with specific version intead of @latest.
+- unpkg.com CDN links with specific version intead of @latest.
+- Specific version CDN links.
+- Added integrity hash values.
+- Placeholder API URL.
+
 ## 1.0.2
 
 - `syncfusion-aspnetmvc-bullet-chart`, `-smithchart` and `-speech-to-text`: moved the top-level `version` key under `metadata`, and removed a `license` line that pointed to a file that does not exist.

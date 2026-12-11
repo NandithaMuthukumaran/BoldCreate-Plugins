@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Placeholder API URL.
+
 ## 1.0.1
 
 - Uses the official Syncfusion logo.

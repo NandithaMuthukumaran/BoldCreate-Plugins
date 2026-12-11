@@ -1,7 +1,7 @@
 {
   "name": "syncfusion-react",
   "displayName": "Syncfusion React UI Components",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Skills for building React apps with Syncfusion React UI components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples.",
   "author": {
     "name": "Syncfusion"

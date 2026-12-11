@@ -1,7 +1,7 @@
 {
   "name": "syncfusion-winforms",
   "displayName": "Syncfusion WinForms Controls",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Skills for building Windows Forms desktop apps with Syncfusion WinForms controls: data grid, charts, ribbon, docking, editors and more, with setup, APIs, theming and examples.",
   "author": {
     "name": "Syncfusion"

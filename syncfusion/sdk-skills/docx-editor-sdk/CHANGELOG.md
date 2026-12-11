@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Specific version CDN links.
+- Added integrity hash values.
+
 ## 1.0.1
 
 - Uses the official Syncfusion logo.

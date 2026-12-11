@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Placeholder for License Keys.
+
 ## 1.0.2
 
 - Uses the official Syncfusion logo.

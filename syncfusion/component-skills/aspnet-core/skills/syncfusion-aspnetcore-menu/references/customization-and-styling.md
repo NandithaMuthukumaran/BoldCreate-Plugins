@@ -153,7 +153,7 @@ Load different theme files based on user preference:
 <script>
     function switchTheme(themeName) {
         // Remove existing theme links
-        const existingLinks = document.querySelectorAll('link[rel="stylesheet"][href*="cdn.syncfusion.com/ej2/"]');
+        const existingLinks = document.querySelectorAll('link[rel="stylesheet"][href*="styles/"]');
         existingLinks.forEach(link => link.remove());
         
         // Add new theme links

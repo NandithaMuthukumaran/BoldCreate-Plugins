@@ -2,6 +2,10 @@
 
 ## 1.0.1
 
+- Placeholder for License Keys.
+
+## 1.0.1
+
 - Uses the official Syncfusion logo.
 
 ## 1.0.0
